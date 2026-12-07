@@ -1,25 +1,30 @@
 {
   "schemaVersion": 1,
-  "lastPublishedAt": "2026-12-06T18:27:06.191Z",
-  "mode": "hourly",
+  "lastPublishedAt": "2026-12-07T02:51:18.708Z",
+  "mode": "daily",
   "verifiedProjects": 1575,
   "totalProjects": 2215,
   "sourceCoverage": [
     {
       "source": "nawy",
-      "ok": true,
-      "observations": 508
+      "ok": false,
+      "observations": 0
     },
     {
       "source": "red",
       "ok": false,
       "observations": 0
+    },
+    {
+      "source": "property-finder",
+      "ok": true,
+      "observations": 1450
     }
   ],
   "lastPublication": {
-    "updatedProjects": 366,
-    "quarantinedProjects": 77,
-    "unmatchedProjects": 1409
+    "updatedProjects": 334,
+    "quarantinedProjects": 10,
+    "unmatchedProjects": 1269
   },
   "note": "Prices are verified starting prices from public source inventories. A missing verification is never treated as a current price."
 }

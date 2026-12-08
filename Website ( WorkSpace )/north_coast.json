@@ -1266,11 +1266,9 @@
       "type": "residential",
       "priceMin": 12243000,
       "unitTypes": [
-        "Apartment",
-        "Chalet",
-        "Villa",
-        "Twinhouse",
-        "Penthouse"
+        "townhouse",
+        "apartment",
+        "villa"
       ],
       "areaMin": 108,
       "areaMax": 432,
@@ -1282,9 +1280,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -1293,13 +1291,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/2310-hacienda-ras-el-hekma",
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/palm-hills/hacienda-ras-el-hekma",
             "observedPrice": 12243000,
-            "sourceId": "nawy:2310"
+            "sourceId": "property-finder:797a38f4-0686-4977-8f94-9ac81b2d8204"
           }
         ],
-        "updatedAt": "2026-11-28T06:33:08.879Z"
+        "updatedAt": "2026-12-08T02:51:21.708Z"
       }
     },
     {
@@ -4321,7 +4319,7 @@
       "layouts": [
         "https://saudiegyptian.com/projects/il-latini"
       ],
-      "priceMin": 7635917,
+      "priceMin": 3970000,
       "unitTypes": [
         "Apartment",
         "Chalet",
@@ -4337,16 +4335,22 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment",
+      "paymentPlan": "10% Down Payment, 3 Years Installments",
       "downPayment": 10,
-      "installmentYears": 0,
+      "installmentYears": 3,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/493-il-latini-sed",
+            "observedPrice": 3970000,
+            "sourceId": "nawy:493"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/saudi-egyptian-developers-sed/il-latini",
@@ -4354,7 +4358,7 @@
             "sourceId": "property-finder:d75dde18-94a1-40ac-913f-d128714159cc"
           }
         ],
-        "updatedAt": "2026-11-24T02:51:13.980Z"
+        "updatedAt": "2026-12-08T02:51:21.708Z"
       }
     },
     {
@@ -5083,7 +5087,7 @@
       "layouts": [
         "https://cityedgedevelopments.com/project/il-latini"
       ],
-      "priceMin": 7635917,
+      "priceMin": 3990878,
       "unitTypes": [
         "Apartment",
         "Chalet",
@@ -5099,16 +5103,22 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment",
-      "downPayment": 10,
-      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "downPayment": 5,
+      "installmentYears": 3,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "high",
-        "sourceCount": 1,
+        "confidence": "verified",
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/1001-il-latini-city-edge",
+            "observedPrice": 3990878,
+            "sourceId": "nawy:1001"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/saudi-egyptian-developers-sed/il-latini",
@@ -5116,7 +5126,7 @@
             "sourceId": "property-finder:d75dde18-94a1-40ac-913f-d128714159cc"
           }
         ],
-        "updatedAt": "2026-11-24T02:51:13.980Z"
+        "updatedAt": "2026-12-08T02:51:21.708Z"
       }
     },
     {
@@ -5133,11 +5143,9 @@
       "layouts": [
         "https://alahlysabbour.com/en/project/gaia"
       ],
-      "priceMin": 25245000,
+      "priceMin": 13800000,
       "unitTypes": [
-        "apartment",
-        "duplex",
-        "townhouse"
+        "Cabin"
       ],
       "areaMin": 77,
       "areaMax": 338,
@@ -5149,16 +5157,22 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
+      "paymentPlan": "5% Down Payment, 8 Years Installments",
       "downPayment": 5,
-      "installmentYears": 0,
+      "installmentYears": 8,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "high",
-        "sourceCount": 1,
+        "confidence": "verified",
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/1156-gaia-cabanas",
+            "observedPrice": 13800000,
+            "sourceId": "nawy:1156"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/al-ahly-sabbour-developments/gaia",
@@ -5166,7 +5180,7 @@
             "sourceId": "property-finder:f45536e8-eb14-47f9-bb76-d0c2b23307ba"
           }
         ],
-        "updatedAt": "2026-11-30T02:51:07.829Z"
+        "updatedAt": "2026-12-08T02:51:21.708Z"
       }
     },
     {
@@ -5319,8 +5333,8 @@
       "priceMin": 15412000,
       "unitTypes": [
         "Apartment",
-        "Chalet",
-        "Duplex"
+        "Duplex",
+        "Chalet"
       ],
       "areaMin": 82,
       "areaMax": 359,
@@ -5332,24 +5346,30 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
+      "paymentPlan": "5% Down Payment, 3 Years Installments",
       "downPayment": 5,
-      "installmentYears": 0,
+      "installmentYears": 3,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/beachfront-towers",
             "observedPrice": 15412000,
             "sourceId": "property-finder:ce939b20-75e4-453d-b066-03714819d5d2"
+          },
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/1228-beach-front-towers",
+            "observedPrice": 26858000,
+            "sourceId": "nawy:1228"
           }
         ],
-        "updatedAt": "2026-11-23T02:51:06.312Z"
+        "updatedAt": "2026-12-08T02:51:21.708Z"
       }
     },
     {
@@ -5755,12 +5775,15 @@
       "amenities": "Crystal Lagoons, Wellness Spa, Commercial Strip, Beach Clubhouse",
       "masterplan": "https://tatweermisr.com/project/d-bay",
       "layouts": "https://tatweermisr.com/project/d-bay",
-      "priceMin": 47166000,
+      "priceMin": 7167000,
       "unitTypes": [
-        "apartment",
-        "townhouse",
-        "villa",
-        "penthouse"
+        "Chalet",
+        "Villa",
+        "Apartment",
+        "Twinhouse",
+        "Duplex",
+        "Cabin",
+        "Studio"
       ],
       "areaMin": 77,
       "areaMax": 339,
@@ -5772,16 +5795,22 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
-      "downPayment": 5,
-      "installmentYears": 0,
+      "paymentPlan": "15% Down Payment, 9 Years Installments",
+      "downPayment": 15,
+      "installmentYears": 9,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/452-d-bay",
+            "observedPrice": 7167000,
+            "sourceId": "nawy:452"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/tatweer-misr/d-bay",
@@ -5789,7 +5818,7 @@
             "sourceId": "property-finder:b4d78958-deee-40dc-807e-17bb457bbe1f"
           }
         ],
-        "updatedAt": "2026-11-25T02:51:09.186Z"
+        "updatedAt": "2026-12-08T02:51:21.708Z"
       }
     },
     {
@@ -7757,16 +7786,22 @@
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
           {
             "name": "Nawy",
             "url": "https://www.nawy.com/compound/929-solare",
             "observedPrice": 8400000,
             "sourceId": "nawy:929"
+          },
+          {
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/hilltop-chalets",
+            "observedPrice": 14100000,
+            "sourceId": "property-finder:1e051378-d631-43ac-8b95-2f19fe64058e"
           }
         ],
-        "updatedAt": "2026-11-27T12:31:01.366Z"
+        "updatedAt": "2026-12-08T02:51:21.708Z"
       }
     },
     {
@@ -8535,9 +8570,14 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 51900000,
+      "priceMin": 19769341,
       "unitTypes": [
-        "villa"
+        "Chalet",
+        "Townhouse",
+        "Villa",
+        "Twinhouse",
+        "Duplex",
+        "Loft"
       ],
       "areaMin": 86,
       "areaMax": 375,
@@ -8549,16 +8589,22 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment",
+      "paymentPlan": "10% Down Payment, 8 Years Installments",
       "downPayment": 10,
-      "installmentYears": 0,
+      "installmentYears": 8,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/1263-beit-al-bahr",
+            "observedPrice": 19769341,
+            "sourceId": "nawy:1263"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/beit-al-bahr-developments/hills-beit-al-bahr",
@@ -8566,7 +8612,7 @@
             "sourceId": "property-finder:e5224c43-debe-4e96-a894-56aff278c75c"
           }
         ],
-        "updatedAt": "2026-11-24T02:51:13.980Z"
+        "updatedAt": "2026-12-08T02:51:21.708Z"
       }
     },
     {
@@ -9150,16 +9196,22 @@
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
           {
             "name": "Nawy",
             "url": "https://www.nawy.com/compound/929-solare",
             "observedPrice": 8400000,
             "sourceId": "nawy:929"
+          },
+          {
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/olive-oasis-solare",
+            "observedPrice": 13300000,
+            "sourceId": "property-finder:4eee5119-183f-4829-8133-3a981747cc70"
           }
         ],
-        "updatedAt": "2026-11-27T12:31:01.366Z"
+        "updatedAt": "2026-12-08T02:51:21.708Z"
       }
     },
     {
@@ -11300,7 +11352,15 @@
       "type": "residential",
       "priceMin": 9545233,
       "unitTypes": [
-        "villa"
+        "Apartment",
+        "Chalet",
+        "Twinhouse",
+        "Townhouse",
+        "Penthouse",
+        "Studio",
+        "Loft",
+        "Villa",
+        "Cabin"
       ],
       "areaMin": 75,
       "areaMax": 330,
@@ -11312,24 +11372,30 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
-      "downPayment": 5,
-      "installmentYears": 0,
+      "paymentPlan": "10% Down Payment, 6 Years Installments",
+      "downPayment": 10,
+      "installmentYears": 6,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/mountain-view/evia",
             "observedPrice": 9545233,
             "sourceId": "property-finder:200275ff-0708-4dee-b23d-8bf100a7c765"
+          },
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/45-mountain-view-ras-el-hekma",
+            "observedPrice": 16798712,
+            "sourceId": "nawy:45"
           }
         ],
-        "updatedAt": "2026-11-24T02:51:13.980Z"
+        "updatedAt": "2026-12-08T02:51:21.708Z"
       }
     },
     {
@@ -13325,14 +13391,20 @@
         "sourceId": "nawy-inventory:2376",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 8400000,
+      "priceMin": 6000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/club-hill-solare",
+            "observedPrice": 6000000,
+            "sourceId": "property-finder:b21ad447-4486-4b08-ba3f-9fe8486a5e9a"
+          },
           {
             "name": "Nawy",
             "url": "https://www.nawy.com/compound/929-solare",
@@ -13340,7 +13412,7 @@
             "sourceId": "nawy:929"
           }
         ],
-        "updatedAt": "2026-11-27T12:31:01.366Z"
+        "updatedAt": "2026-12-08T02:51:21.708Z"
       }
     },
     {
@@ -13369,14 +13441,20 @@
         "sourceId": "nawy-inventory:2335",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 8400000,
+      "priceMin": 7150000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/lumera",
+            "observedPrice": 7150000,
+            "sourceId": "property-finder:a4354719-cd92-4b88-8caf-e5aedc23e579"
+          },
           {
             "name": "Nawy",
             "url": "https://www.nawy.com/compound/929-solare",
@@ -13384,7 +13462,7 @@
             "sourceId": "nawy:929"
           }
         ],
-        "updatedAt": "2026-11-27T12:31:01.366Z"
+        "updatedAt": "2026-12-08T02:51:21.708Z"
       }
     },
     {
@@ -13419,16 +13497,22 @@
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
           {
             "name": "Nawy",
             "url": "https://www.nawy.com/compound/929-solare",
             "observedPrice": 8400000,
             "sourceId": "nawy:929"
+          },
+          {
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/maison-solare",
+            "observedPrice": 13000000,
+            "sourceId": "property-finder:af9c89b4-8ee6-4e2b-8602-74b8b15bcc62"
           }
         ],
-        "updatedAt": "2026-11-27T12:31:01.366Z"
+        "updatedAt": "2026-12-08T02:51:21.708Z"
       }
     },
     {

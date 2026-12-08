@@ -1484,9 +1484,10 @@
       "zone": "Sokhna",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 7730000,
+      "priceMin": 4000000,
       "unitTypes": [
-        "apartment"
+        "Chalet",
+        "Duplex"
       ],
       "areaMin": 62,
       "areaMax": 258,
@@ -1498,16 +1499,22 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
-      "downPayment": 5,
-      "installmentYears": 0,
+      "paymentPlan": "20% Down Payment, 6 Years Installments",
+      "downPayment": 20,
+      "installmentYears": 6,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/728-lasirena-palm-beach",
+            "observedPrice": 4000000,
+            "sourceId": "nawy:728"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/lasirena-group/lasirena-palm-beach",
@@ -1515,7 +1522,7 @@
             "sourceId": "property-finder:2d810769-f1f9-4eaf-acc6-56d081602cb1"
           }
         ],
-        "updatedAt": "2026-11-23T02:51:06.312Z"
+        "updatedAt": "2026-12-08T02:51:21.708Z"
       }
     },
     {
@@ -2028,9 +2035,10 @@
       "zone": "Sokhna",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 7730000,
+      "priceMin": 4000000,
       "unitTypes": [
-        "apartment"
+        "Chalet",
+        "Duplex"
       ],
       "areaMin": 63,
       "areaMax": 262,
@@ -2042,16 +2050,22 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
-      "downPayment": 5,
-      "installmentYears": 0,
+      "paymentPlan": "20% Down Payment, 6 Years Installments",
+      "downPayment": 20,
+      "installmentYears": 6,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "verified",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/728-lasirena-palm-beach",
+            "observedPrice": 4000000,
+            "sourceId": "nawy:728"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/lasirena-group/lasirena-palm-beach",
@@ -2059,7 +2073,7 @@
             "sourceId": "property-finder:2d810769-f1f9-4eaf-acc6-56d081602cb1"
           }
         ],
-        "updatedAt": "2026-11-23T02:51:06.312Z"
+        "updatedAt": "2026-12-08T02:51:21.708Z"
       }
     },
     {

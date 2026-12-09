@@ -335,22 +335,16 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 6 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 6,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/123-swanlake-el-gouna",
-            "observedPrice": 25000000,
-            "sourceId": "nawy:123"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/hassan-allam-holding/swanlake-el-gouna",
@@ -358,7 +352,7 @@
             "sourceId": "property-finder:b364916e-d443-47af-b26c-c3857eab37f9"
           }
         ],
-        "updatedAt": "2026-12-07T12:31:24.781Z"
+        "updatedAt": "2026-12-09T02:51:31.293Z"
       }
     },
     {
@@ -820,10 +814,10 @@
       "zone": "Hurghada",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 13654075,
+      "priceMin": 13700000,
       "unitTypes": [
-        "Chalet",
-        "Townhouse"
+        "townhouse",
+        "apartment"
       ],
       "areaMin": 64,
       "areaMax": 268,
@@ -835,30 +829,24 @@
         5,
         6
       ],
-      "paymentPlan": "15% Down Payment, 6 Years Installments",
+      "paymentPlan": "15% Down Payment",
       "downPayment": 15,
-      "installmentYears": 6,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/978-il-bayou",
-            "observedPrice": 13654075,
-            "sourceId": "nawy:978"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/the-land-developers/il-bayou",
-            "observedPrice": 13654075,
+            "observedPrice": 13700000,
             "sourceId": "property-finder:9150aa0f-8aa4-4c3c-9760-eb1b2152a1a5"
           }
         ],
-        "updatedAt": "2026-12-07T12:31:24.781Z"
+        "updatedAt": "2026-12-09T02:51:31.293Z"
       }
     },
     {
@@ -869,10 +857,10 @@
       "zone": "Hurghada",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 13654075,
+      "priceMin": 13700000,
       "unitTypes": [
-        "Chalet",
-        "Townhouse"
+        "townhouse",
+        "apartment"
       ],
       "areaMin": 56,
       "areaMax": 233,
@@ -884,30 +872,24 @@
         5,
         6
       ],
-      "paymentPlan": "15% Down Payment, 6 Years Installments",
+      "paymentPlan": "15% Down Payment",
       "downPayment": 15,
-      "installmentYears": 6,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/978-il-bayou",
-            "observedPrice": 13654075,
-            "sourceId": "nawy:978"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/the-land-developers/il-bayou",
-            "observedPrice": 13654075,
+            "observedPrice": 13700000,
             "sourceId": "property-finder:9150aa0f-8aa4-4c3c-9760-eb1b2152a1a5"
           }
         ],
-        "updatedAt": "2026-12-07T12:31:24.781Z"
+        "updatedAt": "2026-12-09T02:51:31.293Z"
       }
     },
     {
@@ -1469,10 +1451,10 @@
       "zone": "Hurghada",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 13654075,
+      "priceMin": 13700000,
       "unitTypes": [
-        "Chalet",
-        "Townhouse"
+        "townhouse",
+        "apartment"
       ],
       "areaMin": 65,
       "areaMax": 273,
@@ -1484,30 +1466,24 @@
         5,
         6
       ],
-      "paymentPlan": "15% Down Payment, 6 Years Installments",
+      "paymentPlan": "15% Down Payment",
       "downPayment": 15,
-      "installmentYears": 6,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/978-il-bayou",
-            "observedPrice": 13654075,
-            "sourceId": "nawy:978"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/the-land-developers/il-bayou",
-            "observedPrice": 13654075,
+            "observedPrice": 13700000,
             "sourceId": "property-finder:9150aa0f-8aa4-4c3c-9760-eb1b2152a1a5"
           }
         ],
-        "updatedAt": "2026-12-07T12:31:24.781Z"
+        "updatedAt": "2026-12-09T02:51:31.293Z"
       }
     },
     {
@@ -1757,7 +1733,7 @@
       "zone": "Hurghada",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 7012630,
+      "priceMin": 6111340,
       "unitTypes": [
         "Villa",
         "Apartment"
@@ -1785,11 +1761,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/capital-link-developments/cala",
-            "observedPrice": 7012630,
+            "observedPrice": 6111340,
             "sourceId": "property-finder:d0afccfa-a578-43f7-9d1e-8ce09e9524c2"
           }
         ],
-        "updatedAt": "2026-09-21T14:51:00.924Z"
+        "updatedAt": "2026-12-09T02:51:31.293Z"
       }
     },
     {
@@ -1800,7 +1776,7 @@
       "zone": "Gouna",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 540000,
+      "priceMin": 431000,
       "unitTypes": [
         "apartment",
         "villa",
@@ -1829,11 +1805,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/orascom-development/tuban-el-gouna",
-            "observedPrice": 540000,
+            "observedPrice": 431000,
             "sourceId": "property-finder:9e6b37c5-ff80-4a59-91b5-08edac6c1772"
           }
         ],
-        "updatedAt": "2026-11-19T02:51:02.097Z"
+        "updatedAt": "2026-12-09T02:51:31.293Z"
       }
     },
     {
@@ -2009,41 +1985,34 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Villa",
-        "Twinhouse"
+        "villa",
+        "townhouse",
+        "apartment"
       ],
       "downPayment": 10,
-      "installmentYears": 8,
-      "paymentPlan": "10% Down Payment, 8 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "10% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2025",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 8000000,
+      "priceMin": 8400000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/travco-properties/makadina",
-            "observedPrice": 8000000,
-            "sourceId": "property-finder:6f94f94b-9809-4220-9620-aa5688b81f76"
-          },
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/2025-makadina",
             "observedPrice": 8400000,
-            "sourceId": "nawy:2025"
+            "sourceId": "property-finder:6f94f94b-9809-4220-9620-aa5688b81f76"
           }
         ],
-        "updatedAt": "2026-12-07T12:31:24.781Z"
+        "updatedAt": "2026-12-09T02:51:31.293Z"
       }
     },
     {

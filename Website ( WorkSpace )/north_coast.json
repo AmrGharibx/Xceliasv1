@@ -755,7 +755,7 @@
       "zone": "Ras El Hekma",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 5800000,
+      "priceMin": 5826000,
       "unitTypes": [
         "townhouse",
         "apartment",
@@ -782,11 +782,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/al-qamzi/seazen",
-            "observedPrice": 5800000,
+            "observedPrice": 5826000,
             "sourceId": "property-finder:18a5f31b-25c0-47a0-82f4-1edbd56fb168"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -1218,12 +1218,9 @@
       "zone": "Ras El Hekma",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 9232134,
+      "priceMin": 5897490,
       "unitTypes": [
-        "Chalet",
-        "Apartment",
-        "Villa",
-        "Penthouse"
+        "apartment"
       ],
       "areaMin": 107,
       "areaMax": 428,
@@ -1235,30 +1232,24 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 10 Years Installments",
+      "paymentPlan": "10% Down Payment",
       "downPayment": 10,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/935-koun",
-            "observedPrice": 9232134,
-            "sourceId": "nawy:935"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/mabany-edris/koun",
-            "observedPrice": 9232134,
+            "observedPrice": 5897490,
             "sourceId": "property-finder:fc35c78f-4f6b-44ab-8980-4027e67b06ec"
           }
         ],
-        "updatedAt": "2026-12-07T12:31:24.781Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -1791,7 +1782,7 @@
       "zone": "Marina - Alamein",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 7203717,
+      "priceMin": 20713163,
       "unitTypes": [
         "apartment",
         "townhouse"
@@ -1819,11 +1810,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/retal-development/retal-south",
-            "observedPrice": 7203717,
+            "observedPrice": 20713163,
             "sourceId": "property-finder:33142ef5-7bbd-4e33-b220-dcccb60e8e50"
           }
         ],
-        "updatedAt": "2026-10-22T02:56:29.044Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -3676,17 +3667,9 @@
       "layouts": [
         "https://cityedgedevelopments.com/project/north-edge-towers"
       ],
-      "priceMin": 6428000,
+      "priceMin": 13118000,
       "unitTypes": [
-        "Apartment",
-        "Retail",
-        "Chalet",
-        "Villa",
-        "Duplex",
-        "Townhouse",
-        "Penthouse",
-        "Studio",
-        "Twinhouse"
+        "apartment"
       ],
       "areaMin": 73,
       "areaMax": 321,
@@ -3698,30 +3681,24 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 3,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/north-edge-towers",
-            "observedPrice": 6428000,
+            "observedPrice": 13118000,
             "sourceId": "property-finder:7ca04720-01fd-4d19-bc02-227143c86f70"
-          },
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/231-north-edge-new-alamein",
-            "observedPrice": 7716000,
-            "sourceId": "nawy:231"
           }
         ],
-        "updatedAt": "2026-12-07T12:31:24.781Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -4956,9 +4933,11 @@
       "layouts": [
         "https://alahlysabbour.com/en/project/gaia"
       ],
-      "priceMin": 13800000,
+      "priceMin": 25245000,
       "unitTypes": [
-        "Cabin"
+        "apartment",
+        "duplex",
+        "townhouse"
       ],
       "areaMin": 77,
       "areaMax": 338,
@@ -4970,22 +4949,16 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 8,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "verified",
-        "sourceCount": 2,
+        "confidence": "high",
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1156-gaia-cabanas",
-            "observedPrice": 13800000,
-            "sourceId": "nawy:1156"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/al-ahly-sabbour-developments/gaia",
@@ -4993,7 +4966,7 @@
             "sourceId": "property-finder:f45536e8-eb14-47f9-bb76-d0c2b23307ba"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -5576,15 +5549,12 @@
       "amenities": "Crystal Lagoons, Wellness Spa, Commercial Strip, Beach Clubhouse",
       "masterplan": "https://tatweermisr.com/project/d-bay",
       "layouts": "https://tatweermisr.com/project/d-bay",
-      "priceMin": 7167000,
+      "priceMin": 47166000,
       "unitTypes": [
-        "Chalet",
-        "Villa",
-        "Apartment",
-        "Twinhouse",
-        "Duplex",
-        "Cabin",
-        "Studio"
+        "apartment",
+        "townhouse",
+        "villa",
+        "penthouse"
       ],
       "areaMin": 77,
       "areaMax": 339,
@@ -5596,22 +5566,16 @@
         5,
         6
       ],
-      "paymentPlan": "15% Down Payment, 9 Years Installments",
-      "downPayment": 15,
-      "installmentYears": 9,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/452-d-bay",
-            "observedPrice": 7167000,
-            "sourceId": "nawy:452"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/tatweer-misr/d-bay",
@@ -5619,7 +5583,7 @@
             "sourceId": "property-finder:b4d78958-deee-40dc-807e-17bb457bbe1f"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -8300,14 +8264,9 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 19769341,
+      "priceMin": 51900000,
       "unitTypes": [
-        "Chalet",
-        "Townhouse",
-        "Villa",
-        "Twinhouse",
-        "Duplex",
-        "Loft"
+        "villa"
       ],
       "areaMin": 86,
       "areaMax": 375,
@@ -8319,22 +8278,16 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 8 Years Installments",
+      "paymentPlan": "10% Down Payment",
       "downPayment": 10,
-      "installmentYears": 8,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1263-beit-al-bahr",
-            "observedPrice": 19769341,
-            "sourceId": "nawy:1263"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/beit-al-bahr-developments/hills-beit-al-bahr",
@@ -8342,7 +8295,7 @@
             "sourceId": "property-finder:e5224c43-debe-4e96-a894-56aff278c75c"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -10091,7 +10044,7 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 5800000,
+      "priceMin": 5826000,
       "unitTypes": [
         "townhouse",
         "apartment",
@@ -10118,11 +10071,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/al-qamzi/seazen",
-            "observedPrice": 5800000,
+            "observedPrice": 5826000,
             "sourceId": "property-finder:18a5f31b-25c0-47a0-82f4-1edbd56fb168"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -10133,7 +10086,7 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 5800000,
+      "priceMin": 5826000,
       "unitTypes": [
         "townhouse",
         "apartment",
@@ -10160,11 +10113,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/al-qamzi/seazen",
-            "observedPrice": 5800000,
+            "observedPrice": 5826000,
             "sourceId": "property-finder:18a5f31b-25c0-47a0-82f4-1edbd56fb168"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {

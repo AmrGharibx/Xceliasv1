@@ -3062,11 +3062,10 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 11600000,
+      "priceMin": 22500000,
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Penthouse"
+        "apartment",
+        "penthouse"
       ],
       "areaMin": 85,
       "areaMax": 423,
@@ -3078,22 +3077,16 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
-      "downPayment": 5,
-      "installmentYears": 8,
+      "paymentPlan": "0% Down Payment",
+      "downPayment": 0,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1427-patio-vida",
-            "observedPrice": 11600000,
-            "sourceId": "nawy:1427"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/el-patio-vida",
@@ -3101,7 +3094,7 @@
             "sourceId": "property-finder:c4f06e8f-1abb-47d4-bb9e-8968d01f516b"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -3331,13 +3324,9 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 9800000,
+      "priceMin": 15580000,
       "unitTypes": [
-        "Apartment",
-        "Retail",
-        "Penthouse",
-        "Administrative",
-        "Twinhouse"
+        "apartment"
       ],
       "areaMin": 99,
       "areaMax": 495,
@@ -3349,30 +3338,24 @@
         5,
         6
       ],
-      "paymentPlan": "15% Down Payment, 6 Years Installments",
+      "paymentPlan": "15% Down Payment",
       "downPayment": 15,
-      "installmentYears": 6,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/207-el-patio-oro",
-            "observedPrice": 9800000,
-            "sourceId": "nawy:207"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/el-patio-oro",
-            "observedPrice": 9800000,
+            "observedPrice": 15580000,
             "sourceId": "property-finder:3339d60b-648c-4dba-8667-76ac9451d4fd"
           }
         ],
-        "updatedAt": "2026-12-07T12:31:24.781Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -4025,12 +4008,11 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 12416284,
+      "priceMin": 53028424,
       "unitTypes": [
-        "Duplex",
-        "Apartment",
-        "Villa",
-        "Twinhouse"
+        "villa",
+        "penthouse",
+        "apartment"
       ],
       "areaMin": 95,
       "areaMax": 476,
@@ -4042,30 +4024,24 @@
         5,
         6
       ],
-      "paymentPlan": "15% Down Payment, 7 Years Installments",
-      "downPayment": 15,
-      "installmentYears": 7,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "verified",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/madinet-masr/kinda",
-            "observedPrice": 12416284,
-            "sourceId": "property-finder:f8c2bb23-6cbc-4780-b3dd-70d371330f5d"
-          },
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/399-kinda",
             "observedPrice": 53028424,
-            "sourceId": "nawy:399"
+            "sourceId": "property-finder:f8c2bb23-6cbc-4780-b3dd-70d371330f5d"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -4821,7 +4797,7 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 3850000,
+      "priceMin": 5464000,
       "unitTypes": [
         "apartment",
         "penthouse"
@@ -4849,11 +4825,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/royal-developments/najm",
-            "observedPrice": 3850000,
+            "observedPrice": 5464000,
             "sourceId": "property-finder:bc02f26b-7c2f-4d1e-9583-bab456aef9b9"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -5424,12 +5400,9 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 7317000,
+      "priceMin": 23000000,
       "unitTypes": [
-        "Townhouse",
-        "Medical",
-        "Administrative",
-        "Villa"
+        "townhouse"
       ],
       "areaMin": 92,
       "areaMax": 460,
@@ -5439,30 +5412,24 @@
         3,
         4
       ],
-      "paymentPlan": "10% Down Payment, 8 Years Installments",
+      "paymentPlan": "10% Down Payment",
       "downPayment": 10,
-      "installmentYears": 8,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/745-eastshire",
-            "observedPrice": 7317000,
-            "sourceId": "nawy:745"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/al-qamzi/eastshire",
-            "observedPrice": 7317000,
+            "observedPrice": 23000000,
             "sourceId": "property-finder:25af9dbb-4354-4468-b12e-1e91a0b642a8"
           }
         ],
-        "updatedAt": "2026-12-07T12:31:24.781Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -6135,7 +6102,7 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 2230200,
+      "priceMin": 7107000,
       "unitTypes": [
         "apartment",
         "duplex",
@@ -6166,11 +6133,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/arab-developers-holding/nyoum-mostakbal-city",
-            "observedPrice": 2230200,
+            "observedPrice": 7107000,
             "sourceId": "property-finder:aabc4e68-5f19-4910-a807-044afc43feaa"
           }
         ],
-        "updatedAt": "2026-11-24T02:51:13.980Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -6317,7 +6284,7 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 34000000,
+      "priceMin": 5037950,
       "unitTypes": [
         "Villa",
         "Apartment"
@@ -6345,11 +6312,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/iwan-developments-company/orla-residence",
-            "observedPrice": 34000000,
+            "observedPrice": 5037950,
             "sourceId": "property-finder:84608afa-80a3-4d3a-9f73-1a80981e0c68"
           }
         ],
-        "updatedAt": "2026-09-21T14:51:00.924Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -6683,11 +6650,11 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 4120000,
+      "priceMin": 7800000,
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Duplex"
+        "apartment",
+        "townhouse",
+        "duplex"
       ],
       "areaMin": 97,
       "areaMax": 486,
@@ -6699,30 +6666,24 @@
         5,
         6
       ],
-      "paymentPlan": "12% Down Payment, 6 Years Installments",
-      "downPayment": 12,
-      "installmentYears": 6,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "verified",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/royal-developments/monark",
-            "observedPrice": 4120000,
-            "sourceId": "property-finder:3d32b96c-390f-4b1f-8e9f-08f20330667e"
-          },
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/973-monark-residence",
             "observedPrice": 7800000,
-            "sourceId": "nawy:973"
+            "sourceId": "property-finder:3d32b96c-390f-4b1f-8e9f-08f20330667e"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -8570,11 +8531,10 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 2500000,
+      "priceMin": 20200000,
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Villa"
+        "apartment",
+        "townhouse"
       ],
       "areaMin": 93,
       "areaMax": 467,
@@ -8586,30 +8546,24 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
-      "downPayment": 5,
-      "installmentYears": 10,
+      "paymentPlan": "10% Down Payment",
+      "downPayment": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "verified",
-        "sourceCount": 2,
+        "confidence": "high",
+        "sourceCount": 1,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/el-attal-holding-properties/the-101",
-            "observedPrice": 2500000,
-            "sourceId": "property-finder:e317e546-f625-4503-94bc-18aa05f98751"
-          },
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1223-the-101",
             "observedPrice": 20200000,
-            "sourceId": "nawy:1223"
+            "sourceId": "property-finder:e317e546-f625-4503-94bc-18aa05f98751"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -8712,7 +8666,7 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 2900000,
+      "priceMin": 2950000,
       "unitTypes": [
         "apartment"
       ],
@@ -8739,11 +8693,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/menassat-developments/begonia-residence",
-            "observedPrice": 2900000,
+            "observedPrice": 2950000,
             "sourceId": "property-finder:e9d3a1be-8498-477c-92fd-80c40417f5f0"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -8825,13 +8779,10 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 6357330,
+      "priceMin": 3356970,
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Villa",
-        "Duplex",
-        "Studio"
+        "villa",
+        "townhouse"
       ],
       "areaMin": 96,
       "areaMax": 482,
@@ -8843,30 +8794,24 @@
         5,
         6
       ],
-      "paymentPlan": "1.5% Down Payment, 12 Years Installments",
-      "downPayment": 1.5,
-      "installmentYears": 12,
+      "paymentPlan": "0% Down Payment",
+      "downPayment": 0,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "verified",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1287-the-butterfly",
-            "observedPrice": 6357330,
-            "sourceId": "nawy:1287"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/madinet-masr/the-butterfly",
-            "observedPrice": 6357330,
+            "observedPrice": 3356970,
             "sourceId": "property-finder:165f714b-e618-4794-a1da-260561e08bc9"
           }
         ],
-        "updatedAt": "2026-12-07T12:31:24.781Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -10430,7 +10375,7 @@
       "zone": "Ras El Hekma",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 5800000,
+      "priceMin": 5826000,
       "unitTypes": [
         "townhouse",
         "apartment",
@@ -10457,11 +10402,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/al-qamzi/seazen",
-            "observedPrice": 5800000,
+            "observedPrice": 5826000,
             "sourceId": "property-finder:18a5f31b-25c0-47a0-82f4-1edbd56fb168"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -10893,12 +10838,9 @@
       "zone": "Ras El Hekma",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 9232134,
+      "priceMin": 5897490,
       "unitTypes": [
-        "Chalet",
-        "Apartment",
-        "Villa",
-        "Penthouse"
+        "apartment"
       ],
       "areaMin": 107,
       "areaMax": 428,
@@ -10910,30 +10852,24 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 10 Years Installments",
+      "paymentPlan": "10% Down Payment",
       "downPayment": 10,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/935-koun",
-            "observedPrice": 9232134,
-            "sourceId": "nawy:935"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/mabany-edris/koun",
-            "observedPrice": 9232134,
+            "observedPrice": 5897490,
             "sourceId": "property-finder:fc35c78f-4f6b-44ab-8980-4027e67b06ec"
           }
         ],
-        "updatedAt": "2026-12-07T12:31:24.781Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -11513,7 +11449,7 @@
       "zone": "Marina - Alamein",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 7203717,
+      "priceMin": 20713163,
       "unitTypes": [
         "apartment",
         "townhouse"
@@ -11541,11 +11477,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/retal-development/retal-south",
-            "observedPrice": 7203717,
+            "observedPrice": 20713163,
             "sourceId": "property-finder:33142ef5-7bbd-4e33-b220-dcccb60e8e50"
           }
         ],
-        "updatedAt": "2026-10-22T02:56:29.044Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -14774,7 +14710,7 @@
       "zone": "New Capital",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 3846908,
+      "priceMin": 4225000,
       "unitTypes": [
         "duplex",
         "villa",
@@ -14803,11 +14739,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/eltaamer-arabian/rivan",
-            "observedPrice": 3846908,
+            "observedPrice": 4225000,
             "sourceId": "property-finder:659fccd8-7346-4226-8e53-e1500174c4aa"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -16648,7 +16584,7 @@
       "zone": "New Capital",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 6321000,
+      "priceMin": 4020368,
       "unitTypes": [
         "Villa",
         "Apartment"
@@ -16676,11 +16612,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/qontrac-development/yaru",
-            "observedPrice": 6321000,
+            "observedPrice": 4020368,
             "sourceId": "property-finder:dccee613-21ee-4cb8-9cf8-a3d9c06c66a0"
           }
         ],
-        "updatedAt": "2026-09-21T14:51:00.924Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -17104,9 +17040,9 @@
       "zone": "New Capital",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 6672800,
+      "priceMin": 19470000,
       "unitTypes": [
-        "Apartment"
+        "apartment"
       ],
       "areaMin": 69,
       "areaMax": 295,
@@ -17118,9 +17054,9 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 8 Years Installments",
+      "paymentPlan": "10% Down Payment",
       "downPayment": 10,
-      "installmentYears": 8,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -17129,13 +17065,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/691-oro-new-capital",
-            "observedPrice": 6672800,
-            "sourceId": "nawy:691"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/ava-mina-group/oro",
+            "observedPrice": 19470000,
+            "sourceId": "property-finder:e46e3f3d-3a76-4368-9776-f85432793060"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -17189,14 +17125,10 @@
       "zone": "New Capital",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 1022950,
+      "priceMin": 3962000,
       "unitTypes": [
-        "Apartment",
-        "Retail",
-        "Medical",
-        "Office",
-        "Administrative",
-        "Duplex"
+        "apartment",
+        "duplex"
       ],
       "areaMin": 63,
       "areaMax": 270,
@@ -17208,22 +17140,16 @@
         5,
         6
       ],
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
-      "downPayment": 0,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/730-de-joya--1",
-            "observedPrice": 1022950,
-            "sourceId": "nawy:730"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/de-joya",
@@ -17231,7 +17157,7 @@
             "sourceId": "property-finder:0bfe8624-0bb6-48aa-a8d3-ddd22d657c44"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -17652,14 +17578,10 @@
       "zone": "New Capital",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 1022950,
+      "priceMin": 3962000,
       "unitTypes": [
-        "Apartment",
-        "Retail",
-        "Medical",
-        "Office",
-        "Administrative",
-        "Duplex"
+        "apartment",
+        "duplex"
       ],
       "areaMin": 68,
       "areaMax": 290,
@@ -17671,22 +17593,16 @@
         5,
         6
       ],
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
-      "downPayment": 0,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/730-de-joya--1",
-            "observedPrice": 1022950,
-            "sourceId": "nawy:730"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/de-joya",
@@ -17694,7 +17610,7 @@
             "sourceId": "property-finder:0bfe8624-0bb6-48aa-a8d3-ddd22d657c44"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -19379,13 +19295,10 @@
       "zone": "New Capital",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 1545000,
+      "priceMin": 3962000,
       "unitTypes": [
-        "Duplex",
-        "Medical",
-        "Retail",
-        "Administrative",
-        "Apartment"
+        "apartment",
+        "duplex"
       ],
       "areaMin": 72,
       "areaMax": 307,
@@ -19397,22 +19310,16 @@
         5,
         6
       ],
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
-      "downPayment": 0,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1467-de-joya-4",
-            "observedPrice": 1545000,
-            "sourceId": "nawy:1467"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/de-joya",
@@ -19420,7 +19327,7 @@
             "sourceId": "property-finder:0bfe8624-0bb6-48aa-a8d3-ddd22d657c44"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -19572,13 +19479,9 @@
       "zone": "October",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 3066000,
+      "priceMin": 5223000,
       "unitTypes": [
-        "Apartment",
-        "Medical",
-        "Penthouse",
-        "Duplex",
-        "Studio"
+        "apartment"
       ],
       "areaMin": 82,
       "areaMax": 359,
@@ -19590,22 +19493,16 @@
         5,
         6
       ],
-      "paymentPlan": "6% Down Payment, 5 Years Installments",
-      "downPayment": 6,
-      "installmentYears": 5,
+      "paymentPlan": "15% Down Payment",
+      "downPayment": 15,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/653-ashgar-city",
-            "observedPrice": 3066000,
-            "sourceId": "nawy:653"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/igi-real-estate/ashgar-residence",
@@ -19613,7 +19510,7 @@
             "sourceId": "property-finder:c24420a3-1b2f-417e-9dec-c778bdec4216"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -21692,11 +21589,10 @@
       "zone": "October",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 11971200,
+      "priceMin": 19509336,
       "unitTypes": [
-        "Retail",
-        "Townhouse",
-        "Administrative"
+        "townhouse",
+        "villa"
       ],
       "areaMin": 77,
       "areaMax": 335,
@@ -21708,30 +21604,24 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 6 Years Installments",
+      "paymentPlan": "10% Down Payment",
       "downPayment": 10,
-      "installmentYears": 6,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/879-gates-prive",
-            "observedPrice": 11971200,
-            "sourceId": "nawy:879"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/gates-developments/gates-prive",
-            "observedPrice": 11971200,
+            "observedPrice": 19509336,
             "sourceId": "property-finder:54b74660-08da-4d85-a252-54184468a150"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -24765,17 +24655,9 @@
       "layouts": [
         "https://cityedgedevelopments.com/project/north-edge-towers"
       ],
-      "priceMin": 6428000,
+      "priceMin": 13118000,
       "unitTypes": [
-        "Apartment",
-        "Retail",
-        "Chalet",
-        "Villa",
-        "Duplex",
-        "Townhouse",
-        "Penthouse",
-        "Studio",
-        "Twinhouse"
+        "apartment"
       ],
       "areaMin": 73,
       "areaMax": 321,
@@ -24787,30 +24669,24 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 3,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/north-edge-towers",
-            "observedPrice": 6428000,
+            "observedPrice": 13118000,
             "sourceId": "property-finder:7ca04720-01fd-4d19-bc02-227143c86f70"
-          },
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/231-north-edge-new-alamein",
-            "observedPrice": 7716000,
-            "sourceId": "nawy:231"
           }
         ],
-        "updatedAt": "2026-12-07T12:31:24.781Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -26045,9 +25921,11 @@
       "layouts": [
         "https://alahlysabbour.com/en/project/gaia"
       ],
-      "priceMin": 13800000,
+      "priceMin": 25245000,
       "unitTypes": [
-        "Cabin"
+        "apartment",
+        "duplex",
+        "townhouse"
       ],
       "areaMin": 77,
       "areaMax": 338,
@@ -26059,22 +25937,16 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 8,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "verified",
-        "sourceCount": 2,
+        "confidence": "high",
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1156-gaia-cabanas",
-            "observedPrice": 13800000,
-            "sourceId": "nawy:1156"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/al-ahly-sabbour-developments/gaia",
@@ -26082,7 +25954,7 @@
             "sourceId": "property-finder:f45536e8-eb14-47f9-bb76-d0c2b23307ba"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -28750,15 +28622,12 @@
       "amenities": "Crystal Lagoons, Wellness Spa, Commercial Strip, Beach Clubhouse",
       "masterplan": "https://tatweermisr.com/project/d-bay",
       "layouts": "https://tatweermisr.com/project/d-bay",
-      "priceMin": 7167000,
+      "priceMin": 47166000,
       "unitTypes": [
-        "Chalet",
-        "Villa",
-        "Apartment",
-        "Twinhouse",
-        "Duplex",
-        "Cabin",
-        "Studio"
+        "apartment",
+        "townhouse",
+        "villa",
+        "penthouse"
       ],
       "areaMin": 77,
       "areaMax": 339,
@@ -28770,22 +28639,16 @@
         5,
         6
       ],
-      "paymentPlan": "15% Down Payment, 9 Years Installments",
-      "downPayment": 15,
-      "installmentYears": 9,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/452-d-bay",
-            "observedPrice": 7167000,
-            "sourceId": "nawy:452"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/tatweer-misr/d-bay",
@@ -28793,7 +28656,7 @@
             "sourceId": "property-finder:b4d78958-deee-40dc-807e-17bb457bbe1f"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -29972,14 +29835,12 @@
       "zone": "Zayed",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 7130000,
+      "priceMin": 37476476,
       "unitTypes": [
-        "Townhouse",
-        "Villa",
-        "Office",
-        "Duplex",
-        "Twinhouse",
-        "Medical"
+        "apartment",
+        "villa",
+        "townhouse",
+        "duplex"
       ],
       "areaMin": 95,
       "areaMax": 378,
@@ -29991,30 +29852,24 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 5 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 5,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "verified",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/etapa-compound",
-            "observedPrice": 7130000,
+            "observedPrice": 37476476,
             "sourceId": "property-finder:a2754439-b7d8-4cba-bc5b-a43a68bbdd4a"
-          },
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/243-etapa",
-            "observedPrice": 30023573,
-            "sourceId": "nawy:243"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -30634,7 +30489,7 @@
       "zone": "New Heliopolis",
       "status": "Under Construction",
       "type": "commercial",
-      "priceMin": 28040000,
+      "priceMin": 10928000,
       "unitTypes": [
         "Apartment",
         "Villa",
@@ -30658,11 +30513,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/sodic/sodic-east",
-            "observedPrice": 28040000,
+            "observedPrice": 10928000,
             "sourceId": "property-finder:ba8f3a62-5fba-480a-95af-22786d712b06"
           }
         ],
-        "updatedAt": "2026-11-25T02:51:09.186Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -30806,7 +30661,7 @@
       "zone": "Shorouk",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 5300000,
+      "priceMin": 17900000,
       "unitTypes": [
         "Apartment",
         "Townhouse",
@@ -30827,22 +30682,16 @@
         5,
         6
       ],
-      "paymentPlan": "0% Down Payment, 6 Years Installments",
-      "downPayment": 0,
-      "installmentYears": 6,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/219-al-burouj",
-            "observedPrice": 5300000,
-            "sourceId": "nawy:219"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/imkan-misr/al-burouj-phase-3",
@@ -30850,7 +30699,7 @@
             "sourceId": "property-finder:a6ae4702-08eb-497f-8674-f13f1a1dc3d1"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -33467,15 +33316,10 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 15700000,
+      "priceMin": 55000000,
       "unitTypes": [
-        "Apartment",
-        "Villa",
-        "Administrative",
-        "Twinhouse",
-        "Duplex",
-        "Office",
-        "Penthouse"
+        "villa",
+        "townhouse"
       ],
       "areaMin": 83,
       "areaMax": 416,
@@ -33487,22 +33331,16 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/278-swanlake-residences",
-            "observedPrice": 15700000,
-            "sourceId": "nawy:278"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/hassan-allam-holding/the-scarlet-in-swanlake",
@@ -33510,7 +33348,7 @@
             "sourceId": "property-finder:319f5191-b2f2-4530-8720-25343969b6bc"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -34308,15 +34146,9 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 15700000,
+      "priceMin": 74737500,
       "unitTypes": [
-        "Apartment",
-        "Villa",
-        "Administrative",
-        "Twinhouse",
-        "Duplex",
-        "Office",
-        "Penthouse"
+        "villa"
       ],
       "areaMin": 88,
       "areaMax": 441,
@@ -34328,22 +34160,16 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
-      "downPayment": 5,
-      "installmentYears": 10,
+      "paymentPlan": "10% Down Payment",
+      "downPayment": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/278-swanlake-residences",
-            "observedPrice": 15700000,
-            "sourceId": "nawy:278"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/hassan-allam-holding/the-selina-swanlake",
@@ -34351,7 +34177,7 @@
             "sourceId": "property-finder:2e4d3e12-0a36-49f3-bafd-f8604afceb85"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -35380,7 +35206,7 @@
       "zone": "New Capital",
       "status": "Delivered",
       "type": "commercial",
-      "priceMin": 3846908,
+      "priceMin": 4225000,
       "unitTypes": [
         "duplex",
         "villa",
@@ -35402,11 +35228,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/eltaamer-arabian/rivan",
-            "observedPrice": 3846908,
+            "observedPrice": 4225000,
             "sourceId": "property-finder:659fccd8-7346-4226-8e53-e1500174c4aa"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -39884,15 +39710,10 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 9870000,
+      "priceMin": 30000000,
       "unitTypes": [
-        "Apartment",
-        "Villa",
-        "Administrative",
-        "Chalet",
-        "Townhouse",
-        "Twinhouse",
-        "Penthouse"
+        "villa",
+        "townhouse"
       ],
       "areaMin": 85,
       "areaMax": 427,
@@ -39904,22 +39725,16 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/764-city-gate",
-            "observedPrice": 9870000,
-            "sourceId": "nawy:764"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/qatari-diar/jade-hills",
@@ -39927,7 +39742,7 @@
             "sourceId": "property-finder:9dcdc9e2-d493-4f9c-a30d-c76ee15a24f1"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -40060,14 +39875,9 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 19769341,
+      "priceMin": 51900000,
       "unitTypes": [
-        "Chalet",
-        "Townhouse",
-        "Villa",
-        "Twinhouse",
-        "Duplex",
-        "Loft"
+        "villa"
       ],
       "areaMin": 86,
       "areaMax": 375,
@@ -40079,22 +39889,16 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 8 Years Installments",
+      "paymentPlan": "10% Down Payment",
       "downPayment": 10,
-      "installmentYears": 8,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1263-beit-al-bahr",
-            "observedPrice": 19769341,
-            "sourceId": "nawy:1263"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/beit-al-bahr-developments/hills-beit-al-bahr",
@@ -40102,7 +39906,7 @@
             "sourceId": "property-finder:e5224c43-debe-4e96-a894-56aff278c75c"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -41302,7 +41106,7 @@
       "zone": "Zayed",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 7874000,
+      "priceMin": 8681153,
       "unitTypes": [
         "villa"
       ],
@@ -41329,11 +41133,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/mountain-view-and-palm-hills-and-sky-nations/jirian",
-            "observedPrice": 7874000,
+            "observedPrice": 8681153,
             "sourceId": "property-finder:95123a48-3c2e-4974-aae7-3b6c9f3670cf"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -41344,7 +41148,7 @@
       "zone": "Zayed",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 7874000,
+      "priceMin": 8681153,
       "unitTypes": [
         "villa"
       ],
@@ -41371,11 +41175,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/mountain-view-and-palm-hills-and-sky-nations/jirian",
-            "observedPrice": 7874000,
+            "observedPrice": 8681153,
             "sourceId": "property-finder:95123a48-3c2e-4974-aae7-3b6c9f3670cf"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -43715,7 +43519,7 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 5800000,
+      "priceMin": 5826000,
       "unitTypes": [
         "townhouse",
         "apartment",
@@ -43742,11 +43546,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/al-qamzi/seazen",
-            "observedPrice": 5800000,
+            "observedPrice": 5826000,
             "sourceId": "property-finder:18a5f31b-25c0-47a0-82f4-1edbd56fb168"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -43757,7 +43561,7 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 5800000,
+      "priceMin": 5826000,
       "unitTypes": [
         "townhouse",
         "apartment",
@@ -43784,11 +43588,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/al-qamzi/seazen",
-            "observedPrice": 5800000,
+            "observedPrice": 5826000,
             "sourceId": "property-finder:18a5f31b-25c0-47a0-82f4-1edbd56fb168"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -43996,7 +43800,7 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "commercial",
-      "priceMin": 2900000,
+      "priceMin": 2950000,
       "unitTypes": [
         "apartment"
       ],
@@ -44016,11 +43820,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/menassat-developments/begonia-residence",
-            "observedPrice": 2900000,
+            "observedPrice": 2950000,
             "sourceId": "property-finder:e9d3a1be-8498-477c-92fd-80c40417f5f0"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -45909,7 +45713,7 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 8471397,
+      "priceMin": 15095000,
       "unitTypes": [
         "apartment",
         "duplex"
@@ -45937,11 +45741,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/tbk-developments/90-avenue",
-            "observedPrice": 8471397,
+            "observedPrice": 15095000,
             "sourceId": "property-finder:d685693e-db16-4478-a55f-30fd8a962c0d"
           }
         ],
-        "updatedAt": "2026-11-24T02:51:13.980Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -45952,7 +45756,7 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 8471397,
+      "priceMin": 15095000,
       "unitTypes": [
         "apartment",
         "duplex"
@@ -45980,11 +45784,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/tbk-developments/90-avenue",
-            "observedPrice": 8471397,
+            "observedPrice": 15095000,
             "sourceId": "property-finder:d685693e-db16-4478-a55f-30fd8a962c0d"
           }
         ],
-        "updatedAt": "2026-11-24T02:51:13.980Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -45995,7 +45799,7 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 8471397,
+      "priceMin": 15095000,
       "unitTypes": [
         "apartment",
         "duplex"
@@ -46023,11 +45827,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/tbk-developments/90-avenue",
-            "observedPrice": 8471397,
+            "observedPrice": 15095000,
             "sourceId": "property-finder:d685693e-db16-4478-a55f-30fd8a962c0d"
           }
         ],
-        "updatedAt": "2026-11-24T02:51:13.980Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -47031,14 +46835,9 @@
       "zone": "Zayed",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 9871000,
+      "priceMin": 35500000,
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Villa",
-        "Studio",
-        "Loft",
-        "Duplex"
+        "villa"
       ],
       "areaMin": 101,
       "areaMax": 403,
@@ -47050,22 +46849,16 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 8,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1032-hills-of-one",
-            "observedPrice": 9871000,
-            "sourceId": "nawy:1032"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/people-and-places-developments/hills-of-one",
@@ -47073,7 +46866,7 @@
             "sourceId": "property-finder:25617a51-22b9-49c2-a3be-0bfb3c362242"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -47084,14 +46877,9 @@
       "zone": "Zayed",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 9871000,
+      "priceMin": 35500000,
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Villa",
-        "Studio",
-        "Loft",
-        "Duplex"
+        "villa"
       ],
       "areaMin": 109,
       "areaMax": 437,
@@ -47103,22 +46891,16 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 8,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1032-hills-of-one",
-            "observedPrice": 9871000,
-            "sourceId": "nawy:1032"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/people-and-places-developments/hills-of-one",
@@ -47126,7 +46908,7 @@
             "sourceId": "property-finder:25617a51-22b9-49c2-a3be-0bfb3c362242"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -47532,12 +47314,11 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 12416284,
+      "priceMin": 53028424,
       "unitTypes": [
-        "Duplex",
-        "Apartment",
-        "Villa",
-        "Twinhouse"
+        "villa",
+        "penthouse",
+        "apartment"
       ],
       "areaMin": 85,
       "areaMax": 426,
@@ -47549,30 +47330,24 @@
         5,
         6
       ],
-      "paymentPlan": "15% Down Payment, 7 Years Installments",
-      "downPayment": 15,
-      "installmentYears": 7,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/madinet-masr/kinda",
-            "observedPrice": 12416284,
-            "sourceId": "property-finder:f8c2bb23-6cbc-4780-b3dd-70d371330f5d"
-          },
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/399-kinda",
             "observedPrice": 53028424,
-            "sourceId": "nawy:399"
+            "sourceId": "property-finder:f8c2bb23-6cbc-4780-b3dd-70d371330f5d"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -47583,7 +47358,7 @@
       "zone": "New Capital",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 2340000,
+      "priceMin": 3900000,
       "unitTypes": [
         "apartment",
         "duplex"
@@ -47611,11 +47386,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/sak-developments/sueno",
-            "observedPrice": 2340000,
+            "observedPrice": 3900000,
             "sourceId": "property-finder:ec9fc025-7e5f-4fc5-8cca-7628bcab36be"
           }
         ],
-        "updatedAt": "2026-09-21T14:51:00.924Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -49556,7 +49331,7 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 5370270,
+      "priceMin": 3258585,
       "unitTypes": [
         "apartment"
       ],
@@ -49570,8 +49345,8 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment",
-      "downPayment": 10,
+      "paymentPlan": "15% Down Payment",
+      "downPayment": 15,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -49583,11 +49358,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/el-mansour-developments/makany",
-            "observedPrice": 5370270,
+            "observedPrice": 3258585,
             "sourceId": "property-finder:30e9d3b2-0eff-44cd-9d0b-a4f4bd126b81"
           }
         ],
-        "updatedAt": "2026-09-21T14:51:00.924Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -49890,34 +49665,24 @@
       "zone": "New Capital",
       "status": "Under Construction",
       "type": "commercial",
-      "priceMin": 1022950,
+      "priceMin": 3962000,
       "unitTypes": [
-        "Apartment",
-        "Retail",
-        "Medical",
-        "Office",
-        "Administrative",
-        "Duplex"
+        "apartment",
+        "duplex"
       ],
       "areaMin": 71,
       "areaMax": 305,
       "bedrooms": [],
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
-      "downPayment": 0,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/730-de-joya--1",
-            "observedPrice": 1022950,
-            "sourceId": "nawy:730"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/de-joya",
@@ -49925,7 +49690,7 @@
             "sourceId": "property-finder:0bfe8624-0bb6-48aa-a8d3-ddd22d657c44"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -61062,42 +60827,32 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Retail",
-        "Penthouse",
-        "Administrative",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 15,
-      "installmentYears": 6,
-      "paymentPlan": "15% Down Payment, 6 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "15% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2320",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 9800000,
+      "priceMin": 15580000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/207-el-patio-oro",
-            "observedPrice": 9800000,
-            "sourceId": "nawy:207"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/el-patio-oro",
-            "observedPrice": 9800000,
+            "observedPrice": 15580000,
             "sourceId": "property-finder:3339d60b-648c-4dba-8667-76ac9451d4fd"
           }
         ],
-        "updatedAt": "2026-12-07T12:31:24.781Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -61109,42 +60864,32 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Retail",
-        "Penthouse",
-        "Administrative",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 15,
-      "installmentYears": 6,
-      "paymentPlan": "15% Down Payment, 6 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "15% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2319",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 9800000,
+      "priceMin": 15580000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/207-el-patio-oro",
-            "observedPrice": 9800000,
-            "sourceId": "nawy:207"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/el-patio-oro",
-            "observedPrice": 9800000,
+            "observedPrice": 15580000,
             "sourceId": "property-finder:3339d60b-648c-4dba-8667-76ac9451d4fd"
           }
         ],
-        "updatedAt": "2026-12-07T12:31:24.781Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -61156,42 +60901,32 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Retail",
-        "Penthouse",
-        "Administrative",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 15,
-      "installmentYears": 6,
-      "paymentPlan": "15% Down Payment, 6 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "15% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2318",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 9800000,
+      "priceMin": 15580000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/207-el-patio-oro",
-            "observedPrice": 9800000,
-            "sourceId": "nawy:207"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/el-patio-oro",
-            "observedPrice": 9800000,
+            "observedPrice": 15580000,
             "sourceId": "property-finder:3339d60b-648c-4dba-8667-76ac9451d4fd"
           }
         ],
-        "updatedAt": "2026-12-07T12:31:24.781Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -63922,43 +63657,35 @@
       "status": "Available",
       "type": "commercial",
       "unitTypes": [
-        "Townhouse",
-        "Villa",
-        "Office",
-        "Duplex",
-        "Twinhouse",
-        "Medical"
+        "apartment",
+        "villa",
+        "townhouse",
+        "duplex"
       ],
       "downPayment": 5,
-      "installmentYears": 5,
-      "paymentPlan": "5% Down Payment, 5 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2517",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 7130000,
+      "priceMin": 37476476,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/etapa-compound",
-            "observedPrice": 7130000,
+            "observedPrice": 37476476,
             "sourceId": "property-finder:a2754439-b7d8-4cba-bc5b-a43a68bbdd4a"
-          },
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/243-etapa",
-            "observedPrice": 30023573,
-            "sourceId": "nawy:243"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -65078,7 +64805,7 @@
         "sourceId": "nawy-inventory:2006",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 7535270,
+      "priceMin": 4865910,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -65089,11 +64816,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/wadi-degla/club-town",
-            "observedPrice": 7535270,
+            "observedPrice": 4865910,
             "sourceId": "property-finder:d8512688-b770-49e6-8c0c-2cb681cc0691"
           }
         ],
-        "updatedAt": "2026-09-23T02:53:48.002Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -65716,28 +65443,22 @@
         "Twinhouse",
         "Studio"
       ],
-      "downPayment": 0,
-      "installmentYears": 6,
-      "paymentPlan": "0% Down Payment, 6 Years Installments",
+      "downPayment": 5,
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2352",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 5300000,
+      "priceMin": 17900000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/219-al-burouj",
-            "observedPrice": 5300000,
-            "sourceId": "nawy:219"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/imkan-misr/al-burouj-phase-3",
@@ -65745,7 +65466,7 @@
             "sourceId": "property-finder:a6ae4702-08eb-497f-8674-f13f1a1dc3d1"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -67114,35 +66835,25 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Retail",
-        "Medical",
-        "Office",
-        "Administrative",
-        "Duplex"
+        "apartment",
+        "duplex"
       ],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:730",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 1022950,
+      "priceMin": 3962000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/730-de-joya--1",
-            "observedPrice": 1022950,
-            "sourceId": "nawy:730"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/de-joya",
@@ -67150,7 +66861,7 @@
             "sourceId": "property-finder:0bfe8624-0bb6-48aa-a8d3-ddd22d657c44"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -68456,39 +68167,33 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Administrative"
+        "apartment",
+        "penthouse"
       ],
       "downPayment": 5,
-      "installmentYears": 10,
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2072",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 3600000,
+      "priceMin": 6341000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/paragon-developments/sumou-boulevard",
-            "observedPrice": 3600000,
+            "observedPrice": 6341000,
             "sourceId": "property-finder:094f13af-d03c-4143-b31b-37658a27dc57"
-          },
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/2072-sumoublvd",
-            "observedPrice": 6918000,
-            "sourceId": "nawy:2072"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -69325,7 +69030,7 @@
         "sourceId": "nawy-inventory:1566",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 1762200,
+      "priceMin": 2750000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -69336,11 +69041,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/zg-developments/flw",
-            "observedPrice": 1762200,
+            "observedPrice": 2750000,
             "sourceId": "property-finder:dfcc40a7-a2ce-46a9-b324-c516ee4930c7"
           }
         ],
-        "updatedAt": "2026-09-23T02:53:48.002Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -70172,7 +69877,7 @@
         "sourceId": "nawy-inventory:1387",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 7951361,
+      "priceMin": 15200000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -70183,11 +69888,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/malvern-devleopment/parkdale-compound",
-            "observedPrice": 7951361,
+            "observedPrice": 15200000,
             "sourceId": "property-finder:70b139d5-2a99-4cce-8f69-6da900704626"
           }
         ],
-        "updatedAt": "2026-09-23T02:53:48.002Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -70584,7 +70289,7 @@
         "sourceId": "nawy-inventory:1344",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 4708000,
+      "priceMin": 8560000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -70595,11 +70300,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/al-masria-development/isola-centra",
-            "observedPrice": 4708000,
+            "observedPrice": 8560000,
             "sourceId": "property-finder:75179e5a-d801-4999-9260-1d5b7291a0ef"
           }
         ],
-        "updatedAt": "2026-11-24T02:51:13.980Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -71213,7 +70918,7 @@
         "sourceId": "nawy-inventory:604",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 8880000,
+      "priceMin": 5531867,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -71224,11 +70929,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/nakheel-developments/double-two-tower",
-            "observedPrice": 8880000,
+            "observedPrice": 5531867,
             "sourceId": "property-finder:76d9d82d-ce29-4a0a-8b4e-6ee15853512b"
           }
         ],
-        "updatedAt": "2026-10-21T02:56:19.761Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -71366,7 +71071,7 @@
         "sourceId": "nawy-inventory:448",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 3846908,
+      "priceMin": 4225000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -71377,11 +71082,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/eltaamer-arabian/rivan",
-            "observedPrice": 3846908,
+            "observedPrice": 4225000,
             "sourceId": "property-finder:659fccd8-7346-4226-8e53-e1500174c4aa"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -71802,7 +71507,7 @@
         "sourceId": "nawy-inventory:1110",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 3821000,
+      "priceMin": 2430000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -71813,11 +71518,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/lasirena-group/la-vento-oyoun-mousa",
-            "observedPrice": 3821000,
+            "observedPrice": 2430000,
             "sourceId": "property-finder:6d9bd991-1f34-4cf2-b4f8-a023457a9825"
           }
         ],
-        "updatedAt": "2026-09-23T02:53:48.002Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {
@@ -75564,39 +75269,33 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Administrative"
+        "apartment",
+        "penthouse"
       ],
       "downPayment": 5,
-      "installmentYears": 10,
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2729",
         "observedAt": "2026-10-01T03:43:21.164Z"
       },
-      "priceMin": 3600000,
+      "priceMin": 6341000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/paragon-developments/sumou-boulevard",
-            "observedPrice": 3600000,
+            "observedPrice": 6341000,
             "sourceId": "property-finder:094f13af-d03c-4143-b31b-37658a27dc57"
-          },
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/2072-sumoublvd",
-            "observedPrice": 6918000,
-            "sourceId": "nawy:2072"
           }
         ],
-        "updatedAt": "2026-12-08T02:51:21.708Z"
+        "updatedAt": "2026-12-10T02:52:14.673Z"
       }
     },
     {

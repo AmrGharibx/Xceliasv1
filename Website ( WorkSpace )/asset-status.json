@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "lastPublishedAt": "2026-11-12T03:28:02.795Z",
+  "lastPublishedAt": "2026-12-10T03:35:02.489Z",
   "inventory": {
     "source": "public project-asset inventory",
-    "usableRecords": 1838,
+    "usableRecords": 1526,
     "sources": [
       {
         "source": "red-assets",
-        "ok": true,
-        "observations": 336
+        "ok": false,
+        "observations": 0
       },
       {
         "source": "property-finder-assets",
         "ok": true,
-        "observations": 1502
+        "observations": 1526
       }
     ]
   },
   "publication": {
-    "matchedProjects": 935,
+    "matchedProjects": 660,
     "imagesAdded": 0,
-    "masterplansAdded": 1,
+    "masterplansAdded": 0,
     "layoutsAdded": 0,
     "detailsCreated": 0,
     "aliasImagesInherited": 0,
@@ -29,9 +29,9 @@
     "applied": true
   },
   "health": {
-    "totalProjects": 2215,
-    "projectsWithImages": 2150,
-    "projectsWithDirectMasterplans": 334,
+    "totalProjects": 2221,
+    "projectsWithImages": 2156,
+    "projectsWithDirectMasterplans": 282,
     "projectsWithDirectLayouts": 0
   },
   "note": "Only direct image assets from a strongly matched project are displayed. Source pages remain internal references until a specific masterplan or layout file can be verified."

@@ -2617,6 +2617,27 @@
         ],
         "updatedAt": "2026-11-16T02:52:53.607Z"
       }
+    },
+    {
+      "name": "GIZA DOWN TOWN",
+      "dev": "Nouvara Developments",
+      "lat": 30.03101031426546,
+      "lng": 31.21581530012037,
+      "zone": "Giza",
+      "status": "Available",
+      "type": "residential",
+      "unitTypes": [
+        "Studio"
+      ],
+      "downPayment": 45,
+      "installmentYears": 10,
+      "paymentPlan": "45% Down Payment, 10 Years Installments",
+      "catalogMeta": {
+        "status": "observed",
+        "sourceId": "nawy-inventory:2555",
+        "observedAt": "2026-12-10T03:34:33.477Z"
+      },
+      "priceMin": 17482500
     }
   ],
   "projectDetails": {
@@ -3530,6 +3551,19 @@
       "layouts": [],
       "images": [
         "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6ad8c65d7358d722b6426c22/La%20Manga%20Luxury%20Homecoming.png"
+      ]
+    },
+    "GIZA DOWN TOWN": {
+      "unitTypes": "Studio",
+      "areas": "",
+      "paymentPlan": "45% Down Payment, 10 Years Installments",
+      "status": "Available",
+      "amenities": "",
+      "description": "Project information is being verified.",
+      "masterplan": "",
+      "layouts": [],
+      "images": [
+        "https://prod-images.nawy.com/processed/inventory/compounds/2555/cover-images/GIZA%20DOWN%20TOWN/high.webp"
       ]
     }
   }

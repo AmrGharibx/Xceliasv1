@@ -58941,6 +58941,119 @@
         ],
         "updatedAt": "2026-11-24T02:51:13.980Z"
       }
+    },
+    {
+      "name": "The Estates Residence",
+      "dev": "SODIC",
+      "lat": 30.074697,
+      "lng": 30.87622,
+      "zone": "New Zayed",
+      "status": "Available",
+      "type": "residential",
+      "unitTypes": [
+        "Apartment",
+        "Townhouse",
+        "Villa",
+        "Duplex",
+        "Twinhouse",
+        "Penthouse"
+      ],
+      "downPayment": 5,
+      "installmentYears": 10,
+      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "catalogMeta": {
+        "status": "observed",
+        "sourceId": "nawy-inventory:664",
+        "observedAt": "2026-12-10T03:34:33.477Z"
+      },
+      "priceMin": 9880000
+    },
+    {
+      "name": "The Estates",
+      "dev": "SODIC",
+      "lat": 30.08172,
+      "lng": 30.878458,
+      "zone": "New Zayed",
+      "status": "Available",
+      "type": "residential",
+      "unitTypes": [
+        "Villa",
+        "Townhouse",
+        "Apartment",
+        "Twinhouse"
+      ],
+      "downPayment": 10,
+      "installmentYears": 10,
+      "paymentPlan": "10% Down Payment, 10 Years Installments",
+      "catalogMeta": {
+        "status": "observed",
+        "sourceId": "nawy-inventory:310",
+        "observedAt": "2026-12-10T03:34:33.477Z"
+      },
+      "priceMin": 73242840
+    },
+    {
+      "name": "O Yard",
+      "dev": "Concrete Development",
+      "lat": 30.035193322597465,
+      "lng": 31.44844162962761,
+      "zone": "New Cairo",
+      "status": "Available",
+      "type": "commercial",
+      "unitTypes": [
+        "Retail",
+        "Administrative"
+      ],
+      "downPayment": 15,
+      "installmentYears": 8,
+      "paymentPlan": "15% Down Payment, 8 Years Installments",
+      "catalogMeta": {
+        "status": "observed",
+        "sourceId": "nawy-inventory:2685",
+        "observedAt": "2026-12-10T03:34:33.477Z"
+      },
+      "priceMin": 6019900
+    },
+    {
+      "name": "Park Valley Nile",
+      "dev": "Efid Development",
+      "lat": 29.956945335278178,
+      "lng": 30.814468384329103,
+      "zone": "El Sheikh Zayed",
+      "status": "Available",
+      "type": "residential",
+      "unitTypes": [
+        "Twinhouse"
+      ],
+      "downPayment": 10,
+      "installmentYears": 14,
+      "paymentPlan": "10% Down Payment, 14 Years Installments",
+      "catalogMeta": {
+        "status": "observed",
+        "sourceId": "nawy-inventory:2784",
+        "observedAt": "2026-12-10T03:34:33.477Z"
+      },
+      "priceMin": 8500000
+    },
+    {
+      "name": "Azzar Infinity",
+      "dev": "Reedy Group",
+      "lat": 30.041795,
+      "lng": 31.545997,
+      "zone": "New Cairo",
+      "status": "Available",
+      "type": "residential",
+      "unitTypes": [
+        "Townhouse"
+      ],
+      "downPayment": 0,
+      "installmentYears": 0,
+      "paymentPlan": "0% Down Payment, 0 Years Installments",
+      "catalogMeta": {
+        "status": "observed",
+        "sourceId": "nawy-inventory:2270",
+        "observedAt": "2026-12-10T03:34:33.477Z"
+      }
     }
   ],
   "projectDetails": {
@@ -73212,7 +73325,7 @@
       ]
     },
     "The Estates Residence": {
-      "unitTypes": "Apartment, Townhouse, Duplex, Twinhouse, Penthouse, Villa",
+      "unitTypes": "Apartment, Townhouse, Villa, Duplex, Twinhouse, Penthouse",
       "areas": "",
       "paymentPlan": "5% Down Payment, 10 Years Installments",
       "status": "Available",
@@ -73261,15 +73374,11 @@
       "status": "Available",
       "amenities": "",
       "description": "Project information is being verified.",
-      "masterplan": "https://red-prod.s3.eu-central-1.amazonaws.com/red/media/projectapp/master_plan/f5a4bbdf-78e4-49a2-8366-e1dd54e80008.png",
+      "masterplan": "",
       "layouts": [],
       "images": [
         "https://prod-images.nawy.com/processed/compound_image/image/1798/high.webp"
-      ],
-      "assetMeta": {
-        "lastEnrichedAt": "2026-11-12T03:28:02.795Z",
-        "sourceId": "red-asset:20"
-      }
+      ]
     },
     "Forty West Phase II": {
       "unitTypes": "",
@@ -76980,6 +77089,45 @@
       "layouts": [],
       "images": [
         "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6ae7575f5b111e456785237e/mercon_16x9.jpg"
+      ]
+    },
+    "O Yard": {
+      "unitTypes": "Retail, Administrative",
+      "areas": "",
+      "paymentPlan": "15% Down Payment, 8 Years Installments",
+      "status": "Available",
+      "amenities": "",
+      "description": "Project information is being verified.",
+      "masterplan": "",
+      "layouts": [],
+      "images": [
+        "https://prod-images.nawy.com/processed/inventory/compounds/2685/gallery/Screenshot%202026-10-28%20152906/high.webp"
+      ]
+    },
+    "Park Valley Nile": {
+      "unitTypes": "Twinhouse",
+      "areas": "",
+      "paymentPlan": "10% Down Payment, 14 Years Installments",
+      "status": "Available",
+      "amenities": "",
+      "description": "Project information is being verified.",
+      "masterplan": "",
+      "layouts": [],
+      "images": [
+        "https://prod-images.nawy.com/processed/inventory/compounds/2784/cover-images/black%20photo/high.webp"
+      ]
+    },
+    "Azzar Infinity": {
+      "unitTypes": "Townhouse",
+      "areas": "",
+      "paymentPlan": "0% Down Payment, 0 Years Installments",
+      "status": "Available",
+      "amenities": "",
+      "description": "Project information is being verified.",
+      "masterplan": "",
+      "layouts": [],
+      "images": [
+        "https://prod-images.nawy.com/processed/azzar2/files/cover-images/high.webp"
       ]
     }
   }

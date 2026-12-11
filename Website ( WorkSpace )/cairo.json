@@ -7494,7 +7494,7 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 6740000,
+      "priceMin": 21714000,
       "unitTypes": [
         "villa",
         "duplex"
@@ -7522,11 +7522,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/pre-developments/ivoire-east",
-            "observedPrice": 6740000,
+            "observedPrice": 21714000,
             "sourceId": "property-finder:289ddb55-f705-4895-a98e-64ddd45f314f"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-11T02:52:19.726Z"
       }
     },
     {
@@ -12845,7 +12845,7 @@
       "zone": "New Capital",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 4400000,
+      "priceMin": 10556000,
       "unitTypes": [
         "Apartment",
         "Duplex",
@@ -12874,11 +12874,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/new-plan-developments/talah",
-            "observedPrice": 4400000,
+            "observedPrice": 10556000,
             "sourceId": "property-finder:fd4fbcdd-06a7-4220-814b-4f916c3301a4"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-11T02:52:19.726Z"
       }
     },
     {
@@ -14563,7 +14563,7 @@
       "zone": "New Capital",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 4044000,
+      "priceMin": 7087000,
       "unitTypes": [
         "apartment",
         "penthouse"
@@ -14591,11 +14591,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/jade-park",
-            "observedPrice": 4044000,
+            "observedPrice": 7087000,
             "sourceId": "property-finder:fc9e5561-f028-4e79-b03b-338f718bd6fb"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-11T02:52:19.726Z"
       }
     },
     {
@@ -47086,7 +47086,7 @@
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "verified",
+        "confidence": "high",
         "sourceCount": 1,
         "sources": [
           {
@@ -47096,7 +47096,7 @@
             "sourceId": "property-finder:f962b35c-30e6-4cf5-a9c9-dc0bbba24c7d"
           }
         ],
-        "updatedAt": "2026-12-01T02:55:27.152Z"
+        "updatedAt": "2026-12-11T02:52:19.726Z"
       }
     },
     {
@@ -58951,22 +58951,35 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Villa",
-        "Duplex",
-        "Twinhouse",
-        "Penthouse"
+        "duplex",
+        "penthouse",
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 10,
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:664",
         "observedAt": "2026-12-10T03:34:33.477Z"
       },
-      "priceMin": 9880000
+      "priceMin": 22680000,
+      "priceMeta": {
+        "status": "verified",
+        "kind": "starting-price",
+        "currency": "EGP",
+        "confidence": "high",
+        "sourceCount": 1,
+        "sources": [
+          {
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/sodic/the-estates-phase-two",
+            "observedPrice": 22680000,
+            "sourceId": "property-finder:eb5daf32-2a15-466e-9d24-96bcd0c14733"
+          }
+        ],
+        "updatedAt": "2026-12-11T02:52:19.726Z"
+      }
     },
     {
       "name": "The Estates",
@@ -58977,20 +58990,35 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Villa",
-        "Townhouse",
-        "Apartment",
-        "Twinhouse"
+        "duplex",
+        "penthouse",
+        "apartment"
       ],
-      "downPayment": 10,
-      "installmentYears": 10,
-      "paymentPlan": "10% Down Payment, 10 Years Installments",
+      "downPayment": 5,
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:310",
         "observedAt": "2026-12-10T03:34:33.477Z"
       },
-      "priceMin": 73242840
+      "priceMin": 22680000,
+      "priceMeta": {
+        "status": "verified",
+        "kind": "starting-price",
+        "currency": "EGP",
+        "confidence": "high",
+        "sourceCount": 1,
+        "sources": [
+          {
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/sodic/the-estates-phase-two",
+            "observedPrice": 22680000,
+            "sourceId": "property-finder:eb5daf32-2a15-466e-9d24-96bcd0c14733"
+          }
+        ],
+        "updatedAt": "2026-12-11T02:52:19.726Z"
+      }
     },
     {
       "name": "O Yard",
@@ -59026,14 +59054,30 @@
         "Twinhouse"
       ],
       "downPayment": 10,
-      "installmentYears": 14,
-      "paymentPlan": "10% Down Payment, 14 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "10% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2784",
         "observedAt": "2026-12-10T03:34:33.477Z"
       },
-      "priceMin": 8500000
+      "priceMin": 6500000,
+      "priceMeta": {
+        "status": "verified",
+        "kind": "starting-price",
+        "currency": "EGP",
+        "confidence": "high",
+        "sourceCount": 1,
+        "sources": [
+          {
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/efid-developments/park-valley-compound",
+            "observedPrice": 6500000,
+            "sourceId": "property-finder:a9c70065-8b07-40ae-87e1-1e16727e64d0"
+          }
+        ],
+        "updatedAt": "2026-12-11T02:52:19.726Z"
+      }
     },
     {
       "name": "Azzar Infinity",

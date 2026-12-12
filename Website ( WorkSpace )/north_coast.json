@@ -1307,12 +1307,11 @@
       "zone": "Sidi Abdel Rahman",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 12700000,
+      "priceMin": 11860000,
       "unitTypes": [
-        "Chalet",
-        "Twinhouse",
-        "Villa",
-        "Penthouse"
+        "villa",
+        "townhouse",
+        "apartment"
       ],
       "areaMin": 66,
       "areaMax": 283,
@@ -1324,24 +1323,24 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "verified",
+        "confidence": "high",
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/74-telal-north-coast",
-            "observedPrice": 12700000,
-            "sourceId": "nawy:74"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/roya-for-real-estate-company/telal-soul",
+            "observedPrice": 11860000,
+            "sourceId": "property-finder:cd72e6d2-a15c-44ed-abbc-bd6e907ad51c"
           }
         ],
-        "updatedAt": "2026-11-27T12:31:01.366Z"
+        "updatedAt": "2026-12-12T02:52:49.144Z"
       }
     },
     {
@@ -7873,11 +7872,11 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 12000000,
+      "priceMin": 11860000,
       "unitTypes": [
-        "Chalet",
-        "Twin House",
-        "Villa"
+        "villa",
+        "townhouse",
+        "apartment"
       ],
       "areaMin": 77,
       "areaMax": 339,
@@ -7889,8 +7888,8 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment",
-      "downPayment": 0,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -7900,13 +7899,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/30927-telal-soul",
-            "observedPrice": 12000000,
-            "sourceId": "red:30927"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/roya-for-real-estate-company/telal-soul",
+            "observedPrice": 11860000,
+            "sourceId": "property-finder:cd72e6d2-a15c-44ed-abbc-bd6e907ad51c"
           }
         ],
-        "updatedAt": "2026-11-14T00:40:17.014Z"
+        "updatedAt": "2026-12-12T02:52:49.144Z"
       }
     },
     {
@@ -11759,7 +11758,7 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 24031000,
+      "priceMin": 34000000,
       "unitTypes": [
         "Twin House",
         "Villa",
@@ -11779,8 +11778,8 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 8 Years Installments",
-      "downPayment": 0,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -11790,13 +11789,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/11-silversands",
-            "observedPrice": 24031000,
-            "sourceId": "red:11"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/ora-developers/branded-residences-in-silversands-by-ora",
+            "observedPrice": 34000000,
+            "sourceId": "property-finder:e8d85db1-d8bf-4a74-8189-659207850cb0"
           }
         ],
-        "updatedAt": "2026-09-21T14:51:00.924Z"
+        "updatedAt": "2026-12-12T02:52:49.144Z"
       }
     },
     {

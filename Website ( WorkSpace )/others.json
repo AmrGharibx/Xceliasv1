@@ -266,13 +266,10 @@
       "zone": "Port Zone",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 7427460,
+      "priceMin": 8036600,
       "unitTypes": [
-        "Chalet",
-        "Townhouse",
-        "Villa",
-        "Duplex",
-        "Penthouse"
+        "apartment",
+        "villa"
       ],
       "areaMin": 86,
       "areaMax": 375,
@@ -284,9 +281,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
-      "downPayment": 5,
-      "installmentYears": 10,
+      "paymentPlan": "15% Down Payment",
+      "downPayment": 15,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -295,13 +292,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1051-murano-wadi-degla",
-            "observedPrice": 7427460,
-            "sourceId": "nawy:1051"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/wadi-degla/murano-wadi-degla",
+            "observedPrice": 8036600,
+            "sourceId": "property-finder:39b44706-3901-437f-bde2-699ec54675f2"
           }
         ],
-        "updatedAt": "2026-11-27T12:31:01.366Z"
+        "updatedAt": "2026-12-12T02:52:49.144Z"
       }
     },
     {

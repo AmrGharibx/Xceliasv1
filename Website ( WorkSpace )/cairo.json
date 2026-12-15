@@ -2290,12 +2290,7 @@
       "type": "residential",
       "priceMin": 9811000,
       "unitTypes": [
-        "Apartment",
-        "Villa",
-        "Penthouse",
-        "Duplex",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "areaMin": 99,
       "areaMax": 495,
@@ -2305,24 +2300,24 @@
         3,
         4
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "verified",
+        "confidence": "high",
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/477-stone-park",
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/roya-for-real-estate-company/stone-park",
             "observedPrice": 9811000,
-            "sourceId": "nawy:477"
+            "sourceId": "property-finder:eaba5b85-b663-49cc-b094-18fd7afde7a3"
           }
         ],
-        "updatedAt": "2026-11-12T02:51:13.393Z"
+        "updatedAt": "2026-12-15T02:52:39.283Z"
       }
     },
     {
@@ -38152,7 +38147,7 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 9641467,
+      "priceMin": 10510474,
       "unitTypes": [
         "Apartment",
         "Town House",
@@ -38171,7 +38166,7 @@
         6
       ],
       "paymentPlan": "2% Down Payment",
-      "downPayment": 0,
+      "downPayment": 2,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -38181,13 +38176,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/19070-aliva",
-            "observedPrice": 9641467,
-            "sourceId": "red:19070"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/mountain-view/aliva",
+            "observedPrice": 10510474,
+            "sourceId": "property-finder:ae1dae39-d2ee-44da-874c-5a2440d8c991"
           }
         ],
-        "updatedAt": "2026-10-29T02:51:43.562Z"
+        "updatedAt": "2026-12-15T02:52:39.283Z"
       }
     },
     {

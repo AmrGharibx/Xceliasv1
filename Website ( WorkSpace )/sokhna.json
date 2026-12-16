@@ -36,10 +36,13 @@
       "zone": "Zaafarana",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 6890000,
+      "priceMin": 9500000,
       "unitTypes": [
-        "apartment",
-        "penthouse"
+        "Apartment",
+        "Chalet",
+        "Villa",
+        "Studio",
+        "Loft"
       ],
       "areaMin": 73,
       "areaMax": 317,
@@ -51,9 +54,9 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment",
-      "downPayment": 10,
-      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment, 8 Years Installments",
+      "downPayment": 5,
+      "installmentYears": 8,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -62,13 +65,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/can-limon-kai-sokhna",
-            "observedPrice": 6890000,
-            "sourceId": "property-finder:32a6b5ec-de31-4895-943f-14497e63ff82"
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/191-kai-sokhna",
+            "observedPrice": 9500000,
+            "sourceId": "nawy:191"
           }
         ],
-        "updatedAt": "2026-12-12T02:52:49.144Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -294,9 +297,11 @@
       "type": "residential",
       "priceMin": 9954800,
       "unitTypes": [
-        "apartment",
-        "townhouse",
-        "duplex"
+        "Chalet",
+        "Villa",
+        "Duplex",
+        "Apartment",
+        "Studio"
       ],
       "areaMin": 81,
       "areaMax": 354,
@@ -308,16 +313,22 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
-      "downPayment": 5,
-      "installmentYears": 0,
+      "paymentPlan": "10% Down Payment, 8 Years Installments",
+      "downPayment": 10,
+      "installmentYears": 8,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/864-boho-el-sokhna",
+            "observedPrice": 9954800,
+            "sourceId": "nawy:864"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/atric-developments/boho-el-sokhna",
@@ -325,7 +336,7 @@
             "sourceId": "property-finder:47db6ec4-5fbc-475e-96a2-0ad7bd0a62f8"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -366,7 +377,8 @@
       "type": "residential",
       "priceMin": 11500000,
       "unitTypes": [
-        "apartment"
+        "Chalet",
+        "Twinhouse"
       ],
       "areaMin": 73,
       "areaMax": 321,
@@ -378,16 +390,22 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
+      "paymentPlan": "5% Down Payment, 7 Years Installments",
       "downPayment": 5,
-      "installmentYears": 0,
+      "installmentYears": 7,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/16-la-vista-gardens",
+            "observedPrice": 11500000,
+            "sourceId": "nawy:16"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/la-vista-gardens",
@@ -395,7 +413,7 @@
             "sourceId": "property-finder:554807a6-0456-467e-ac17-92967e27397a"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -464,7 +482,10 @@
       "type": "residential",
       "priceMin": 9000000,
       "unitTypes": [
-        "apartment"
+        "Chalet",
+        "Townhouse",
+        "Villa",
+        "Penthouse"
       ],
       "areaMin": 75,
       "areaMax": 328,
@@ -476,24 +497,30 @@
         5,
         6
       ],
-      "paymentPlan": "0% Down Payment",
-      "downPayment": 0,
-      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment, 8 Years Installments",
+      "downPayment": 5,
+      "installmentYears": 8,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/la-vista-topaz-resort",
             "observedPrice": 9000000,
             "sourceId": "property-finder:a73ea1ae-9c9a-4df1-a670-fdff66e2e55f"
+          },
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/225-la-vista-topaz",
+            "observedPrice": 13600000,
+            "sourceId": "nawy:225"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -504,10 +531,10 @@
       "zone": "Zaafarana",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 9450000,
+      "priceMin": 9400000,
       "unitTypes": [
-        "villa",
-        "apartment"
+        "Chalet",
+        "Twinhouse"
       ],
       "areaMin": 85,
       "areaMax": 372,
@@ -519,16 +546,22 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
+      "paymentPlan": "5% Down Payment, 8 Years Installments",
       "downPayment": 5,
-      "installmentYears": 0,
+      "installmentYears": 8,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/599-la-vista-6",
+            "observedPrice": 9400000,
+            "sourceId": "nawy:599"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/la-vista-6",
@@ -536,7 +569,7 @@
             "sourceId": "property-finder:c01ccd91-6140-4733-8c46-253cfb115a2a"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -805,10 +838,9 @@
       "zone": "Galala",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 5010200,
+      "priceMin": 6850800,
       "unitTypes": [
-        "apartment",
-        "duplex"
+        "Chalet"
       ],
       "areaMin": 73,
       "areaMax": 318,
@@ -820,24 +852,24 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment",
-      "downPayment": 10,
-      "installmentYears": 0,
+      "paymentPlan": "40% Down Payment, 4 Years Installments",
+      "downPayment": 40,
+      "installmentYears": 4,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "high",
+        "confidence": "verified",
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/new-jersey-developments/jura-el-galala",
-            "observedPrice": 5010200,
-            "sourceId": "property-finder:ad5b79e6-e7d5-4d7d-a59e-a6589141d41a"
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/1342-jura",
+            "observedPrice": 6850800,
+            "sourceId": "nawy:1342"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -1019,7 +1051,11 @@
       "type": "residential",
       "priceMin": 8332000,
       "unitTypes": [
-        "townhouse"
+        "Chalet",
+        "Townhouse",
+        "Duplex",
+        "Apartment",
+        "Studio"
       ],
       "areaMin": 79,
       "areaMax": 347,
@@ -1031,16 +1067,22 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
+      "paymentPlan": "5% Down Payment, 9 Years Installments",
       "downPayment": 5,
-      "installmentYears": 0,
+      "installmentYears": 9,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/355-baymount",
+            "observedPrice": 8332000,
+            "sourceId": "nawy:355"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/maven-developments/baymount",
@@ -1048,7 +1090,7 @@
             "sourceId": "property-finder:7952cf7d-a34a-432d-b5ae-85a58b4f849e"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -1076,24 +1118,30 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
-      "downPayment": 5,
-      "installmentYears": 0,
+      "paymentPlan": "30% Down Payment, 12 Years Installments",
+      "downPayment": 30,
+      "installmentYears": 12,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/dm-developments/the-groove-resort",
             "observedPrice": 6400000,
             "sourceId": "property-finder:e453bd30-4a43-4266-8cde-75e8a0e39225"
+          },
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/392-the-groove",
+            "observedPrice": 6571250,
+            "sourceId": "nawy:392"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -1431,7 +1479,8 @@
       "type": "residential",
       "priceMin": 4000000,
       "unitTypes": [
-        "apartment"
+        "Chalet",
+        "Duplex"
       ],
       "areaMin": 62,
       "areaMax": 258,
@@ -1443,16 +1492,22 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
-      "downPayment": 5,
-      "installmentYears": 0,
+      "paymentPlan": "20% Down Payment, 6 Years Installments",
+      "downPayment": 20,
+      "installmentYears": 6,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/728-lasirena-palm-beach",
+            "observedPrice": 4000000,
+            "sourceId": "nawy:728"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/lasirena-group/lasirena-palm-beach",
@@ -1460,7 +1515,7 @@
             "sourceId": "property-finder:2d810769-f1f9-4eaf-acc6-56d081602cb1"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -1561,8 +1616,13 @@
       "type": "residential",
       "priceMin": 4880000,
       "unitTypes": [
-        "townhouse",
-        "apartment"
+        "Chalet",
+        "Twinhouse",
+        "Apartment",
+        "Studio",
+        "Townhouse",
+        "Villa",
+        "Duplex"
       ],
       "areaMin": 58,
       "areaMax": 243,
@@ -1574,16 +1634,22 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
+      "paymentPlan": "5% Down Payment, 10 Years Installments",
       "downPayment": 5,
-      "installmentYears": 0,
+      "installmentYears": 10,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "verified",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/87-telal-sokhna",
+            "observedPrice": 4880000,
+            "sourceId": "nawy:87"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/roya-for-real-estate-company/telal-sokhna",
@@ -1591,7 +1657,7 @@
             "sourceId": "property-finder:3bbb374c-8801-4dbe-90fa-0eb7d6d0efa7"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -1964,7 +2030,8 @@
       "type": "residential",
       "priceMin": 4000000,
       "unitTypes": [
-        "apartment"
+        "Chalet",
+        "Duplex"
       ],
       "areaMin": 63,
       "areaMax": 262,
@@ -1976,16 +2043,22 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
-      "downPayment": 5,
-      "installmentYears": 0,
+      "paymentPlan": "20% Down Payment, 6 Years Installments",
+      "downPayment": 20,
+      "installmentYears": 6,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "verified",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/728-lasirena-palm-beach",
+            "observedPrice": 4000000,
+            "sourceId": "nawy:728"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/lasirena-group/lasirena-palm-beach",
@@ -1993,7 +2066,7 @@
             "sourceId": "property-finder:2d810769-f1f9-4eaf-acc6-56d081602cb1"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -2006,9 +2079,11 @@
       "type": "residential",
       "priceMin": 9954800,
       "unitTypes": [
-        "apartment",
-        "townhouse",
-        "duplex"
+        "Chalet",
+        "Villa",
+        "Duplex",
+        "Apartment",
+        "Studio"
       ],
       "areaMin": 64,
       "areaMax": 268,
@@ -2020,16 +2095,22 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
-      "downPayment": 5,
-      "installmentYears": 0,
+      "paymentPlan": "10% Down Payment, 8 Years Installments",
+      "downPayment": 10,
+      "installmentYears": 8,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "verified",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/864-boho-el-sokhna",
+            "observedPrice": 9954800,
+            "sourceId": "nawy:864"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/atric-developments/boho-el-sokhna",
@@ -2037,7 +2118,7 @@
             "sourceId": "property-finder:47db6ec4-5fbc-475e-96a2-0ad7bd0a62f8"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -2232,8 +2313,10 @@
       "type": "residential",
       "priceMin": 11300000,
       "unitTypes": [
-        "villa",
-        "apartment"
+        "Chalet",
+        "Townhouse",
+        "Twinhouse",
+        "Penthouse"
       ],
       "areaMin": 57,
       "areaMax": 237,
@@ -2245,16 +2328,22 @@
         5,
         6
       ],
-      "paymentPlan": "20% Down Payment",
-      "downPayment": 20,
-      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment, 6 Years Installments",
+      "downPayment": 5,
+      "installmentYears": 6,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "verified",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/220-la-vista-ray",
+            "observedPrice": 11300000,
+            "sourceId": "nawy:220"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/la-vista-ray",
@@ -2262,7 +2351,7 @@
             "sourceId": "property-finder:23e00920-92f3-4bc2-ae95-9753636142c1"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -2447,8 +2536,16 @@
       "type": "residential",
       "priceMin": 6575000,
       "unitTypes": [
-        "apartment",
-        "villa"
+        "Apartment",
+        "Chalet",
+        "Villa",
+        "Studio",
+        "Loft",
+        "Penthouse",
+        "Townhouse",
+        "Twinhouse",
+        "Duplex",
+        "Cabin"
       ],
       "areaMin": 58,
       "areaMax": 243,
@@ -2460,24 +2557,30 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
-      "downPayment": 5,
-      "installmentYears": 0,
+      "paymentPlan": "10% Down Payment, 9 Years Installments",
+      "downPayment": 10,
+      "installmentYears": 9,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/tatweer-misr/phia-il-monte-galala",
             "observedPrice": 6575000,
             "sourceId": "property-finder:16785ace-641e-497b-ab02-76b2a194b70b"
+          },
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/90-il-monte-galala",
+            "observedPrice": 7705000,
+            "sourceId": "nawy:90"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -2751,9 +2854,9 @@
       "zone": "Sokhna",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 7708000,
+      "priceMin": 6850800,
       "unitTypes": [
-        "Apartment"
+        "apartment"
       ],
       "areaMin": 62,
       "areaMax": 258,
@@ -2765,24 +2868,24 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 8,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "verified",
+        "confidence": "high",
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1921-jura-phase-2",
-            "observedPrice": 7708000,
-            "sourceId": "nawy:1921"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/new-jersey-developments/jura-phase-2",
+            "observedPrice": 6850800,
+            "sourceId": "property-finder:952bf2f8-5ee6-47c9-9956-2c1236bf4bc4"
           }
         ],
-        "updatedAt": "2026-09-21T14:51:00.924Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -2977,10 +3080,13 @@
       "zone": "Sokhna",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 8036600,
+      "priceMin": 7427460,
       "unitTypes": [
-        "apartment",
-        "villa"
+        "Chalet",
+        "Townhouse",
+        "Villa",
+        "Duplex",
+        "Penthouse"
       ],
       "areaMin": 58,
       "areaMax": 242,
@@ -2992,16 +3098,22 @@
         5,
         6
       ],
-      "paymentPlan": "15% Down Payment",
-      "downPayment": 15,
-      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "downPayment": 5,
+      "installmentYears": 10,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/1051-murano-wadi-degla",
+            "observedPrice": 7427460,
+            "sourceId": "nawy:1051"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/wadi-degla/murano-wadi-degla",
@@ -3009,7 +3121,7 @@
             "sourceId": "property-finder:39b44706-3901-437f-bde2-699ec54675f2"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -3050,25 +3162,31 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "villa",
-        "apartment"
+        "Chalet",
+        "Twinhouse"
       ],
       "downPayment": 5,
-      "installmentYears": 0,
-      "paymentPlan": "5% Down Payment",
+      "installmentYears": 8,
+      "paymentPlan": "5% Down Payment, 8 Years Installments",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2181",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 9450000,
+      "priceMin": 9400000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/599-la-vista-6",
+            "observedPrice": 9400000,
+            "sourceId": "nawy:599"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/la-vista-6",
@@ -3076,7 +3194,7 @@
             "sourceId": "property-finder:c01ccd91-6140-4733-8c46-253cfb115a2a"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -3206,25 +3324,39 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "apartment",
-        "penthouse"
+        "Apartment",
+        "Chalet",
+        "Villa",
+        "Studio",
+        "Loft",
+        "Penthouse",
+        "Townhouse",
+        "Twinhouse",
+        "Duplex",
+        "Cabin"
       ],
       "downPayment": 10,
-      "installmentYears": 0,
-      "paymentPlan": "10% Down Payment",
+      "installmentYears": 9,
+      "paymentPlan": "10% Down Payment, 9 Years Installments",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:1984",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 10970700,
+      "priceMin": 7705000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/90-il-monte-galala",
+            "observedPrice": 7705000,
+            "sourceId": "nawy:90"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/tatweer-misr/marina-towers",
@@ -3232,7 +3364,7 @@
             "sourceId": "property-finder:d2483468-f1c9-4bbb-937b-132ed4db9e2e"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -3244,25 +3376,39 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "apartment",
-        "penthouse"
+        "Apartment",
+        "Chalet",
+        "Villa",
+        "Studio",
+        "Loft",
+        "Penthouse",
+        "Townhouse",
+        "Twinhouse",
+        "Duplex",
+        "Cabin"
       ],
       "downPayment": 10,
-      "installmentYears": 0,
-      "paymentPlan": "10% Down Payment",
+      "installmentYears": 9,
+      "paymentPlan": "10% Down Payment, 9 Years Installments",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:634",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 10970700,
+      "priceMin": 7705000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/90-il-monte-galala",
+            "observedPrice": 7705000,
+            "sourceId": "nawy:90"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/tatweer-misr/marina-towers",
@@ -3270,7 +3416,7 @@
             "sourceId": "property-finder:d2483468-f1c9-4bbb-937b-132ed4db9e2e"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -3328,11 +3474,20 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "apartment"
+        "Apartment",
+        "Chalet",
+        "Villa",
+        "Studio",
+        "Loft",
+        "Penthouse",
+        "Townhouse",
+        "Twinhouse",
+        "Duplex",
+        "Cabin"
       ],
-      "downPayment": 5,
-      "installmentYears": 0,
-      "paymentPlan": "5% Down Payment",
+      "downPayment": 10,
+      "installmentYears": 9,
+      "paymentPlan": "10% Down Payment, 9 Years Installments",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:182",
@@ -3344,16 +3499,22 @@
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/tatweer-misr/maesta",
             "observedPrice": 7392000,
             "sourceId": "property-finder:1fb1d027-148e-45db-848f-379b55305325"
+          },
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/90-il-monte-galala",
+            "observedPrice": 7705000,
+            "sourceId": "nawy:90"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -3365,18 +3526,21 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "apartment",
-        "penthouse"
+        "Apartment",
+        "Chalet",
+        "Villa",
+        "Studio",
+        "Loft"
       ],
-      "downPayment": 10,
-      "installmentYears": 0,
-      "paymentPlan": "10% Down Payment",
+      "downPayment": 5,
+      "installmentYears": 8,
+      "paymentPlan": "5% Down Payment, 8 Years Installments",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:1968",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 6890000,
+      "priceMin": 9500000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -3385,13 +3549,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/can-limon-kai-sokhna",
-            "observedPrice": 6890000,
-            "sourceId": "property-finder:32a6b5ec-de31-4895-943f-14497e63ff82"
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/191-kai-sokhna",
+            "observedPrice": 9500000,
+            "sourceId": "nawy:191"
           }
         ],
-        "updatedAt": "2026-12-12T02:52:49.144Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     },
     {
@@ -3848,24 +4012,35 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "villa"
+        "Chalet",
+        "Townhouse",
+        "Villa",
+        "Apartment",
+        "Penthouse",
+        "Twinhouse"
       ],
-      "downPayment": 5,
-      "installmentYears": 0,
-      "paymentPlan": "5% Down Payment",
+      "downPayment": 10,
+      "installmentYears": 7,
+      "paymentPlan": "10% Down Payment, 7 Years Installments",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2815",
         "observedAt": "2026-11-06T03:27:32.389Z"
       },
-      "priceMin": 39200000,
+      "priceMin": 25533900,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 1,
+        "sourceCount": 2,
         "sources": [
+          {
+            "name": "Nawy",
+            "url": "https://www.nawy.com/compound/88-azha",
+            "observedPrice": 25533900,
+            "sourceId": "nawy:88"
+          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/madaar/island-3",
@@ -3873,7 +4048,7 @@
             "sourceId": "property-finder:a655b021-d473-43ce-b398-55f69130bb22"
           }
         ],
-        "updatedAt": "2026-12-09T02:51:31.293Z"
+        "updatedAt": "2026-12-16T02:51:20.911Z"
       }
     }
   ],

@@ -1431,10 +1431,9 @@
       "zone": "Sokhna",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 4000000,
+      "priceMin": 7500000,
       "unitTypes": [
-        "Chalet",
-        "Duplex"
+        "apartment"
       ],
       "areaMin": 62,
       "areaMax": 258,
@@ -1446,30 +1445,24 @@
         5,
         6
       ],
-      "paymentPlan": "20% Down Payment, 6 Years Installments",
-      "downPayment": 20,
-      "installmentYears": 6,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/728-lasirena-palm-beach",
-            "observedPrice": 4000000,
-            "sourceId": "nawy:728"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/lasirena-group/lasirena-palm-beach",
-            "observedPrice": 4000000,
+            "observedPrice": 7500000,
             "sourceId": "property-finder:2d810769-f1f9-4eaf-acc6-56d081602cb1"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-18T02:51:21.216Z"
       }
     },
     {
@@ -1971,10 +1964,9 @@
       "zone": "Sokhna",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 4000000,
+      "priceMin": 7500000,
       "unitTypes": [
-        "Chalet",
-        "Duplex"
+        "apartment"
       ],
       "areaMin": 63,
       "areaMax": 262,
@@ -1986,30 +1978,24 @@
         5,
         6
       ],
-      "paymentPlan": "20% Down Payment, 6 Years Installments",
-      "downPayment": 20,
-      "installmentYears": 6,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "verified",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/728-lasirena-palm-beach",
-            "observedPrice": 4000000,
-            "sourceId": "nawy:728"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/lasirena-group/lasirena-palm-beach",
-            "observedPrice": 4000000,
+            "observedPrice": 7500000,
             "sourceId": "property-finder:2d810769-f1f9-4eaf-acc6-56d081602cb1"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-18T02:51:21.216Z"
       }
     },
     {
@@ -3774,8 +3760,8 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "apartment",
-        "duplex"
+        "duplex",
+        "apartment"
       ],
       "downPayment": 10,
       "installmentYears": 0,
@@ -3785,7 +3771,7 @@
         "sourceId": "nawy-inventory:1235",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 2640000,
+      "priceMin": 5175000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -3796,11 +3782,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/el-manara-developments/bella-vento-galala-ain-sokhna",
-            "observedPrice": 2640000,
+            "observedPrice": 5175000,
             "sourceId": "property-finder:7f3dcd5d-2d5b-40e1-987f-b77be37d3d0e"
           }
         ],
-        "updatedAt": "2026-09-23T02:53:48.002Z"
+        "updatedAt": "2026-12-18T02:51:21.216Z"
       }
     },
     {

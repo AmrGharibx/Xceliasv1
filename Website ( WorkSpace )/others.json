@@ -739,13 +739,9 @@
       "zone": "Somabay",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 26800000,
+      "priceMin": 17040000,
       "unitTypes": [
-        "Villa",
-        "Apartment",
-        "Cabin",
-        "Penthouse",
-        "Chalet"
+        "villa"
       ],
       "areaMin": 79,
       "areaMax": 344,
@@ -757,30 +753,24 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 8,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/349-mesca--somabay",
-            "observedPrice": 26800000,
-            "sourceId": "nawy:349"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/somabay-realestate/mesca-soma-bay",
-            "observedPrice": 26800000,
+            "observedPrice": 17040000,
             "sourceId": "property-finder:2b8d7403-d77c-4ef5-aa10-8b8a823ea76c"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-18T02:51:21.216Z"
       }
     },
     {
@@ -819,7 +809,7 @@
       "zone": "Somabay",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 35000000,
+      "priceMin": 87200000,
       "unitTypes": [
         "villa"
       ],
@@ -846,11 +836,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/somabay-realestate/bay-central-residence-soma-bay",
-            "observedPrice": 35000000,
+            "observedPrice": 87200000,
             "sourceId": "property-finder:76b8e1d8-5ff3-44b5-a33b-a7f713158ffe"
           }
         ],
-        "updatedAt": "2026-09-21T14:51:00.924Z"
+        "updatedAt": "2026-12-18T02:51:21.216Z"
       }
     },
     {

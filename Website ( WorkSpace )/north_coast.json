@@ -1220,12 +1220,9 @@
       "zone": "Ras El Hekma",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 5897490,
+      "priceMin": 9232134,
       "unitTypes": [
-        "Chalet",
-        "Apartment",
-        "Villa",
-        "Penthouse"
+        "apartment"
       ],
       "areaMin": 107,
       "areaMax": 428,
@@ -1237,30 +1234,24 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 10 Years Installments",
+      "paymentPlan": "10% Down Payment",
       "downPayment": 10,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/mabany-edris/koun",
-            "observedPrice": 5897490,
-            "sourceId": "property-finder:fc35c78f-4f6b-44ab-8980-4027e67b06ec"
-          },
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/935-koun",
             "observedPrice": 9232134,
-            "sourceId": "nawy:935"
+            "sourceId": "property-finder:fc35c78f-4f6b-44ab-8980-4027e67b06ec"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-18T02:51:21.216Z"
       }
     },
     {
@@ -3626,12 +3617,9 @@
       ],
       "priceMin": 16387000,
       "unitTypes": [
-        "Chalet",
-        "Townhouse",
-        "Twinhouse",
-        "Villa",
-        "Loft",
-        "Duplex"
+        "penthouse",
+        "townhouse",
+        "villa"
       ],
       "areaMin": 84,
       "areaMax": 369,
@@ -3643,9 +3631,9 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 8 Years Installments",
+      "paymentPlan": "10% Down Payment",
       "downPayment": 10,
-      "installmentYears": 8,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -3654,13 +3642,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/221-the-waterway-north-coast",
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/waterway-developments/the-waterway-north-coast",
             "observedPrice": 16387000,
-            "sourceId": "nawy:221"
+            "sourceId": "property-finder:7e946f6b-23f6-47d3-820b-3b9db23a3119"
           }
         ],
-        "updatedAt": "2026-12-01T18:36:47.422Z"
+        "updatedAt": "2026-12-18T02:51:21.216Z"
       }
     },
     {
@@ -3677,17 +3665,9 @@
       "layouts": [
         "https://cityedgedevelopments.com/project/north-edge-towers"
       ],
-      "priceMin": 7716000,
+      "priceMin": 13118000,
       "unitTypes": [
-        "Apartment",
-        "Chalet",
-        "Retail",
-        "Villa",
-        "Duplex",
-        "Townhouse",
-        "Penthouse",
-        "Studio",
-        "Twinhouse"
+        "apartment"
       ],
       "areaMin": 73,
       "areaMax": 321,
@@ -3699,22 +3679,16 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 3,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/231-north-edge-new-alamein",
-            "observedPrice": 7716000,
-            "sourceId": "nawy:231"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/north-edge-towers",
@@ -3722,7 +3696,7 @@
             "sourceId": "property-finder:7ca04720-01fd-4d19-bc02-227143c86f70"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-18T02:51:21.216Z"
       }
     },
     {
@@ -4957,9 +4931,11 @@
       "layouts": [
         "https://alahlysabbour.com/en/project/gaia"
       ],
-      "priceMin": 13800000,
+      "priceMin": 25245000,
       "unitTypes": [
-        "Cabin"
+        "apartment",
+        "duplex",
+        "townhouse"
       ],
       "areaMin": 77,
       "areaMax": 338,
@@ -4971,22 +4947,16 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 8,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "verified",
-        "sourceCount": 2,
+        "confidence": "high",
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1156-gaia-cabanas",
-            "observedPrice": 13800000,
-            "sourceId": "nawy:1156"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/al-ahly-sabbour-developments/gaia",
@@ -4994,7 +4964,7 @@
             "sourceId": "property-finder:f45536e8-eb14-47f9-bb76-d0c2b23307ba"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-18T02:51:21.216Z"
       }
     },
     {
@@ -5144,7 +5114,7 @@
       "layouts": [
         "https://cityedgedevelopments.com/project/north-edge-towers"
       ],
-      "priceMin": 15412000,
+      "priceMin": 35233000,
       "unitTypes": [
         "Apartment",
         "Duplex",
@@ -5160,30 +5130,24 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 3,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/beachfront-towers",
-            "observedPrice": 15412000,
+            "observedPrice": 35233000,
             "sourceId": "property-finder:ce939b20-75e4-453d-b066-03714819d5d2"
-          },
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1228-beach-front-towers",
-            "observedPrice": 26858000,
-            "sourceId": "nawy:1228"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-18T02:51:21.216Z"
       }
     },
     {
@@ -8047,16 +8011,11 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 5406000,
+      "priceMin": 8227000,
       "unitTypes": [
-        "Chalet",
-        "Townhouse",
-        "Villa",
-        "Twinhouse",
-        "Apartment",
-        "Studio",
-        "Cabin",
-        "Duplex"
+        "townhouse",
+        "apartment",
+        "villa"
       ],
       "areaMin": 86,
       "areaMax": 378,
@@ -8068,9 +8027,9 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 9 Years Installments",
-      "downPayment": 10,
-      "installmentYears": 9,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -8079,13 +8038,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/927-salt",
-            "observedPrice": 5406000,
-            "sourceId": "nawy:927"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/tatweer-misr/saltshore",
+            "observedPrice": 8227000,
+            "sourceId": "property-finder:cc7eb3ba-f658-4a4e-a9dd-da7fa8c000b1"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-18T02:51:21.216Z"
       }
     },
     {
@@ -8297,14 +8256,9 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 19769341,
+      "priceMin": 51900000,
       "unitTypes": [
-        "Chalet",
-        "Townhouse",
-        "Villa",
-        "Twinhouse",
-        "Duplex",
-        "Loft"
+        "villa"
       ],
       "areaMin": 86,
       "areaMax": 375,
@@ -8316,22 +8270,16 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 8 Years Installments",
+      "paymentPlan": "10% Down Payment",
       "downPayment": 10,
-      "installmentYears": 8,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1263-beit-al-bahr",
-            "observedPrice": 19769341,
-            "sourceId": "nawy:1263"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/beit-al-bahr-developments/hills-beit-al-bahr",
@@ -8339,7 +8287,7 @@
             "sourceId": "property-finder:e5224c43-debe-4e96-a894-56aff278c75c"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-18T02:51:21.216Z"
       }
     },
     {

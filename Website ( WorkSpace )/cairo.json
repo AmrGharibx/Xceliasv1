@@ -419,24 +419,16 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "commercial",
-      "priceMin": 11285000,
+      "priceMin": 17142000,
       "unitTypes": [
-        "Apartment",
-        "Administrative",
-        "Duplex",
-        "Loft",
-        "Townhouse",
-        "Office",
-        "Twinhouse",
-        "Penthouse",
-        "Studio"
+        "apartment"
       ],
       "areaMin": 88,
       "areaMax": 439,
       "bedrooms": [],
-      "paymentPlan": "10% Down Payment, 7 Years Installments",
+      "paymentPlan": "10% Down Payment",
       "downPayment": 10,
-      "installmentYears": 7,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -445,13 +437,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/222-district-5",
-            "observedPrice": 11285000,
-            "sourceId": "nawy:222"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/marakez/clubside-apartments-district-5",
+            "observedPrice": 17142000,
+            "sourceId": "property-finder:f06e111b-e85f-4f40-af16-90d16e3dc9bf"
           }
         ],
-        "updatedAt": "2026-11-28T06:33:08.879Z"
+        "updatedAt": "2026-12-20T02:51:16.037Z"
       }
     },
     {
@@ -23687,17 +23679,9 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 11285000,
+      "priceMin": 17142000,
       "unitTypes": [
-        "Apartment",
-        "Administrative",
-        "Duplex",
-        "Loft",
-        "Townhouse",
-        "Office",
-        "Twinhouse",
-        "Penthouse",
-        "Studio"
+        "apartment"
       ],
       "areaMin": 93,
       "areaMax": 466,
@@ -23709,9 +23693,9 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 7 Years Installments",
+      "paymentPlan": "10% Down Payment",
       "downPayment": 10,
-      "installmentYears": 7,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -23720,13 +23704,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/222-district-5",
-            "observedPrice": 11285000,
-            "sourceId": "nawy:222"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/marakez/clubside-apartments-district-5",
+            "observedPrice": 17142000,
+            "sourceId": "property-finder:f06e111b-e85f-4f40-af16-90d16e3dc9bf"
           }
         ],
-        "updatedAt": "2026-11-28T06:33:08.879Z"
+        "updatedAt": "2026-12-20T02:51:16.037Z"
       }
     },
     {

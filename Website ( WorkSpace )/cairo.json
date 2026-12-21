@@ -26528,10 +26528,9 @@
       "zone": "New Heliopolis",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 15032000,
+      "priceMin": 9910000,
       "unitTypes": [
-        "apartment",
-        "penthouse"
+        "apartment"
       ],
       "areaMin": 87,
       "areaMax": 382,
@@ -26550,17 +26549,17 @@
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "high",
+        "confidence": "verified",
         "sourceCount": 1,
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/sodic/oak",
-            "observedPrice": 15032000,
-            "sourceId": "property-finder:3585be07-0e79-45ab-ac50-9610cce9f929"
+            "url": "https://www.propertyfinder.eg/en/new-projects/roya-for-real-estate-company/oak-residences",
+            "observedPrice": 9910000,
+            "sourceId": "property-finder:792fc78d-38c0-4375-b88d-df94a20713ef"
           }
         ],
-        "updatedAt": "2026-10-28T02:51:47.096Z"
+        "updatedAt": "2026-12-21T02:51:37.754Z"
       }
     },
     {
@@ -43071,17 +43070,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment"
+        "apartment"
       ],
-      "downPayment": 5,
-      "installmentYears": 6,
-      "paymentPlan": "5% Down Payment, 6 Years Installments",
+      "downPayment": 10,
+      "installmentYears": 0,
+      "paymentPlan": "10% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2048",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 28911000,
+      "priceMin": 32726000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -43090,13 +43089,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/2048-tower-h-marriot-residence",
-            "observedPrice": 28911000,
-            "sourceId": "nawy:2048"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/a-capital-holding/tower-h-marriot-residence",
+            "observedPrice": 32726000,
+            "sourceId": "property-finder:4a7a8f6a-b478-400a-9b63-a32a8fe47fa3"
           }
         ],
-        "updatedAt": "2026-09-22T18:36:05.501Z"
+        "updatedAt": "2026-12-21T02:51:37.754Z"
       }
     },
     {

@@ -5392,7 +5392,7 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 7317000,
+      "priceMin": 23062000,
       "unitTypes": [
         "townhouse"
       ],
@@ -5417,11 +5417,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/al-qamzi/eastshire",
-            "observedPrice": 7317000,
+            "observedPrice": 23062000,
             "sourceId": "property-finder:25af9dbb-4354-4468-b12e-1e91a0b642a8"
           }
         ],
-        "updatedAt": "2026-12-17T02:51:05.620Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -9854,17 +9854,9 @@
       "zone": "New Capital",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "areaMin": 68,
       "areaMax": 293,
@@ -9876,9 +9868,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 3,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -9887,13 +9879,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -23497,24 +23489,16 @@
       "zone": "New Capital",
       "status": "Delivered",
       "type": "commercial",
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "areaMin": 67,
       "areaMax": 289,
       "bedrooms": [],
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 3,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -23523,13 +23507,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -26528,9 +26512,10 @@
       "zone": "New Heliopolis",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 9910000,
+      "priceMin": 15032000,
       "unitTypes": [
-        "apartment"
+        "apartment",
+        "penthouse"
       ],
       "areaMin": 87,
       "areaMax": 382,
@@ -26542,24 +26527,24 @@
         5,
         6
       ],
-      "paymentPlan": "0% Down Payment",
-      "downPayment": 0,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "verified",
+        "confidence": "high",
         "sourceCount": 1,
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/roya-for-real-estate-company/oak-residences",
-            "observedPrice": 9910000,
-            "sourceId": "property-finder:792fc78d-38c0-4375-b88d-df94a20713ef"
+            "url": "https://www.propertyfinder.eg/en/new-projects/sodic/oak",
+            "observedPrice": 15032000,
+            "sourceId": "property-finder:3585be07-0e79-45ab-ac50-9610cce9f929"
           }
         ],
-        "updatedAt": "2026-12-21T02:51:37.754Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -27264,12 +27249,9 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 7485000,
+      "priceMin": 5239500,
       "unitTypes": [
-        "Administrative",
-        "Retail",
-        "Apartment",
-        "Studio"
+        "apartment"
       ],
       "areaMin": 91,
       "areaMax": 455,
@@ -27281,9 +27263,9 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 10 Years Installments",
-      "downPayment": 10,
-      "installmentYears": 10,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -27292,13 +27274,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1017-boutique-village",
-            "observedPrice": 7485000,
-            "sourceId": "nawy:1017"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/modon-developments/boutique-village2",
+            "observedPrice": 5239500,
+            "sourceId": "property-finder:e3d9cce9-2cc6-47a2-9487-ccbc05cb2032"
           }
         ],
-        "updatedAt": "2026-10-12T18:40:48.390Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -31178,7 +31160,7 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 17700000,
+      "priceMin": 15142500,
       "unitTypes": [
         "villa",
         "townhouse"
@@ -31205,12 +31187,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/the-marq/the-wonder-marq",
-            "observedPrice": 17700000,
-            "sourceId": "property-finder:b58ce89c-8c1e-4d41-9827-106f229652a9"
+            "url": "https://www.propertyfinder.eg/en/new-projects/the-marq/the-marq",
+            "observedPrice": 15142500,
+            "sourceId": "property-finder:55a3fec1-7368-4fb2-90da-67bb1ec51554"
           }
         ],
-        "updatedAt": "2026-12-18T02:51:21.216Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -31221,7 +31203,7 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 17700000,
+      "priceMin": 15142500,
       "unitTypes": [
         "villa",
         "townhouse"
@@ -31248,12 +31230,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/the-marq/the-wonder-marq",
-            "observedPrice": 17700000,
-            "sourceId": "property-finder:b58ce89c-8c1e-4d41-9827-106f229652a9"
+            "url": "https://www.propertyfinder.eg/en/new-projects/the-marq/the-marq",
+            "observedPrice": 15142500,
+            "sourceId": "property-finder:55a3fec1-7368-4fb2-90da-67bb1ec51554"
           }
         ],
-        "updatedAt": "2026-12-18T02:51:21.216Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -35674,17 +35656,9 @@
       "zone": "New Capital",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "areaMin": 76,
       "areaMax": 325,
@@ -35696,9 +35670,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 3,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -35707,13 +35681,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -42567,25 +42541,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -42594,13 +42560,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -42612,25 +42578,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -42639,13 +42597,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -44446,13 +44404,30 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:1878",
         "observedAt": "2026-09-22T10:02:00.468Z"
+      },
+      "priceMin": 8000000,
+      "priceMeta": {
+        "status": "verified",
+        "kind": "starting-price",
+        "currency": "EGP",
+        "confidence": "high",
+        "sourceCount": 1,
+        "sources": [
+          {
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/efid-developments/park-valley-heights-2",
+            "observedPrice": 8000000,
+            "sourceId": "property-finder:586a333f-d481-4ef7-a533-701a50a21da6"
+          }
+        ],
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -48481,25 +48456,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-09-23T03:36:30.920Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -48508,13 +48475,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -48526,25 +48493,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-09-23T03:36:30.920Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -48553,13 +48512,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -48851,25 +48810,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-09-24T03:35:38.922Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -48878,13 +48829,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -48896,25 +48847,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-09-24T03:35:38.922Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -48923,13 +48866,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -49231,25 +49174,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-09-25T03:35:03.820Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -49258,13 +49193,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -49276,25 +49211,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-09-25T03:35:03.820Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -49303,13 +49230,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -49601,25 +49528,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-09-26T03:34:47.614Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -49628,13 +49547,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -49646,25 +49565,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-09-26T03:34:47.614Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -49673,13 +49584,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -49981,25 +49892,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-09-27T03:38:04.159Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -50008,13 +49911,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -50026,25 +49929,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-09-27T03:38:04.159Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -50053,13 +49948,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -50394,25 +50289,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-09-28T03:42:58.403Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -50421,13 +50308,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -50439,25 +50326,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-09-28T03:42:58.403Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -50466,13 +50345,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -50813,25 +50692,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-09-29T03:38:37.808Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -50840,13 +50711,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -50858,25 +50729,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-09-29T03:38:37.808Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -50885,13 +50748,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -51261,25 +51124,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-09-30T03:39:20.077Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -51288,13 +51143,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -51306,25 +51161,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-09-30T03:39:20.077Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -51333,13 +51180,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -51686,25 +51533,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-10-01T03:43:21.164Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -51713,13 +51552,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -51731,25 +51570,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-10-01T03:43:21.164Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -51758,13 +51589,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -52094,25 +51925,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-10-02T03:38:08.729Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -52121,13 +51944,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -52139,25 +51962,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-10-02T03:38:08.729Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -52166,13 +51981,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -52474,25 +52289,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-10-03T03:50:44.324Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -52501,13 +52308,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -52519,25 +52326,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-10-03T03:50:44.324Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -52546,13 +52345,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -52844,25 +52643,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-10-04T04:49:41.625Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -52871,13 +52662,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -52889,25 +52680,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-10-04T04:49:41.625Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -52916,13 +52699,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -53224,25 +53007,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-10-05T03:46:59.060Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -53251,13 +53026,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -53269,25 +53044,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-10-05T03:46:59.060Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -53296,13 +53063,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -53594,25 +53361,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-10-06T03:39:11.527Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -53621,13 +53380,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -53639,25 +53398,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-10-06T03:39:11.527Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -53666,13 +53417,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -53975,25 +53726,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-10-07T03:42:01.460Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -54002,13 +53745,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -54020,25 +53763,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-10-07T03:42:01.460Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -54047,13 +53782,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -54345,25 +54080,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-10-08T03:42:18.583Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -54372,13 +54099,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -54390,25 +54117,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-10-08T03:42:18.583Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -54417,13 +54136,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -54725,25 +54444,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-10-09T03:43:10.409Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -54752,13 +54463,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -54770,25 +54481,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-10-09T03:43:10.409Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -54797,13 +54500,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -55095,25 +54798,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-10-10T03:41:32.354Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -55122,13 +54817,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -55140,25 +54835,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-10-10T03:41:32.354Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -55167,13 +54854,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -55475,25 +55162,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-10-11T03:44:17.498Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -55502,13 +55181,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -55520,25 +55199,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-10-11T03:44:17.498Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -55547,13 +55218,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -55845,25 +55516,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:271",
         "observedAt": "2026-10-12T03:52:06.796Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -55872,13 +55535,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -55890,25 +55553,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Retail",
-        "Office",
-        "Medical",
-        "Administrative",
-        "Villa",
-        "Townhouse",
-        "Twinhouse"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 3,
-      "paymentPlan": "5% Down Payment, 3 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:372",
         "observedAt": "2026-10-12T03:52:06.796Z"
       },
-      "priceMin": 5496000,
+      "priceMin": 5000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -55917,13 +55572,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/271-al-maqsad",
-            "observedPrice": 5496000,
-            "sourceId": "nawy:271"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/city-edge/al-maqsad-parks",
+            "observedPrice": 5000000,
+            "sourceId": "property-finder:3f6d423c-9a20-4a31-b31d-9b0d6b3cb588"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -59096,17 +58751,18 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Twinhouse"
+        "villa",
+        "townhouse"
       ],
-      "downPayment": 10,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "10% Down Payment",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2784",
         "observedAt": "2026-12-10T03:34:33.477Z"
       },
-      "priceMin": 6500000,
+      "priceMin": 8500000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -59116,12 +58772,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/efid-developments/park-valley-compound",
-            "observedPrice": 6500000,
-            "sourceId": "property-finder:a9c70065-8b07-40ae-87e1-1e16727e64d0"
+            "url": "https://www.propertyfinder.eg/en/new-projects/efid-developments/park-valley-nile",
+            "observedPrice": 8500000,
+            "sourceId": "property-finder:72eb496d-54fc-40a7-9296-4c649d30535b"
           }
         ],
-        "updatedAt": "2026-12-17T02:51:05.620Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {

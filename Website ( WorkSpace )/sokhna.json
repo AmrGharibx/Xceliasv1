@@ -636,7 +636,7 @@
       "zone": "Galala",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 1400000,
+      "priceMin": 1784300,
       "unitTypes": [
         "Villa",
         "Apartment"
@@ -651,8 +651,8 @@
         5,
         6
       ],
-      "paymentPlan": "25% Down Payment",
-      "downPayment": 25,
+      "paymentPlan": "20% Down Payment",
+      "downPayment": 20,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -663,12 +663,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/amer-group-company/up-high-porto-sokhna",
-            "observedPrice": 1400000,
-            "sourceId": "property-finder:21b01dfb-d892-4080-b0ad-1f1586001bf8"
+            "url": "https://www.propertyfinder.eg/en/new-projects/amer-group-company/porto-sokhna",
+            "observedPrice": 1784300,
+            "sourceId": "property-finder:03c5308f-baa0-4f21-93b3-ab348e72414a"
           }
         ],
-        "updatedAt": "2026-10-16T02:54:30.291Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -810,7 +810,7 @@
       "type": "residential",
       "priceMin": 6850800,
       "unitTypes": [
-        "Chalet"
+        "apartment"
       ],
       "areaMin": 73,
       "areaMax": 318,
@@ -822,24 +822,24 @@
         5,
         6
       ],
-      "paymentPlan": "40% Down Payment, 4 Years Installments",
-      "downPayment": 40,
-      "installmentYears": 4,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "verified",
+        "confidence": "high",
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1342-jura",
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/new-jersey-developments/jura-phase-2",
             "observedPrice": 6850800,
-            "sourceId": "nawy:1342"
+            "sourceId": "property-finder:952bf2f8-5ee6-47c9-9956-2c1236bf4bc4"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {

@@ -1176,11 +1176,9 @@
       "type": "residential",
       "priceMin": 12458000,
       "unitTypes": [
-        "Apartment",
-        "Chalet",
-        "Villa",
-        "Twinhouse",
-        "Penthouse"
+        "villa",
+        "townhouse",
+        "apartment"
       ],
       "areaMin": 108,
       "areaMax": 432,
@@ -1192,9 +1190,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -1203,13 +1201,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/2310-hacienda-ras-el-hekma",
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/palm-hills/hacienda-ras-el-hekma",
             "observedPrice": 12458000,
-            "sourceId": "nawy:2310"
+            "sourceId": "property-finder:797a38f4-0686-4977-8f94-9ac81b2d8204"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -3715,10 +3713,10 @@
       ],
       "priceMin": 14407000,
       "unitTypes": [
-        "Chalet",
-        "Villa",
-        "Twinhouse",
-        "Penthouse"
+        "villa",
+        "townhouse",
+        "duplex",
+        "penthouse"
       ],
       "areaMin": 82,
       "areaMax": 359,
@@ -3730,24 +3728,24 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
-      "downPayment": 5,
-      "installmentYears": 8,
+      "paymentPlan": "10% Down Payment",
+      "downPayment": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "verified",
+        "confidence": "high",
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/236-katameya-coast",
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/starlight-developments/katameya-coast",
             "observedPrice": 14407000,
-            "sourceId": "nawy:236"
+            "sourceId": "property-finder:6b4215b1-8ba8-4521-8530-8c50d6122eaf"
           }
         ],
-        "updatedAt": "2026-11-22T06:31:50.274Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -7462,14 +7460,8 @@
       "type": "residential",
       "priceMin": 8400000,
       "unitTypes": [
-        "Chalet",
-        "Townhouse",
-        "Villa",
-        "Twinhouse",
-        "Apartment",
-        "Loft",
-        "Penthouse",
-        "Cabin"
+        "townhouse",
+        "villa"
       ],
       "areaMin": 74,
       "areaMax": 322,
@@ -7481,9 +7473,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -7492,13 +7484,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/929-solare",
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/solare",
             "observedPrice": 8400000,
-            "sourceId": "nawy:929"
+            "sourceId": "property-finder:7b87a992-f7ae-440e-9043-59716a213b5d"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -12698,15 +12690,15 @@
         "Twinhouse",
         "Villa"
       ],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "0% Down Payment",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2721",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 3574200,
+      "priceMin": 29830000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -12717,11 +12709,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/qatari-diar/sandside-lagoons",
-            "observedPrice": 3574200,
+            "observedPrice": 29830000,
             "sourceId": "property-finder:6b23fb5b-71a9-4b60-b068-eb646b06705e"
           }
         ],
-        "updatedAt": "2026-10-22T02:56:29.044Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -13838,22 +13830,19 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Chalet",
-        "Townhouse",
-        "Villa",
-        "Twinhouse",
-        "Duplex",
-        "Penthouse"
+        "townhouse",
+        "apartment",
+        "duplex"
       ],
-      "downPayment": 5,
-      "installmentYears": 9,
-      "paymentPlan": "5% Down Payment, 9 Years Installments",
+      "downPayment": 0,
+      "installmentYears": 0,
+      "paymentPlan": "0% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2165",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 14461000,
+      "priceMin": 19527130,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -13862,13 +13851,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/757-azha-north-coast",
-            "observedPrice": 14461000,
-            "sourceId": "nawy:757"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/madaar/vela-azha-north-coast",
+            "observedPrice": 19527130,
+            "sourceId": "property-finder:99d74607-dae9-4aca-b859-5b7c4c31a9d0"
           }
         ],
-        "updatedAt": "2026-11-27T12:31:01.366Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {
@@ -13925,15 +13914,15 @@
         "Duplex",
         "Penthouse"
       ],
-      "downPayment": 5,
-      "installmentYears": 9,
-      "paymentPlan": "5% Down Payment, 9 Years Installments",
+      "downPayment": 0,
+      "installmentYears": 0,
+      "paymentPlan": "0% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2030",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 14461000,
+      "priceMin": 11000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -13942,13 +13931,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/757-azha-north-coast",
-            "observedPrice": 14461000,
-            "sourceId": "nawy:757"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/madaar/ophelia-azha-north-coast",
+            "observedPrice": 11000000,
+            "sourceId": "property-finder:61e21d77-eea9-4df3-9b7c-29823d3386b6"
           }
         ],
-        "updatedAt": "2026-11-27T12:31:01.366Z"
+        "updatedAt": "2026-12-22T02:51:15.293Z"
       }
     },
     {

@@ -6911,9 +6911,10 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "commercial",
-      "priceMin": 15052727,
+      "priceMin": 13600000,
       "unitTypes": [
-        "apartment"
+        "apartment",
+        "duplex"
       ],
       "areaMin": 81,
       "areaMax": 405,
@@ -6931,11 +6932,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/al-dawlia-developments/regents-square",
-            "observedPrice": 15052727,
+            "observedPrice": 13600000,
             "sourceId": "property-finder:9d290284-7ec8-4e63-920d-458331d718c4"
           }
         ],
-        "updatedAt": "2026-12-17T02:51:05.620Z"
+        "updatedAt": "2026-12-23T02:51:28.475Z"
       }
     },
     {
@@ -37190,11 +37191,9 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 6116818,
+      "priceMin": 6200000,
       "unitTypes": [
-        "Apartment",
-        "Duplex",
-        "Villa"
+        "apartment"
       ],
       "areaMin": 89,
       "areaMax": 445,
@@ -37206,9 +37205,9 @@
         5,
         6
       ],
-      "paymentPlan": "1.5% Down Payment, 12 Years Installments",
-      "downPayment": 1.5,
-      "installmentYears": 12,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -37217,13 +37216,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1240-esse-residence",
-            "observedPrice": 6116818,
-            "sourceId": "nawy:1240"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/madinet-masr/esse-residence",
+            "observedPrice": 6200000,
+            "sourceId": "property-finder:7521c313-62d2-4aa2-a0a5-e214fb17202e"
           }
         ],
-        "updatedAt": "2026-09-29T18:38:47.352Z"
+        "updatedAt": "2026-12-23T02:51:28.475Z"
       }
     },
     {
@@ -58754,15 +58753,15 @@
         "villa",
         "townhouse"
       ],
-      "downPayment": 5,
+      "downPayment": 10,
       "installmentYears": 0,
-      "paymentPlan": "5% Down Payment",
+      "paymentPlan": "10% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2784",
         "observedAt": "2026-12-10T03:34:33.477Z"
       },
-      "priceMin": 8500000,
+      "priceMin": 6500000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -58772,12 +58771,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/efid-developments/park-valley-nile",
-            "observedPrice": 8500000,
-            "sourceId": "property-finder:72eb496d-54fc-40a7-9296-4c649d30535b"
+            "url": "https://www.propertyfinder.eg/en/new-projects/efid-developments/park-valley-compound",
+            "observedPrice": 6500000,
+            "sourceId": "property-finder:a9c70065-8b07-40ae-87e1-1e16727e64d0"
           }
         ],
-        "updatedAt": "2026-12-22T02:51:15.293Z"
+        "updatedAt": "2026-12-23T02:51:28.475Z"
       }
     },
     {

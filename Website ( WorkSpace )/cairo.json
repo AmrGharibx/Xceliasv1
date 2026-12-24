@@ -2924,10 +2924,10 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 8800000,
+      "priceMin": 5600000,
       "unitTypes": [
-        "apartment",
-        "penthouse"
+        "penthouse",
+        "apartment"
       ],
       "areaMin": 89,
       "areaMax": 443,
@@ -2951,11 +2951,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/el-patio-riva",
-            "observedPrice": 8800000,
+            "observedPrice": 5600000,
             "sourceId": "property-finder:20a3a13b-92c1-45a2-938b-3932d5666f13"
           }
         ],
-        "updatedAt": "2026-12-17T02:51:05.620Z"
+        "updatedAt": "2026-12-24T02:51:13.742Z"
       }
     },
     {
@@ -51487,19 +51487,11 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Retail",
-        "Duplex",
-        "Studio",
-        "Administrative",
-        "Townhouse",
-        "Villa",
-        "Twinhouse",
-        "Penthouse"
+        "apartment"
       ],
-      "downPayment": 5,
-      "installmentYears": 10,
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "downPayment": 0,
+      "installmentYears": 0,
+      "paymentPlan": "0% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2700",
@@ -51514,13 +51506,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/186-taj-city",
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/madinet-masr/taj-city",
             "observedPrice": 5722056,
-            "sourceId": "nawy:186"
+            "sourceId": "property-finder:894abd49-21d3-4d6a-bca8-f83238fa6da8"
           }
         ],
-        "updatedAt": "2026-11-28T06:33:08.879Z"
+        "updatedAt": "2026-12-24T02:51:13.742Z"
       }
     },
     {

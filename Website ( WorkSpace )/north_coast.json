@@ -953,7 +953,7 @@
       "zone": "Ras El Hekma",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 5406000,
+      "priceMin": 11752000,
       "unitTypes": [
         "villa",
         "townhouse"
@@ -981,11 +981,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/tatweer-misr/salt",
-            "observedPrice": 5406000,
+            "observedPrice": 11752000,
             "sourceId": "property-finder:51ece1b0-f3de-48e9-934c-9ab5f69231e7"
           }
         ],
-        "updatedAt": "2026-12-17T02:51:05.620Z"
+        "updatedAt": "2026-12-26T02:51:21.132Z"
       }
     },
     {
@@ -3066,7 +3066,7 @@
       "layouts": [
         "https://tatweermisr.com/project/fouka-bay"
       ],
-      "priceMin": 8820000,
+      "priceMin": 23159000,
       "unitTypes": [
         "apartment"
       ],
@@ -3093,11 +3093,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/tatweer-misr/fouka-bay",
-            "observedPrice": 8820000,
+            "observedPrice": 23159000,
             "sourceId": "property-finder:57a63654-ebfc-47e8-b345-c1b1f0eb16d5"
           }
         ],
-        "updatedAt": "2026-12-17T02:51:05.620Z"
+        "updatedAt": "2026-12-26T02:51:21.132Z"
       }
     },
     {
@@ -4112,7 +4112,7 @@
       "layouts": [
         "https://cityedgedevelopments.com/project/downtown"
       ],
-      "priceMin": 4207000,
+      "priceMin": 6609000,
       "unitTypes": [
         "apartment"
       ],
@@ -4139,11 +4139,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/modon-developments/lagoons-al-alamin",
-            "observedPrice": 4207000,
+            "observedPrice": 6609000,
             "sourceId": "property-finder:8a2b1bb1-e116-4155-96cb-0e5dc4e625d8"
           }
         ],
-        "updatedAt": "2026-12-02T02:55:30.513Z"
+        "updatedAt": "2026-12-26T02:51:21.132Z"
       }
     },
     {
@@ -8376,11 +8376,9 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 7930000,
+      "priceMin": 6200000,
       "unitTypes": [
-        "Town House",
-        "Chalet",
-        "Apartment"
+        "apartment"
       ],
       "areaMin": 87,
       "areaMax": 382,
@@ -8393,7 +8391,7 @@
         6
       ],
       "paymentPlan": "5% Down Payment",
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -8403,13 +8401,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/40-seashore",
-            "observedPrice": 7930000,
-            "sourceId": "red:40"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/hyde-park-developments/waterside",
+            "observedPrice": 6200000,
+            "sourceId": "property-finder:5aa5d5c6-76b3-408d-a9da-5f7690aa3876"
           }
         ],
-        "updatedAt": "2026-11-08T02:51:43.884Z"
+        "updatedAt": "2026-12-26T02:51:21.132Z"
       }
     },
     {
@@ -10281,7 +10279,7 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 14800000,
+      "priceMin": 24100000,
       "unitTypes": [
         "apartment"
       ],
@@ -10308,11 +10306,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/modon-ras-el-hekma/yemm-boulevard",
-            "observedPrice": 14800000,
+            "observedPrice": 24100000,
             "sourceId": "property-finder:aecf33d6-6671-4824-bcdd-00d789f38a92"
           }
         ],
-        "updatedAt": "2026-11-16T02:52:53.607Z"
+        "updatedAt": "2026-12-26T02:51:21.132Z"
       }
     },
     {
@@ -10519,7 +10517,7 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 8560000,
+      "priceMin": 35800000,
       "unitTypes": [
         "villa"
       ],
@@ -10546,11 +10544,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/qatari-diar/alam-al-roum",
-            "observedPrice": 8560000,
+            "observedPrice": 35800000,
             "sourceId": "property-finder:02b76736-bc16-4eba-9968-6b6166ed7dad"
           }
         ],
-        "updatedAt": "2026-12-17T02:51:05.620Z"
+        "updatedAt": "2026-12-26T02:51:21.132Z"
       }
     },
     {
@@ -12622,7 +12620,7 @@
         "sourceId": "nawy-inventory:2455",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 20000000,
+      "priceMin": 39600000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -12633,11 +12631,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/modon-ras-el-hekma/the-lighthouse-village",
-            "observedPrice": 20000000,
+            "observedPrice": 39600000,
             "sourceId": "property-finder:b1facad7-8b7e-484a-a11f-78e444c67457"
           }
         ],
-        "updatedAt": "2026-11-10T02:51:19.080Z"
+        "updatedAt": "2026-12-26T02:51:21.132Z"
       }
     },
     {
@@ -12816,7 +12814,7 @@
         "sourceId": "nawy-inventory:2494",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 5406000,
+      "priceMin": 11752000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -12827,11 +12825,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/tatweer-misr/salt",
-            "observedPrice": 5406000,
+            "observedPrice": 11752000,
             "sourceId": "property-finder:51ece1b0-f3de-48e9-934c-9ab5f69231e7"
           }
         ],
-        "updatedAt": "2026-12-17T02:51:05.620Z"
+        "updatedAt": "2026-12-26T02:51:21.132Z"
       }
     },
     {

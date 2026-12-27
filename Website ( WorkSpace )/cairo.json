@@ -17218,7 +17218,7 @@
         6
       ],
       "paymentPlan": "5% Down Payment",
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -17228,13 +17228,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/19096-joulz",
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/inertia/joulz-iv",
             "observedPrice": 13508000,
-            "sourceId": "red:19096"
+            "sourceId": "property-finder:6e82ce3d-7a95-4297-8fb2-0d1188755089"
           }
         ],
-        "updatedAt": "2026-11-08T02:51:43.884Z"
+        "updatedAt": "2026-12-27T02:51:00.413Z"
       }
     },
     {
@@ -38178,7 +38178,7 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 9641467,
+      "priceMin": 11332876,
       "unitTypes": [
         "Apartment",
         "Town House",
@@ -38197,7 +38197,7 @@
         6
       ],
       "paymentPlan": "2% Down Payment",
-      "downPayment": 0,
+      "downPayment": 2,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -38207,13 +38207,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/19070-aliva",
-            "observedPrice": 9641467,
-            "sourceId": "red:19070"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/mountain-view/aliva",
+            "observedPrice": 11332876,
+            "sourceId": "property-finder:ae1dae39-d2ee-44da-874c-5a2440d8c991"
           }
         ],
-        "updatedAt": "2026-11-08T02:51:43.884Z"
+        "updatedAt": "2026-12-27T02:51:00.413Z"
       }
     },
     {
@@ -50126,23 +50126,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Twinhouse",
-        "Villa",
-        "Penthouse",
-        "Duplex",
-        "Retail"
+        "apartment"
       ],
-      "downPayment": 1.5,
-      "installmentYears": 10,
-      "paymentPlan": "1.5% Down Payment, 10 Years Installments",
+      "downPayment": 2,
+      "installmentYears": 0,
+      "paymentPlan": "2% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2726",
         "observedAt": "2026-09-28T03:42:58.403Z"
       },
-      "priceMin": 8117000,
+      "priceMin": 10928000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -50151,13 +50145,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/176-sodic-east",
-            "observedPrice": 8117000,
-            "sourceId": "nawy:176"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/sodic/the-lakes",
+            "observedPrice": 10928000,
+            "sourceId": "property-finder:572cae1f-56c3-40ad-b1e4-540dae8afe17"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-27T02:51:00.413Z"
       }
     },
     {

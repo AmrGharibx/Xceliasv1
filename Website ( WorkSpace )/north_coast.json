@@ -3116,7 +3116,7 @@
       ],
       "priceMin": 24800000,
       "unitTypes": [
-        "Penthouse"
+        "apartment"
       ],
       "areaMin": 86,
       "areaMax": 378,
@@ -3129,7 +3129,7 @@
         6
       ],
       "paymentPlan": "35% Down Payment",
-      "downPayment": 0,
+      "downPayment": 35,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -3139,13 +3139,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/19042-la-vista-cascada",
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/la-vista-cascada",
             "observedPrice": 24800000,
-            "sourceId": "red:19042"
+            "sourceId": "property-finder:55584431-2484-40dd-9c90-10377a596dbb"
           }
         ],
-        "updatedAt": "2026-11-13T02:51:36.792Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -3564,10 +3564,10 @@
       "layouts": [
         "https://www.lavista.com.eg/project/la-vista-bay-east"
       ],
-      "priceMin": 27500000,
+      "priceMin": 19800000,
       "unitTypes": [
-        "Twin House",
-        "Chalet"
+        "apartment",
+        "villa"
       ],
       "areaMin": 87,
       "areaMax": 379,
@@ -3579,8 +3579,8 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 8 Years Installments",
-      "downPayment": 0,
+      "paymentPlan": "15% Down Payment",
+      "downPayment": 15,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -3590,13 +3590,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/19040-la-vista-bay-east",
-            "observedPrice": 27500000,
-            "sourceId": "red:19040"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/la-vista-bay-east",
+            "observedPrice": 19800000,
+            "sourceId": "property-finder:80fe80a2-d412-4a4e-98c7-cda9805d5f8f"
           }
         ],
-        "updatedAt": "2026-09-21T14:51:00.924Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -5362,10 +5362,10 @@
       "layouts": [
         "https://www.lavista.com.eg/project/la-vista-bay"
       ],
-      "priceMin": 27500000,
+      "priceMin": 19800000,
       "unitTypes": [
-        "Twin House",
-        "Chalet"
+        "apartment",
+        "villa"
       ],
       "areaMin": 86,
       "areaMax": 378,
@@ -5377,8 +5377,8 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 8 Years Installments",
-      "downPayment": 0,
+      "paymentPlan": "15% Down Payment",
+      "downPayment": 15,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -5388,13 +5388,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/19040-la-vista-bay-east",
-            "observedPrice": 27500000,
-            "sourceId": "red:19040"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/la-vista-bay-east",
+            "observedPrice": 19800000,
+            "sourceId": "property-finder:80fe80a2-d412-4a4e-98c7-cda9805d5f8f"
           }
         ],
-        "updatedAt": "2026-09-21T14:51:00.924Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -13828,19 +13828,18 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "townhouse",
-        "apartment",
-        "duplex"
+        "villa",
+        "apartment"
       ],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "0% Down Payment",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2165",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 19527130,
+      "priceMin": 15300000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -13850,12 +13849,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/madaar/vela-azha-north-coast",
-            "observedPrice": 19527130,
-            "sourceId": "property-finder:99d74607-dae9-4aca-b859-5b7c4c31a9d0"
+            "url": "https://www.propertyfinder.eg/en/new-projects/madaar-developments/azha-north-coast",
+            "observedPrice": 15300000,
+            "sourceId": "property-finder:af68447c-a30c-4fb7-983a-037b5cfef8f7"
           }
         ],
-        "updatedAt": "2026-12-22T02:51:15.293Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {

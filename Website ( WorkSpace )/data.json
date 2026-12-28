@@ -3478,7 +3478,7 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 47355000,
+      "priceMin": 68885000,
       "unitTypes": [
         "apartment",
         "villa"
@@ -3506,11 +3506,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/waterway-developments/the-waterway-villas",
-            "observedPrice": 47355000,
+            "observedPrice": 68885000,
             "sourceId": "property-finder:b6a71205-e098-474f-a349-cbb6eebf3f0c"
           }
         ],
-        "updatedAt": "2026-10-19T02:57:22.366Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -9356,7 +9356,7 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 14175000,
+      "priceMin": 15142500,
       "unitTypes": [
         "villa"
       ],
@@ -9370,8 +9370,8 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment",
-      "downPayment": 10,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -9382,12 +9382,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/the-marq/the-marq-gardens",
-            "observedPrice": 14175000,
-            "sourceId": "property-finder:344430c0-b21c-4e28-9ff0-39aa7c87bf4a"
+            "url": "https://www.propertyfinder.eg/en/new-projects/the-marq/the-marq",
+            "observedPrice": 15142500,
+            "sourceId": "property-finder:55a3fec1-7368-4fb2-90da-67bb1ec51554"
           }
         ],
-        "updatedAt": "2026-10-17T02:54:09.889Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -21515,14 +21515,9 @@
       "zone": "October",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 6800000,
+      "priceMin": 15500000,
       "unitTypes": [
-        "Apartment",
-        "Villa",
-        "Twinhouse",
-        "Townhouse",
-        "Penthouse",
-        "Studio"
+        "apartment"
       ],
       "areaMin": 78,
       "areaMax": 340,
@@ -21534,9 +21529,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 8,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -21545,13 +21540,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/798-garden-lakes",
-            "observedPrice": 6800000,
-            "sourceId": "nawy:798"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/hyde-park-developments/waterside-garden-lakes",
+            "observedPrice": 15500000,
+            "sourceId": "property-finder:4b310e23-9d81-47d8-8b89-521470e253bc"
           }
         ],
-        "updatedAt": "2026-11-27T12:31:01.366Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -24105,7 +24100,7 @@
       ],
       "priceMin": 24800000,
       "unitTypes": [
-        "Penthouse"
+        "apartment"
       ],
       "areaMin": 86,
       "areaMax": 378,
@@ -24118,7 +24113,7 @@
         6
       ],
       "paymentPlan": "35% Down Payment",
-      "downPayment": 0,
+      "downPayment": 35,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -24128,13 +24123,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/19042-la-vista-cascada",
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/la-vista-cascada",
             "observedPrice": 24800000,
-            "sourceId": "red:19042"
+            "sourceId": "property-finder:55584431-2484-40dd-9c90-10377a596dbb"
           }
         ],
-        "updatedAt": "2026-11-13T02:51:36.792Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -24553,10 +24548,10 @@
       "layouts": [
         "https://www.lavista.com.eg/project/la-vista-bay-east"
       ],
-      "priceMin": 27500000,
+      "priceMin": 19800000,
       "unitTypes": [
-        "Twin House",
-        "Chalet"
+        "apartment",
+        "villa"
       ],
       "areaMin": 87,
       "areaMax": 379,
@@ -24568,8 +24563,8 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 8 Years Installments",
-      "downPayment": 0,
+      "paymentPlan": "15% Down Payment",
+      "downPayment": 15,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -24579,13 +24574,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/19040-la-vista-bay-east",
-            "observedPrice": 27500000,
-            "sourceId": "red:19040"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/la-vista-bay-east",
+            "observedPrice": 19800000,
+            "sourceId": "property-finder:80fe80a2-d412-4a4e-98c7-cda9805d5f8f"
           }
         ],
-        "updatedAt": "2026-09-21T14:51:00.924Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -28437,10 +28432,10 @@
       "layouts": [
         "https://www.lavista.com.eg/project/la-vista-bay"
       ],
-      "priceMin": 27500000,
+      "priceMin": 19800000,
       "unitTypes": [
-        "Twin House",
-        "Chalet"
+        "apartment",
+        "villa"
       ],
       "areaMin": 86,
       "areaMax": 378,
@@ -28452,8 +28447,8 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 8 Years Installments",
-      "downPayment": 0,
+      "paymentPlan": "15% Down Payment",
+      "downPayment": 15,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -28463,13 +28458,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/19040-la-vista-bay-east",
-            "observedPrice": 27500000,
-            "sourceId": "red:19040"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/la-vista-developments/la-vista-bay-east",
+            "observedPrice": 19800000,
+            "sourceId": "property-finder:80fe80a2-d412-4a4e-98c7-cda9805d5f8f"
           }
         ],
-        "updatedAt": "2026-09-21T14:51:00.924Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -49694,19 +49689,16 @@
       "zone": "New Capital",
       "status": "Under Construction",
       "type": "commercial",
-      "priceMin": 1767025,
+      "priceMin": 4687500,
       "unitTypes": [
-        "Retail",
-        "Apartment",
-        "Medical",
-        "Studio",
-        "Administrative"
+        "apartment",
+        "duplex"
       ],
       "areaMin": 69,
       "areaMax": 294,
       "bedrooms": [],
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
-      "downPayment": 0,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -49716,13 +49708,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/732-de-joya--2",
-            "observedPrice": 1767025,
-            "sourceId": "nawy:732"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/de-joya-2",
+            "observedPrice": 4687500,
+            "sourceId": "property-finder:c05aa2dc-d190-457c-ba6c-34eb466fa827"
           }
         ],
-        "updatedAt": "2026-12-01T18:36:47.422Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -56637,7 +56629,7 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 11332876,
+      "priceMin": 13477570,
       "unitTypes": [
         "Apartment",
         "Town House",
@@ -56655,8 +56647,8 @@
         5,
         6
       ],
-      "paymentPlan": "2% Down Payment",
-      "downPayment": 2,
+      "paymentPlan": "10% Down Payment",
+      "downPayment": 10,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -56667,12 +56659,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/mountain-view/aliva",
-            "observedPrice": 11332876,
-            "sourceId": "property-finder:ae1dae39-d2ee-44da-874c-5a2440d8c991"
+            "url": "https://www.propertyfinder.eg/en/new-projects/mountain-view/lagoon-beach-park",
+            "observedPrice": 13477570,
+            "sourceId": "property-finder:5c0c2c8c-325c-4857-ac4d-c6721da285b4"
           }
         ],
-        "updatedAt": "2026-12-27T02:51:00.413Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -57595,19 +57587,10 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 8900000,
+      "priceMin": 8915000,
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Villa",
-        "Duplex",
-        "Studio",
-        "Loft",
-        "Office",
-        "Chalet",
-        "Twinhouse",
-        "Penthouse",
-        "Retail"
+        "villa",
+        "townhouse"
       ],
       "areaMin": 81,
       "areaMax": 406,
@@ -57619,9 +57602,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -57630,13 +57613,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/345-zed-east",
-            "observedPrice": 8900000,
-            "sourceId": "nawy:345"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/ora-developers/zed-east",
+            "observedPrice": 8915000,
+            "sourceId": "property-finder:0a7f5fcb-8dd6-4515-b75c-bd8a2749a0ce"
           }
         ],
-        "updatedAt": "2026-11-28T06:33:08.879Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -64188,19 +64171,18 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "townhouse",
-        "apartment",
-        "duplex"
+        "villa",
+        "apartment"
       ],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "0% Down Payment",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2165",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 19527130,
+      "priceMin": 15300000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -64210,12 +64192,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/madaar/vela-azha-north-coast",
-            "observedPrice": 19527130,
-            "sourceId": "property-finder:99d74607-dae9-4aca-b859-5b7c4c31a9d0"
+            "url": "https://www.propertyfinder.eg/en/new-projects/madaar-developments/azha-north-coast",
+            "observedPrice": 15300000,
+            "sourceId": "property-finder:af68447c-a30c-4fb7-983a-037b5cfef8f7"
           }
         ],
-        "updatedAt": "2026-12-22T02:51:15.293Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -71860,21 +71842,18 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Retail",
-        "Apartment",
-        "Medical",
-        "Studio",
-        "Administrative"
+        "apartment",
+        "duplex"
       ],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:732",
         "observedAt": "2026-09-23T03:36:30.920Z"
       },
-      "priceMin": 1767025,
+      "priceMin": 4687500,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -71883,13 +71862,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/732-de-joya--2",
-            "observedPrice": 1767025,
-            "sourceId": "nawy:732"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/de-joya-2",
+            "observedPrice": 4687500,
+            "sourceId": "property-finder:c05aa2dc-d190-457c-ba6c-34eb466fa827"
           }
         ],
-        "updatedAt": "2026-12-01T18:36:47.422Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -72578,21 +72557,18 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Retail",
-        "Apartment",
-        "Medical",
-        "Studio",
-        "Administrative"
+        "apartment",
+        "duplex"
       ],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:732",
         "observedAt": "2026-09-25T03:35:03.820Z"
       },
-      "priceMin": 1767025,
+      "priceMin": 4687500,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -72601,13 +72577,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/732-de-joya--2",
-            "observedPrice": 1767025,
-            "sourceId": "nawy:732"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/de-joya-2",
+            "observedPrice": 4687500,
+            "sourceId": "property-finder:c05aa2dc-d190-457c-ba6c-34eb466fa827"
           }
         ],
-        "updatedAt": "2026-12-01T18:36:47.422Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -73296,21 +73272,18 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Retail",
-        "Apartment",
-        "Medical",
-        "Studio",
-        "Administrative"
+        "apartment",
+        "duplex"
       ],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:732",
         "observedAt": "2026-09-27T03:38:04.159Z"
       },
-      "priceMin": 1767025,
+      "priceMin": 4687500,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -73319,13 +73292,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/732-de-joya--2",
-            "observedPrice": 1767025,
-            "sourceId": "nawy:732"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/de-joya-2",
+            "observedPrice": 4687500,
+            "sourceId": "property-finder:c05aa2dc-d190-457c-ba6c-34eb466fa827"
           }
         ],
-        "updatedAt": "2026-12-01T18:36:47.422Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -74090,21 +74063,18 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Retail",
-        "Apartment",
-        "Medical",
-        "Studio",
-        "Administrative"
+        "apartment",
+        "duplex"
       ],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:732",
         "observedAt": "2026-09-29T03:38:37.808Z"
       },
-      "priceMin": 1767025,
+      "priceMin": 4687500,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -74113,13 +74083,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/732-de-joya--2",
-            "observedPrice": 1767025,
-            "sourceId": "nawy:732"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/de-joya-2",
+            "observedPrice": 4687500,
+            "sourceId": "property-finder:c05aa2dc-d190-457c-ba6c-34eb466fa827"
           }
         ],
-        "updatedAt": "2026-12-01T18:36:47.422Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -75009,21 +74979,18 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Retail",
-        "Apartment",
-        "Medical",
-        "Studio",
-        "Administrative"
+        "apartment",
+        "duplex"
       ],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:732",
         "observedAt": "2026-10-01T03:43:21.164Z"
       },
-      "priceMin": 1767025,
+      "priceMin": 4687500,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -75032,13 +74999,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/732-de-joya--2",
-            "observedPrice": 1767025,
-            "sourceId": "nawy:732"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/de-joya-2",
+            "observedPrice": 4687500,
+            "sourceId": "property-finder:c05aa2dc-d190-457c-ba6c-34eb466fa827"
           }
         ],
-        "updatedAt": "2026-12-01T18:36:47.422Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -75765,21 +75732,18 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Retail",
-        "Apartment",
-        "Medical",
-        "Studio",
-        "Administrative"
+        "apartment",
+        "duplex"
       ],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:732",
         "observedAt": "2026-10-03T03:50:44.324Z"
       },
-      "priceMin": 1767025,
+      "priceMin": 4687500,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -75788,13 +75752,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/732-de-joya--2",
-            "observedPrice": 1767025,
-            "sourceId": "nawy:732"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/de-joya-2",
+            "observedPrice": 4687500,
+            "sourceId": "property-finder:c05aa2dc-d190-457c-ba6c-34eb466fa827"
           }
         ],
-        "updatedAt": "2026-12-01T18:36:47.422Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -76483,21 +76447,18 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Retail",
-        "Apartment",
-        "Medical",
-        "Studio",
-        "Administrative"
+        "apartment",
+        "duplex"
       ],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:732",
         "observedAt": "2026-10-05T03:46:59.060Z"
       },
-      "priceMin": 1767025,
+      "priceMin": 4687500,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -76506,13 +76467,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/732-de-joya--2",
-            "observedPrice": 1767025,
-            "sourceId": "nawy:732"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/de-joya-2",
+            "observedPrice": 4687500,
+            "sourceId": "property-finder:c05aa2dc-d190-457c-ba6c-34eb466fa827"
           }
         ],
-        "updatedAt": "2026-12-01T18:36:47.422Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -77202,21 +77163,18 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Retail",
-        "Apartment",
-        "Medical",
-        "Studio",
-        "Administrative"
+        "apartment",
+        "duplex"
       ],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:732",
         "observedAt": "2026-10-07T03:42:01.460Z"
       },
-      "priceMin": 1767025,
+      "priceMin": 4687500,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -77225,13 +77183,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/732-de-joya--2",
-            "observedPrice": 1767025,
-            "sourceId": "nawy:732"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/de-joya-2",
+            "observedPrice": 4687500,
+            "sourceId": "property-finder:c05aa2dc-d190-457c-ba6c-34eb466fa827"
           }
         ],
-        "updatedAt": "2026-12-01T18:36:47.422Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -77920,21 +77878,18 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Retail",
-        "Apartment",
-        "Medical",
-        "Studio",
-        "Administrative"
+        "apartment",
+        "duplex"
       ],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:732",
         "observedAt": "2026-10-09T03:43:10.409Z"
       },
-      "priceMin": 1767025,
+      "priceMin": 4687500,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -77943,13 +77898,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/732-de-joya--2",
-            "observedPrice": 1767025,
-            "sourceId": "nawy:732"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/de-joya-2",
+            "observedPrice": 4687500,
+            "sourceId": "property-finder:c05aa2dc-d190-457c-ba6c-34eb466fa827"
           }
         ],
-        "updatedAt": "2026-12-01T18:36:47.422Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {
@@ -78638,21 +78593,18 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Retail",
-        "Apartment",
-        "Medical",
-        "Studio",
-        "Administrative"
+        "apartment",
+        "duplex"
       ],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "0% Down Payment, 0 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:732",
         "observedAt": "2026-10-11T03:44:17.498Z"
       },
-      "priceMin": 1767025,
+      "priceMin": 4687500,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -78661,13 +78613,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/732-de-joya--2",
-            "observedPrice": 1767025,
-            "sourceId": "nawy:732"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/de-joya-2",
+            "observedPrice": 4687500,
+            "sourceId": "property-finder:c05aa2dc-d190-457c-ba6c-34eb466fa827"
           }
         ],
-        "updatedAt": "2026-12-01T18:36:47.422Z"
+        "updatedAt": "2026-12-28T02:51:07.560Z"
       }
     },
     {

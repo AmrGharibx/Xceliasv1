@@ -2795,9 +2795,9 @@
       "zone": "Sokhna",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 10446000,
+      "priceMin": 7644000,
       "unitTypes": [
-        "Apartment"
+        "apartment"
       ],
       "areaMin": 59,
       "areaMax": 246,
@@ -2809,24 +2809,24 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 7 Years Installments",
+      "paymentPlan": "10% Down Payment",
       "downPayment": 10,
-      "installmentYears": 7,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "verified",
+        "confidence": "high",
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1922-jura-phase1",
-            "observedPrice": 10446000,
-            "sourceId": "nawy:1922"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/new-jersey-developments/jura-phase-1",
+            "observedPrice": 7644000,
+            "sourceId": "property-finder:ad7b66e0-19cd-4d1e-8c59-ec8b324f6ee6"
           }
         ],
-        "updatedAt": "2026-09-21T14:51:00.924Z"
+        "updatedAt": "2026-12-29T02:58:09.264Z"
       }
     },
     {

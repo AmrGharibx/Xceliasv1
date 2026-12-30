@@ -3185,19 +3185,10 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 17329211,
+      "priceMin": 21553551,
       "unitTypes": [
-        "Duplex",
-        "Townhouse",
-        "Villa",
-        "Apartment",
-        "Office",
-        "Retail",
-        "Building",
-        "Twinhouse",
-        "Penthouse",
-        "Studio",
-        "Family House"
+        "duplex",
+        "apartment"
       ],
       "areaMin": 85,
       "areaMax": 425,
@@ -3209,9 +3200,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
-      "downPayment": 5,
-      "installmentYears": 8,
+      "paymentPlan": "3% Down Payment",
+      "downPayment": 3,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -3220,13 +3211,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/195-mountain-view-icity-new-cairo",
-            "observedPrice": 17329211,
-            "sourceId": "nawy:195"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/mountain-view/mountain-view-i-city-the-north-park",
+            "observedPrice": 21553551,
+            "sourceId": "property-finder:57271e51-b042-4370-a054-7935e7d6daef"
           }
         ],
-        "updatedAt": "2026-12-01T18:36:47.422Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {
@@ -20972,9 +20963,9 @@
       "zone": "October",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 4629000,
+      "priceMin": 5223000,
       "unitTypes": [
-        "Apartment"
+        "apartment"
       ],
       "areaMin": 87,
       "areaMax": 381,
@@ -20986,9 +20977,9 @@
         5,
         6
       ],
-      "paymentPlan": "35% Down Payment, 5 Years Installments",
-      "downPayment": 35,
-      "installmentYears": 5,
+      "paymentPlan": "15% Down Payment",
+      "downPayment": 15,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -20997,13 +20988,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1292-ashgar-heights",
-            "observedPrice": 4629000,
-            "sourceId": "nawy:1292"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/igi-real-estate/ashgar-residence",
+            "observedPrice": 5223000,
+            "sourceId": "property-finder:c24420a3-1b2f-417e-9dec-c778bdec4216"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {
@@ -30575,15 +30566,10 @@
       "zone": "Zayed",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 15800000,
+      "priceMin": 22216000,
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Villa",
-        "Duplex",
-        "Penthouse",
-        "Twinhouse",
-        "Loft"
+        "villa",
+        "townhouse"
       ],
       "areaMin": 99,
       "areaMax": 395,
@@ -30593,9 +30579,9 @@
         3,
         4
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -30604,13 +30590,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/877-solana",
-            "observedPrice": 15800000,
-            "sourceId": "nawy:877"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/ora-developers/the-solos-in-solana",
+            "observedPrice": 22216000,
+            "sourceId": "property-finder:9964f3f1-4f98-4bb6-822b-b5bbe5884146"
           }
         ],
-        "updatedAt": "2026-11-27T12:31:01.366Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {
@@ -34647,10 +34633,10 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 14289000,
+      "priceMin": 15700000,
       "unitTypes": [
-        "Apartment",
-        "Penthouse"
+        "apartment",
+        "penthouse"
       ],
       "areaMin": 90,
       "areaMax": 450,
@@ -34662,7 +34648,7 @@
         5
       ],
       "paymentPlan": "5% Down Payment",
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -34672,13 +34658,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/19155-fifth-square",
-            "observedPrice": 14289000,
-            "sourceId": "red:19155"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/al-marasem-real-estate-development-company/fifth-square",
+            "observedPrice": 15700000,
+            "sourceId": "property-finder:74f4ff89-5e2b-4158-b685-b4bde155dbcf"
           }
         ],
-        "updatedAt": "2026-11-11T02:51:13.555Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {
@@ -35166,8 +35152,7 @@
       "zone": "Zayed",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 7215284,
-      "priceMax": 15716633,
+      "priceMin": 8220000,
       "unitTypes": [
         "Apartment",
         "Villa"
@@ -35182,9 +35167,25 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 9 Years Installments",
-      "downPayment": 5,
-      "installmentYears": 9
+      "paymentPlan": "10% Down Payment",
+      "downPayment": 10,
+      "installmentYears": 0,
+      "priceMeta": {
+        "status": "verified",
+        "kind": "starting-price",
+        "currency": "EGP",
+        "confidence": "high",
+        "sourceCount": 1,
+        "sources": [
+          {
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/al-karma-developments/karma-residence",
+            "observedPrice": 8220000,
+            "sourceId": "property-finder:c9e4f4d5-dff5-4a18-bd6c-7043bf2ce080"
+          }
+        ],
+        "updatedAt": "2026-12-30T02:51:29.288Z"
+      }
     },
     {
       "name": "Rivan Square",
@@ -35747,15 +35748,10 @@
       "zone": "Zayed",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 15800000,
+      "priceMin": 22216000,
       "unitTypes": [
-        "Townhouse",
-        "Villa",
-        "Twinhouse",
-        "Apartment",
-        "Duplex",
-        "Penthouse",
-        "Loft"
+        "villa",
+        "townhouse"
       ],
       "areaMin": 94,
       "areaMax": 377,
@@ -35767,9 +35763,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -35778,13 +35774,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/877-solana",
-            "observedPrice": 15800000,
-            "sourceId": "nawy:877"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/ora-developers/the-solos-in-solana",
+            "observedPrice": 22216000,
+            "sourceId": "property-finder:9964f3f1-4f98-4bb6-822b-b5bbe5884146"
           }
         ],
-        "updatedAt": "2026-11-13T00:43:04.001Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {
@@ -45803,14 +45799,9 @@
       "zone": "Zayed",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 9871000,
+      "priceMin": 9600000,
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Villa",
-        "Studio",
-        "Loft",
-        "Duplex"
+        "apartment"
       ],
       "areaMin": 99,
       "areaMax": 396,
@@ -45822,9 +45813,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
-      "downPayment": 5,
-      "installmentYears": 8,
+      "paymentPlan": "10% Down Payment",
+      "downPayment": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -45833,13 +45824,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1032-hills-of-one",
-            "observedPrice": 9871000,
-            "sourceId": "nawy:1032"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/people-and-places-developments/beige-residence-hills-of-one",
+            "observedPrice": 9600000,
+            "sourceId": "property-finder:a642335f-8bb8-4c8e-8ee8-080d1200ad40"
           }
         ],
-        "updatedAt": "2026-11-27T12:31:01.366Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {
@@ -51817,7 +51808,7 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 9811000,
+      "priceMin": 9910000,
       "unitTypes": [
         "apartment"
       ],
@@ -51829,8 +51820,8 @@
         3,
         4
       ],
-      "paymentPlan": "5% Down Payment",
-      "downPayment": 5,
+      "paymentPlan": "0% Down Payment",
+      "downPayment": 0,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -51841,12 +51832,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/roya-for-real-estate-company/stone-park",
-            "observedPrice": 9811000,
-            "sourceId": "property-finder:eaba5b85-b663-49cc-b094-18fd7afde7a3"
+            "url": "https://www.propertyfinder.eg/en/new-projects/roya-for-real-estate-company/oak-residences",
+            "observedPrice": 9910000,
+            "sourceId": "property-finder:792fc78d-38c0-4375-b88d-df94a20713ef"
           }
         ],
-        "updatedAt": "2026-12-18T02:51:21.216Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {
@@ -56540,7 +56531,7 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 9641467,
+      "priceMin": 11332876,
       "unitTypes": [
         "Apartment",
         "Town House",
@@ -56559,7 +56550,7 @@
         6
       ],
       "paymentPlan": "2% Down Payment",
-      "downPayment": 0,
+      "downPayment": 2,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -56569,13 +56560,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/19070-aliva",
-            "observedPrice": 9641467,
-            "sourceId": "red:19070"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/mountain-view/aliva",
+            "observedPrice": 11332876,
+            "sourceId": "property-finder:ae1dae39-d2ee-44da-874c-5a2440d8c991"
           }
         ],
-        "updatedAt": "2026-11-08T02:51:43.884Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {
@@ -56586,7 +56577,7 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 9895677,
+      "priceMin": 15401034,
       "unitTypes": [
         "apartment",
         "villa"
@@ -56614,11 +56605,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/mountain-view/club-park",
-            "observedPrice": 9895677,
+            "observedPrice": 15401034,
             "sourceId": "property-finder:b79a0e3e-c1e3-4920-8b51-f9c9be677bae"
           }
         ],
-        "updatedAt": "2026-12-18T02:51:21.216Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {
@@ -56629,7 +56620,7 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 13477570,
+      "priceMin": 11332876,
       "unitTypes": [
         "Apartment",
         "Town House",
@@ -56647,8 +56638,8 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment",
-      "downPayment": 10,
+      "paymentPlan": "2% Down Payment",
+      "downPayment": 2,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -56659,12 +56650,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/mountain-view/lagoon-beach-park",
-            "observedPrice": 13477570,
-            "sourceId": "property-finder:5c0c2c8c-325c-4857-ac4d-c6721da285b4"
+            "url": "https://www.propertyfinder.eg/en/new-projects/mountain-view/aliva",
+            "observedPrice": 11332876,
+            "sourceId": "property-finder:ae1dae39-d2ee-44da-874c-5a2440d8c991"
           }
         ],
-        "updatedAt": "2026-12-28T02:51:07.560Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {
@@ -58219,15 +58210,11 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 34000000,
+      "priceMin": 34463000,
       "unitTypes": [
-        "Twin House",
-        "Villa",
-        "Town House",
-        "Chalet",
-        "Apartment",
-        "Duplex",
-        "Studio"
+        "villa",
+        "townhouse",
+        "apartment"
       ],
       "areaMin": 84,
       "areaMax": 368,
@@ -58251,12 +58238,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/ora-developers/branded-residences-in-silversands-by-ora",
-            "observedPrice": 34000000,
-            "sourceId": "property-finder:e8d85db1-d8bf-4a74-8189-659207850cb0"
+            "url": "https://www.propertyfinder.eg/en/new-projects/ora-developers/silver-sands",
+            "observedPrice": 34463000,
+            "sourceId": "property-finder:e6bf94b3-95a6-4372-8ba7-7d114d6fa162"
           }
         ],
-        "updatedAt": "2026-12-12T02:52:49.144Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {
@@ -60188,15 +60175,11 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Twin House",
-        "Villa",
-        "Town House",
-        "Chalet",
-        "Apartment",
-        "Duplex",
-        "Studio"
+        "apartment",
+        "townhouse",
+        "villa"
       ],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
       "paymentPlan": "5% Down Payment",
       "catalogMeta": {
@@ -60204,7 +60187,7 @@
         "sourceId": "nawy-inventory:717",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 24031000,
+      "priceMin": 24000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -60213,13 +60196,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/11-silversands",
-            "observedPrice": 24031000,
-            "sourceId": "red:11"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/ora-developers/silvertown-in-silversands",
+            "observedPrice": 24000000,
+            "sourceId": "property-finder:9ac5707e-bc47-490f-8fa9-b1e5a30fdff1"
           }
         ],
-        "updatedAt": "2026-11-01T02:51:55.154Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {
@@ -62068,24 +62051,18 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Chalet",
-        "Townhouse",
-        "Villa",
-        "Twinhouse",
-        "Apartment",
-        "Loft",
-        "Penthouse",
-        "Cabin"
+        "townhouse",
+        "villa"
       ],
       "downPayment": 5,
-      "installmentYears": 10,
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2335",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 8400000,
+      "priceMin": 8500000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -62094,13 +62071,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/929-solare",
-            "observedPrice": 8400000,
-            "sourceId": "nawy:929"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/solare",
+            "observedPrice": 8500000,
+            "sourceId": "property-finder:7b87a992-f7ae-440e-9043-59716a213b5d"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {
@@ -62348,22 +62325,19 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Villa",
-        "Studio",
-        "Loft",
-        "Duplex"
+        "apartment",
+        "townhouse",
+        "penthouse"
       ],
       "downPayment": 5,
-      "installmentYears": 8,
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:1982",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 9871000,
+      "priceMin": 11020000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -62372,13 +62346,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1032-hills-of-one",
-            "observedPrice": 9871000,
-            "sourceId": "nawy:1032"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/people-and-places-developments/the-gray-residences-hills-of-one",
+            "observedPrice": 11020000,
+            "sourceId": "property-finder:6bb74a29-44ae-41e1-a4cd-e003ea9f19ba"
           }
         ],
-        "updatedAt": "2026-11-27T12:31:01.366Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {
@@ -63392,16 +63366,11 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Townhouse",
-        "Apartment",
-        "Chalet",
-        "Villa",
-        "Twinhouse",
-        "Studio"
+        "villa"
       ],
       "downPayment": 5,
-      "installmentYears": 8,
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2174",
@@ -63413,14 +63382,8 @@
         "kind": "starting-price",
         "currency": "EGP",
         "confidence": "high",
-        "sourceCount": 2,
+        "sourceCount": 1,
         "sources": [
-          {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/930-naia-bay",
-            "observedPrice": 12800000,
-            "sourceId": "nawy:930"
-          },
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/naia-developments/naia-bay",
@@ -63428,7 +63391,7 @@
             "sourceId": "property-finder:764debd9-6a2e-4eea-8867-c373ea5d54a8"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {
@@ -65682,14 +65645,14 @@
         "Twinhouse"
       ],
       "downPayment": 10,
-      "installmentYears": 14,
-      "paymentPlan": "10% Down Payment, 14 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "10% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2155",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 8000000,
+      "priceMin": 6500000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -65698,13 +65661,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/2155-park-valley-lake",
-            "observedPrice": 8000000,
-            "sourceId": "nawy:2155"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/efid-developments/park-valley-compound",
+            "observedPrice": 6500000,
+            "sourceId": "property-finder:a9c70065-8b07-40ae-87e1-1e16727e64d0"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {
@@ -68244,17 +68207,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment"
+        "apartment"
       ],
-      "downPayment": 35,
-      "installmentYears": 5,
-      "paymentPlan": "35% Down Payment, 5 Years Installments",
+      "downPayment": 15,
+      "installmentYears": 0,
+      "paymentPlan": "15% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:1975",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 4629000,
+      "priceMin": 5223000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -68263,13 +68226,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1292-ashgar-heights",
-            "observedPrice": 4629000,
-            "sourceId": "nawy:1292"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/igi-real-estate/ashgar-residence",
+            "observedPrice": 5223000,
+            "sourceId": "property-finder:c24420a3-1b2f-417e-9dec-c778bdec4216"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-30T02:51:29.288Z"
       }
     },
     {

@@ -2402,12 +2402,9 @@
       "zone": "Sokhna",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 5841000,
+      "priceMin": 8500000,
       "unitTypes": [
-        "Villa",
-        "Chalet",
-        "Studio",
-        "Loft"
+        "apartment"
       ],
       "areaMin": 66,
       "areaMax": 274,
@@ -2420,7 +2417,7 @@
         6
       ],
       "paymentPlan": "5% Down Payment",
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -2430,13 +2427,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/6-carnelia",
-            "observedPrice": 5841000,
-            "sourceId": "red:6"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/ajna-developments/selina-carnelia",
+            "observedPrice": 8500000,
+            "sourceId": "property-finder:b6b4dc07-6c02-4cd4-9f20-82b3a743bbb3"
           }
         ],
-        "updatedAt": "2026-11-11T02:51:13.555Z"
+        "updatedAt": "2026-12-31T02:51:01.762Z"
       }
     },
     {
@@ -3720,12 +3717,9 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Villa",
-        "Chalet",
-        "Studio",
-        "Loft"
+        "apartment"
       ],
-      "downPayment": 0,
+      "downPayment": 5,
       "installmentYears": 0,
       "paymentPlan": "5% Down Payment",
       "catalogMeta": {
@@ -3733,7 +3727,7 @@
         "sourceId": "nawy-inventory:2331",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 5841000,
+      "priceMin": 8500000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -3742,13 +3736,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "RED",
-            "url": "https://redww.com/en/projects/6-carnelia",
-            "observedPrice": 5841000,
-            "sourceId": "red:6"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/ajna-developments/selina-carnelia",
+            "observedPrice": 8500000,
+            "sourceId": "property-finder:b6b4dc07-6c02-4cd4-9f20-82b3a743bbb3"
           }
         ],
-        "updatedAt": "2026-11-11T02:51:13.555Z"
+        "updatedAt": "2026-12-31T02:51:01.762Z"
       }
     },
     {

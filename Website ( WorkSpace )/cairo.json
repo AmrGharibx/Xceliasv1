@@ -2664,11 +2664,8 @@
       "type": "residential",
       "priceMin": 11637891,
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Penthouse",
-        "Duplex",
-        "Office"
+        "villa",
+        "apartment"
       ],
       "areaMin": 93,
       "areaMax": 466,
@@ -2680,24 +2677,24 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 11 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 11,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
         "currency": "EGP",
-        "confidence": "verified",
+        "confidence": "high",
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/204-trio",
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/m2-development/trio-in-new-cairo",
             "observedPrice": 11637891,
-            "sourceId": "nawy:204"
+            "sourceId": "property-finder:52dc7227-5e3a-4174-a79f-7c0cdcd5200e"
           }
         ],
-        "updatedAt": "2026-12-06T18:27:06.191Z"
+        "updatedAt": "2026-12-31T02:51:01.762Z"
       }
     },
     {
@@ -6590,7 +6587,7 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 7502000,
+      "priceMin": 17700000,
       "unitTypes": [
         "villa",
         "townhouse"
@@ -6618,11 +6615,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/the-marq/the-wonder-marq",
-            "observedPrice": 7502000,
+            "observedPrice": 17700000,
             "sourceId": "property-finder:b58ce89c-8c1e-4d41-9827-106f229652a9"
           }
         ],
-        "updatedAt": "2026-10-30T02:51:44.040Z"
+        "updatedAt": "2026-12-31T02:51:01.762Z"
       }
     },
     {
@@ -13221,8 +13218,8 @@
       "type": "residential",
       "priceMin": 6452157,
       "unitTypes": [
-        "Apartment",
-        "Duplex"
+        "duplex",
+        "apartment"
       ],
       "areaMin": 69,
       "areaMax": 294,
@@ -13234,9 +13231,9 @@
         5,
         6
       ],
-      "paymentPlan": "15% Down Payment, 8 Years Installments",
+      "paymentPlan": "15% Down Payment",
       "downPayment": 15,
-      "installmentYears": 8,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -13245,13 +13242,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/845-capital-heights-1",
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/safwa-urban-development/capital-heights-1",
             "observedPrice": 6452157,
-            "sourceId": "nawy:845"
+            "sourceId": "property-finder:0b48af1e-fa0b-460b-9928-e694187cf719"
           }
         ],
-        "updatedAt": "2026-11-07T02:51:08.178Z"
+        "updatedAt": "2026-12-31T02:51:01.762Z"
       }
     },
     {
@@ -27899,15 +27896,12 @@
       "zone": "New Heliopolis",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 8117000,
+      "priceMin": 30307000,
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Twinhouse",
-        "Villa",
-        "Penthouse",
-        "Duplex",
-        "Retail"
+        "villa",
+        "townhouse",
+        "apartment",
+        "penthouse"
       ],
       "areaMin": 73,
       "areaMax": 318,
@@ -27918,9 +27912,9 @@
         4,
         5
       ],
-      "paymentPlan": "1.5% Down Payment, 10 Years Installments",
-      "downPayment": 1.5,
-      "installmentYears": 10,
+      "paymentPlan": "2% Down Payment",
+      "downPayment": 2,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -27929,13 +27923,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/176-sodic-east",
-            "observedPrice": 8117000,
-            "sourceId": "nawy:176"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/sodic/meadows",
+            "observedPrice": 30307000,
+            "sourceId": "property-finder:0070ee63-6842-4674-bdc0-6c7ddc10bbaa"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2026-12-31T02:51:01.762Z"
       }
     },
     {

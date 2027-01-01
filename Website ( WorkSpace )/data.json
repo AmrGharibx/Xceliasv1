@@ -4059,9 +4059,10 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 10000000,
+      "priceMin": 6410000,
       "unitTypes": [
-        "apartment"
+        "townhouse",
+        "villa"
       ],
       "areaMin": 96,
       "areaMax": 478,
@@ -4073,8 +4074,8 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment",
-      "downPayment": 10,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -4085,12 +4086,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/hyde-park-developments/hyde-park-new-cairo",
-            "observedPrice": 10000000,
-            "sourceId": "property-finder:5f08d7f9-a6ca-4abe-94fe-594241e54dad"
+            "url": "https://www.propertyfinder.eg/en/new-projects/hyde-park-developments/hyde-park-central",
+            "observedPrice": 6410000,
+            "sourceId": "property-finder:0bafda4a-73a9-42bb-9cc2-98cc03e078fa"
           }
         ],
-        "updatedAt": "2026-10-26T03:01:14.243Z"
+        "updatedAt": "2027-01-01T02:51:13.339Z"
       }
     },
     {
@@ -7023,7 +7024,8 @@
       "type": "residential",
       "priceMin": 8054417,
       "unitTypes": [
-        "Apartment"
+        "apartment",
+        "penthouse"
       ],
       "areaMin": 93,
       "areaMax": 463,
@@ -7035,9 +7037,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
-      "downPayment": 5,
-      "installmentYears": 10,
+      "paymentPlan": "10% Down Payment",
+      "downPayment": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -7046,13 +7048,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/1037-acasa-mia",
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/dar-al-alamia-developments/acasa-mia",
             "observedPrice": 8054417,
-            "sourceId": "nawy:1037"
+            "sourceId": "property-finder:67ece657-9ec0-4fa3-b191-8f34a7dbba03"
           }
         ],
-        "updatedAt": "2026-11-27T12:31:01.366Z"
+        "updatedAt": "2027-01-01T02:51:13.339Z"
       }
     },
     {
@@ -10792,7 +10794,7 @@
       "zone": "Ras El Hekma",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 12458000,
+      "priceMin": 16895250,
       "unitTypes": [
         "villa",
         "townhouse",
@@ -10808,8 +10810,8 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
-      "downPayment": 5,
+      "paymentPlan": "10% Down Payment",
+      "downPayment": 10,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -10820,12 +10822,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/palm-hills/hacienda-ras-el-hekma",
-            "observedPrice": 12458000,
-            "sourceId": "property-finder:797a38f4-0686-4977-8f94-9ac81b2d8204"
+            "url": "https://www.propertyfinder.eg/en/new-projects/palm-hills/hacienda-west",
+            "observedPrice": 16895250,
+            "sourceId": "property-finder:a51bda44-91d7-4514-b015-08f4e58f317d"
           }
         ],
-        "updatedAt": "2026-12-22T02:51:15.293Z"
+        "updatedAt": "2027-01-01T02:51:13.339Z"
       }
     },
     {
@@ -12748,13 +12750,10 @@
       "zone": "Zaafarana",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 9500000,
+      "priceMin": 6890000,
       "unitTypes": [
-        "Apartment",
-        "Chalet",
-        "Villa",
-        "Studio",
-        "Loft"
+        "apartment",
+        "penthouse"
       ],
       "areaMin": 73,
       "areaMax": 317,
@@ -12766,9 +12765,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
-      "downPayment": 5,
-      "installmentYears": 8,
+      "paymentPlan": "10% Down Payment",
+      "downPayment": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -12777,13 +12776,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/191-kai-sokhna",
-            "observedPrice": 9500000,
-            "sourceId": "nawy:191"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/can-limon-kai-sokhna",
+            "observedPrice": 6890000,
+            "sourceId": "property-finder:32a6b5ec-de31-4895-943f-14497e63ff82"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2027-01-01T02:51:13.339Z"
       }
     },
     {
@@ -20960,9 +20959,9 @@
       "zone": "October",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 5223000,
+      "priceMin": 4768000,
       "unitTypes": [
-        "apartment"
+        "townhouse"
       ],
       "areaMin": 87,
       "areaMax": 381,
@@ -20974,8 +20973,8 @@
         5,
         6
       ],
-      "paymentPlan": "15% Down Payment",
-      "downPayment": 15,
+      "paymentPlan": "10% Down Payment",
+      "downPayment": 10,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -20986,12 +20985,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/igi-real-estate/ashgar-residence",
-            "observedPrice": 5223000,
-            "sourceId": "property-finder:c24420a3-1b2f-417e-9dec-c778bdec4216"
+            "url": "https://www.propertyfinder.eg/en/new-projects/igi-real-estate/ashgar-heights",
+            "observedPrice": 4768000,
+            "sourceId": "property-finder:32f5049e-95ad-4bf5-a364-6d78fc3c45ee"
           }
         ],
-        "updatedAt": "2026-12-30T02:51:29.288Z"
+        "updatedAt": "2027-01-01T02:51:13.339Z"
       }
     },
     {
@@ -22312,11 +22311,10 @@
       "zone": "October",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 14814371,
-      "priceMax": 28758433,
+      "priceMin": 23000000,
       "unitTypes": [
-        "Villa",
-        "Apartment"
+        "townhouse",
+        "villa"
       ],
       "areaMin": 84,
       "areaMax": 368,
@@ -22328,9 +22326,25 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment, 8 Years Installments",
-      "downPayment": 10,
-      "installmentYears": 8
+      "paymentPlan": "0% Down Payment",
+      "downPayment": 0,
+      "installmentYears": 0,
+      "priceMeta": {
+        "status": "verified",
+        "kind": "starting-price",
+        "currency": "EGP",
+        "confidence": "high",
+        "sourceCount": 1,
+        "sources": [
+          {
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/cairo-capital/lake-west-2",
+            "observedPrice": 23000000,
+            "sourceId": "property-finder:b7c42b9d-2c0c-46c3-80d7-122030559593"
+          }
+        ],
+        "updatedAt": "2027-01-01T02:51:13.339Z"
+      }
     },
     {
       "name": "Meadows Park",
@@ -36834,9 +36848,10 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 10000000,
+      "priceMin": 6410000,
       "unitTypes": [
-        "apartment"
+        "townhouse",
+        "villa"
       ],
       "areaMin": 89,
       "areaMax": 444,
@@ -36848,8 +36863,8 @@
         5,
         6
       ],
-      "paymentPlan": "10% Down Payment",
-      "downPayment": 10,
+      "paymentPlan": "5% Down Payment",
+      "downPayment": 5,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -36860,12 +36875,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/hyde-park-developments/hyde-park-new-cairo",
-            "observedPrice": 10000000,
-            "sourceId": "property-finder:5f08d7f9-a6ca-4abe-94fe-594241e54dad"
+            "url": "https://www.propertyfinder.eg/en/new-projects/hyde-park-developments/hyde-park-central",
+            "observedPrice": 6410000,
+            "sourceId": "property-finder:0bafda4a-73a9-42bb-9cc2-98cc03e078fa"
           }
         ],
-        "updatedAt": "2026-10-26T03:01:14.243Z"
+        "updatedAt": "2027-01-01T02:51:13.339Z"
       }
     },
     {
@@ -51894,13 +51909,8 @@
       "type": "residential",
       "priceMin": 16880000,
       "unitTypes": [
-        "Apartment",
-        "Villa",
-        "Penthouse",
-        "Townhouse",
-        "Chalet",
-        "Duplex",
-        "Twinhouse"
+        "apartment",
+        "villa"
       ],
       "areaMin": 60,
       "areaMax": 250,
@@ -51912,9 +51922,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 7 Years Installments",
-      "downPayment": 5,
-      "installmentYears": 7,
+      "paymentPlan": "10% Down Payment",
+      "downPayment": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -51923,13 +51933,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/941-ras-soma",
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/travco-properties/ras-soma",
             "observedPrice": 16880000,
-            "sourceId": "nawy:941"
+            "sourceId": "property-finder:c129378a-e139-48a4-a3c5-8bbaec67e41e"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2027-01-01T02:51:13.339Z"
       }
     },
     {
@@ -61998,24 +62008,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Chalet",
-        "Townhouse",
-        "Villa",
-        "Twinhouse",
-        "Apartment",
-        "Loft",
-        "Penthouse",
-        "Cabin"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 10,
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2376",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 8400000,
+      "priceMin": 6000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -62024,13 +62027,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/929-solare",
-            "observedPrice": 8400000,
-            "sourceId": "nawy:929"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/club-hill-solare",
+            "observedPrice": 6000000,
+            "sourceId": "property-finder:b21ad447-4486-4b08-ba3f-9fe8486a5e9a"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2027-01-01T02:51:13.339Z"
       }
     },
     {
@@ -62042,8 +62045,7 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "townhouse",
-        "villa"
+        "apartment"
       ],
       "downPayment": 5,
       "installmentYears": 0,
@@ -62053,7 +62055,7 @@
         "sourceId": "nawy-inventory:2335",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 8500000,
+      "priceMin": 7150000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -62063,12 +62065,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/solare",
-            "observedPrice": 8500000,
-            "sourceId": "property-finder:7b87a992-f7ae-440e-9043-59716a213b5d"
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/lumera",
+            "observedPrice": 7150000,
+            "sourceId": "property-finder:a4354719-cd92-4b88-8caf-e5aedc23e579"
           }
         ],
-        "updatedAt": "2026-12-30T02:51:29.288Z"
+        "updatedAt": "2027-01-01T02:51:13.339Z"
       }
     },
     {
@@ -62161,21 +62163,18 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Chalet",
-        "Villa",
-        "Studio",
-        "Loft"
+        "apartment",
+        "penthouse"
       ],
-      "downPayment": 5,
-      "installmentYears": 8,
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
+      "downPayment": 10,
+      "installmentYears": 0,
+      "paymentPlan": "10% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:1968",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 9500000,
+      "priceMin": 6890000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -62184,13 +62183,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/191-kai-sokhna",
-            "observedPrice": 9500000,
-            "sourceId": "nawy:191"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/can-limon-kai-sokhna",
+            "observedPrice": 6890000,
+            "sourceId": "property-finder:32a6b5ec-de31-4895-943f-14497e63ff82"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2027-01-01T02:51:13.339Z"
       }
     },
     {
@@ -68198,17 +68197,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "apartment"
+        "townhouse"
       ],
-      "downPayment": 15,
+      "downPayment": 10,
       "installmentYears": 0,
-      "paymentPlan": "15% Down Payment",
+      "paymentPlan": "10% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:1975",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 5223000,
+      "priceMin": 4768000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -68218,12 +68217,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/igi-real-estate/ashgar-residence",
-            "observedPrice": 5223000,
-            "sourceId": "property-finder:c24420a3-1b2f-417e-9dec-c778bdec4216"
+            "url": "https://www.propertyfinder.eg/en/new-projects/igi-real-estate/ashgar-heights",
+            "observedPrice": 4768000,
+            "sourceId": "property-finder:32f5049e-95ad-4bf5-a364-6d78fc3c45ee"
           }
         ],
-        "updatedAt": "2026-12-30T02:51:29.288Z"
+        "updatedAt": "2027-01-01T02:51:13.339Z"
       }
     },
     {
@@ -82050,15 +82049,15 @@
         "villa",
         "townhouse"
       ],
-      "downPayment": 10,
+      "downPayment": 5,
       "installmentYears": 0,
-      "paymentPlan": "10% Down Payment",
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2784",
         "observedAt": "2026-12-10T03:34:33.477Z"
       },
-      "priceMin": 6500000,
+      "priceMin": 8500000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -82068,12 +82067,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/efid-developments/park-valley-compound",
-            "observedPrice": 6500000,
-            "sourceId": "property-finder:a9c70065-8b07-40ae-87e1-1e16727e64d0"
+            "url": "https://www.propertyfinder.eg/en/new-projects/efid-developments/park-valley-nile",
+            "observedPrice": 8500000,
+            "sourceId": "property-finder:72eb496d-54fc-40a7-9296-4c649d30535b"
           }
         ],
-        "updatedAt": "2026-12-23T02:51:28.475Z"
+        "updatedAt": "2027-01-01T02:51:13.339Z"
       }
     },
     {

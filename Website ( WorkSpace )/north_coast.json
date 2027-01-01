@@ -1174,7 +1174,7 @@
       "zone": "Ras El Hekma",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 12458000,
+      "priceMin": 16895250,
       "unitTypes": [
         "villa",
         "townhouse",
@@ -1190,8 +1190,8 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment",
-      "downPayment": 5,
+      "paymentPlan": "10% Down Payment",
+      "downPayment": 10,
       "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
@@ -1202,12 +1202,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/palm-hills/hacienda-ras-el-hekma",
-            "observedPrice": 12458000,
-            "sourceId": "property-finder:797a38f4-0686-4977-8f94-9ac81b2d8204"
+            "url": "https://www.propertyfinder.eg/en/new-projects/palm-hills/hacienda-west",
+            "observedPrice": 16895250,
+            "sourceId": "property-finder:a51bda44-91d7-4514-b015-08f4e58f317d"
           }
         ],
-        "updatedAt": "2026-12-22T02:51:15.293Z"
+        "updatedAt": "2027-01-01T02:51:13.339Z"
       }
     },
     {
@@ -12870,24 +12870,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Chalet",
-        "Townhouse",
-        "Villa",
-        "Twinhouse",
-        "Apartment",
-        "Loft",
-        "Penthouse",
-        "Cabin"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 10,
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2376",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 8400000,
+      "priceMin": 6000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -12896,13 +12889,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/929-solare",
-            "observedPrice": 8400000,
-            "sourceId": "nawy:929"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/club-hill-solare",
+            "observedPrice": 6000000,
+            "sourceId": "property-finder:b21ad447-4486-4b08-ba3f-9fe8486a5e9a"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2027-01-01T02:51:13.339Z"
       }
     },
     {
@@ -12914,8 +12907,7 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "townhouse",
-        "villa"
+        "apartment"
       ],
       "downPayment": 5,
       "installmentYears": 0,
@@ -12925,7 +12917,7 @@
         "sourceId": "nawy-inventory:2335",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 8500000,
+      "priceMin": 7150000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -12935,12 +12927,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/solare",
-            "observedPrice": 8500000,
-            "sourceId": "property-finder:7b87a992-f7ae-440e-9043-59716a213b5d"
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/lumera",
+            "observedPrice": 7150000,
+            "sourceId": "property-finder:a4354719-cd92-4b88-8caf-e5aedc23e579"
           }
         ],
-        "updatedAt": "2026-12-30T02:51:29.288Z"
+        "updatedAt": "2027-01-01T02:51:13.339Z"
       }
     },
     {

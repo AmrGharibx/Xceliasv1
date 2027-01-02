@@ -1160,7 +1160,7 @@
       "zone": "Gouna",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 423000,
+      "priceMin": 22537440,
       "unitTypes": [
         "apartment"
       ],
@@ -1187,11 +1187,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/orascom-development/kamaran",
-            "observedPrice": 423000,
+            "observedPrice": 22537440,
             "sourceId": "property-finder:e60c3a16-7d1e-46ea-b16c-ef15e2ea773d"
           }
         ],
-        "updatedAt": "2026-11-19T02:51:02.097Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
@@ -1288,7 +1288,7 @@
       "zone": "Gouna",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 1264383,
+      "priceMin": 67418545,
       "unitTypes": [
         "villa",
         "townhouse"
@@ -1316,11 +1316,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/orascom-development/the-nines",
-            "observedPrice": 1264383,
+            "observedPrice": 67418545,
             "sourceId": "property-finder:4b48b7da-0ae7-411b-b1cc-edd60d53b1fd"
           }
         ],
-        "updatedAt": "2026-11-19T02:51:02.097Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
@@ -2036,24 +2036,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Villa",
-        "Chalet",
-        "Penthouse",
-        "Loft",
-        "Duplex",
-        "Twinhouse"
+        "townhouse"
       ],
-      "downPayment": 0,
-      "installmentYears": 8,
-      "paymentPlan": "0% Down Payment, 8 Years Installments",
+      "downPayment": 35,
+      "installmentYears": 0,
+      "paymentPlan": "35% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2747",
         "observedAt": "2026-09-30T03:39:20.077Z"
       },
-      "priceMin": 11800000,
+      "priceMin": 26325000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -2062,13 +2055,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/454-makadi-heights",
-            "observedPrice": 11800000,
-            "sourceId": "nawy:454"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/orascom-development/ria",
+            "observedPrice": 26325000,
+            "sourceId": "property-finder:d03ed370-4198-4390-a0ac-e5052478eaac"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     }
   ],

@@ -8387,11 +8387,10 @@
       "zone": "New Cairo",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 14525687,
-      "priceMax": 27093758,
+      "priceMin": 5500000,
       "unitTypes": [
-        "Villa",
-        "Apartment"
+        "apartment",
+        "penthouse"
       ],
       "areaMin": 83,
       "areaMax": 413,
@@ -8403,9 +8402,25 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 8 Years Installments",
-      "downPayment": 5,
-      "installmentYears": 8
+      "paymentPlan": "20% Down Payment",
+      "downPayment": 20,
+      "installmentYears": 0,
+      "priceMeta": {
+        "status": "verified",
+        "kind": "starting-price",
+        "currency": "EGP",
+        "confidence": "high",
+        "sourceCount": 1,
+        "sources": [
+          {
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/style-home-development/the-icon-residence",
+            "observedPrice": 5500000,
+            "sourceId": "property-finder:077c7013-1425-47c3-a2d4-03b2c890ac82"
+          }
+        ],
+        "updatedAt": "2027-01-02T02:51:03.000Z"
+      }
     },
     {
       "name": "Acasia",
@@ -28745,7 +28760,7 @@
       "amenities": "Exclusive Clubhouse, Lagoon Pools, Beach Bar, Concierge Services",
       "masterplan": "https://www.palmhillsdevelopments.com/en/Projects/Hacienda-Red",
       "layouts": "https://www.palmhillsdevelopments.com/en/Projects/Hacienda-Red",
-      "priceMin": 12458000,
+      "priceMin": 24000000,
       "unitTypes": [
         "Apartment",
         "Chalet",
@@ -28763,9 +28778,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -28774,13 +28789,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/2310-hacienda-ras-el-hekma",
-            "observedPrice": 12458000,
-            "sourceId": "nawy:2310"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/palm-hills/hacienda-red",
+            "observedPrice": 24000000,
+            "sourceId": "property-finder:b8cbd9f7-58a6-4eca-809d-f78c3d1e17ec"
           }
         ],
-        "updatedAt": "2026-12-06T18:27:06.191Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
@@ -32540,18 +32555,10 @@
       "zone": "New Cairo",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 3883907,
+      "priceMin": 21000000,
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Villa",
-        "Retail",
-        "Duplex",
-        "Studio",
-        "Medical",
-        "Administrative",
-        "Twinhouse",
-        "Penthouse"
+        "villa",
+        "apartment"
       ],
       "areaMin": 85,
       "areaMax": 423,
@@ -32563,9 +32570,9 @@
         5,
         6
       ],
-      "paymentPlan": "1.5% Down Payment, 12 Years Installments",
-      "downPayment": 1.5,
-      "installmentYears": 12,
+      "paymentPlan": "10% Down Payment",
+      "downPayment": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -32574,13 +32581,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/147-sarai",
-            "observedPrice": 3883907,
-            "sourceId": "nawy:147"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/madinet-masr/sarai",
+            "observedPrice": 21000000,
+            "sourceId": "property-finder:7f84ab0a-97b0-4e6c-9d78-4645c1f5a243"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
@@ -37665,10 +37672,10 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 8400000,
+      "priceMin": 14100000,
       "unitTypes": [
-        "townhouse",
-        "villa"
+        "penthouse",
+        "apartment"
       ],
       "areaMin": 74,
       "areaMax": 322,
@@ -37692,12 +37699,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/solare",
-            "observedPrice": 8400000,
-            "sourceId": "property-finder:7b87a992-f7ae-440e-9043-59716a213b5d"
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/hilltop-chalets",
+            "observedPrice": 14100000,
+            "sourceId": "property-finder:1e051378-d631-43ac-8b95-2f19fe64058e"
           }
         ],
-        "updatedAt": "2026-12-22T02:51:15.293Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
@@ -40980,16 +40987,9 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 8400000,
+      "priceMin": 13300000,
       "unitTypes": [
-        "Chalet",
-        "Townhouse",
-        "Villa",
-        "Twinhouse",
-        "Apartment",
-        "Loft",
-        "Penthouse",
-        "Cabin"
+        "villa"
       ],
       "areaMin": 81,
       "areaMax": 356,
@@ -41001,9 +41001,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -41012,13 +41012,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/929-solare",
-            "observedPrice": 8400000,
-            "sourceId": "nawy:929"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/olive-oasis-solare",
+            "observedPrice": 13300000,
+            "sourceId": "property-finder:4eee5119-183f-4829-8133-3a981747cc70"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
@@ -50718,7 +50718,7 @@
       "zone": "Gouna",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 423000,
+      "priceMin": 22537440,
       "unitTypes": [
         "apartment"
       ],
@@ -50745,11 +50745,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/orascom-development/kamaran",
-            "observedPrice": 423000,
+            "observedPrice": 22537440,
             "sourceId": "property-finder:e60c3a16-7d1e-46ea-b16c-ef15e2ea773d"
           }
         ],
-        "updatedAt": "2026-11-19T02:51:02.097Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
@@ -51403,7 +51403,7 @@
       "zone": "Gouna",
       "status": "Under Construction",
       "type": "residential",
-      "priceMin": 1264383,
+      "priceMin": 67418545,
       "unitTypes": [
         "villa",
         "townhouse"
@@ -51431,11 +51431,11 @@
           {
             "name": "Property Finder",
             "url": "https://www.propertyfinder.eg/en/new-projects/orascom-development/the-nines",
-            "observedPrice": 1264383,
+            "observedPrice": 67418545,
             "sourceId": "property-finder:4b48b7da-0ae7-411b-b1cc-edd60d53b1fd"
           }
         ],
-        "updatedAt": "2026-11-19T02:51:02.097Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
@@ -62082,24 +62082,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Chalet",
-        "Townhouse",
-        "Villa",
-        "Twinhouse",
-        "Apartment",
-        "Loft",
-        "Penthouse",
-        "Cabin"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 10,
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2116",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 8400000,
+      "priceMin": 13000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -62108,13 +62101,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/929-solare",
-            "observedPrice": 8400000,
-            "sourceId": "nawy:929"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/maison-solare",
+            "observedPrice": 13000000,
+            "sourceId": "property-finder:af9c89b4-8ee6-4e2b-8602-74b8b15bcc62"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
@@ -63007,26 +63000,18 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Villa",
-        "Retail",
-        "Duplex",
-        "Studio",
-        "Medical",
-        "Administrative",
-        "Twinhouse",
-        "Penthouse"
+        "villa",
+        "apartment"
       ],
-      "downPayment": 1.5,
-      "installmentYears": 12,
-      "paymentPlan": "1.5% Down Payment, 12 Years Installments",
+      "downPayment": 10,
+      "installmentYears": 0,
+      "paymentPlan": "10% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2562",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 3883907,
+      "priceMin": 21000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -63035,13 +63020,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/147-sarai",
-            "observedPrice": 3883907,
-            "sourceId": "nawy:147"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/madinet-masr/sarai",
+            "observedPrice": 21000000,
+            "sourceId": "property-finder:7f84ab0a-97b0-4e6c-9d78-4645c1f5a243"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
@@ -64124,18 +64109,19 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "villa",
-        "apartment"
+        "townhouse",
+        "apartment",
+        "duplex"
       ],
-      "downPayment": 5,
+      "downPayment": 0,
       "installmentYears": 0,
-      "paymentPlan": "5% Down Payment",
+      "paymentPlan": "0% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2165",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 15300000,
+      "priceMin": 19527130,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -64145,12 +64131,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/madaar-developments/azha-north-coast",
-            "observedPrice": 15300000,
-            "sourceId": "property-finder:af68447c-a30c-4fb7-983a-037b5cfef8f7"
+            "url": "https://www.propertyfinder.eg/en/new-projects/madaar/vela-azha-north-coast",
+            "observedPrice": 19527130,
+            "sourceId": "property-finder:99d74607-dae9-4aca-b859-5b7c4c31a9d0"
           }
         ],
-        "updatedAt": "2026-12-28T02:51:07.560Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
@@ -74247,24 +74233,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Apartment",
-        "Townhouse",
-        "Villa",
-        "Chalet",
-        "Penthouse",
-        "Loft",
-        "Duplex",
-        "Twinhouse"
+        "townhouse"
       ],
-      "downPayment": 0,
-      "installmentYears": 8,
-      "paymentPlan": "0% Down Payment, 8 Years Installments",
+      "downPayment": 35,
+      "installmentYears": 0,
+      "paymentPlan": "35% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2747",
         "observedAt": "2026-09-30T03:39:20.077Z"
       },
-      "priceMin": 11800000,
+      "priceMin": 26325000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -74273,13 +74252,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/454-makadi-heights",
-            "observedPrice": 11800000,
-            "sourceId": "nawy:454"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/orascom-development/ria",
+            "observedPrice": 26325000,
+            "sourceId": "property-finder:d03ed370-4198-4390-a0ac-e5052478eaac"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
@@ -82049,15 +82028,15 @@
         "villa",
         "townhouse"
       ],
-      "downPayment": 5,
+      "downPayment": 10,
       "installmentYears": 0,
-      "paymentPlan": "5% Down Payment",
+      "paymentPlan": "10% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2784",
         "observedAt": "2026-12-10T03:34:33.477Z"
       },
-      "priceMin": 8500000,
+      "priceMin": 6500000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -82067,12 +82046,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/efid-developments/park-valley-nile",
-            "observedPrice": 8500000,
-            "sourceId": "property-finder:72eb496d-54fc-40a7-9296-4c649d30535b"
+            "url": "https://www.propertyfinder.eg/en/new-projects/efid-developments/park-valley-compound",
+            "observedPrice": 6500000,
+            "sourceId": "property-finder:a9c70065-8b07-40ae-87e1-1e16727e64d0"
           }
         ],
-        "updatedAt": "2027-01-01T02:51:13.339Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {

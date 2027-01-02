@@ -5673,7 +5673,7 @@
       "amenities": "Exclusive Clubhouse, Lagoon Pools, Beach Bar, Concierge Services",
       "masterplan": "https://www.palmhillsdevelopments.com/en/Projects/Hacienda-Red",
       "layouts": "https://www.palmhillsdevelopments.com/en/Projects/Hacienda-Red",
-      "priceMin": 12458000,
+      "priceMin": 24000000,
       "unitTypes": [
         "Apartment",
         "Chalet",
@@ -5691,9 +5691,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -5702,13 +5702,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/2310-hacienda-ras-el-hekma",
-            "observedPrice": 12458000,
-            "sourceId": "nawy:2310"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/palm-hills/hacienda-red",
+            "observedPrice": 24000000,
+            "sourceId": "property-finder:b8cbd9f7-58a6-4eca-809d-f78c3d1e17ec"
           }
         ],
-        "updatedAt": "2026-12-06T18:27:06.191Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
@@ -7458,10 +7458,10 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 8400000,
+      "priceMin": 14100000,
       "unitTypes": [
-        "townhouse",
-        "villa"
+        "penthouse",
+        "apartment"
       ],
       "areaMin": 74,
       "areaMax": 322,
@@ -7485,12 +7485,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/solare",
-            "observedPrice": 8400000,
-            "sourceId": "property-finder:7b87a992-f7ae-440e-9043-59716a213b5d"
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/hilltop-chalets",
+            "observedPrice": 14100000,
+            "sourceId": "property-finder:1e051378-d631-43ac-8b95-2f19fe64058e"
           }
         ],
-        "updatedAt": "2026-12-22T02:51:15.293Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
@@ -8818,16 +8818,9 @@
       "zone": "North Coast",
       "status": "Delivered",
       "type": "residential",
-      "priceMin": 8400000,
+      "priceMin": 13300000,
       "unitTypes": [
-        "Chalet",
-        "Townhouse",
-        "Villa",
-        "Twinhouse",
-        "Apartment",
-        "Loft",
-        "Penthouse",
-        "Cabin"
+        "villa"
       ],
       "areaMin": 81,
       "areaMax": 356,
@@ -8839,9 +8832,9 @@
         5,
         6
       ],
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "paymentPlan": "5% Down Payment",
       "downPayment": 5,
-      "installmentYears": 10,
+      "installmentYears": 0,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -8850,13 +8843,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/929-solare",
-            "observedPrice": 8400000,
-            "sourceId": "nawy:929"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/olive-oasis-solare",
+            "observedPrice": 13300000,
+            "sourceId": "property-finder:4eee5119-183f-4829-8133-3a981747cc70"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
@@ -12944,24 +12937,17 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "Chalet",
-        "Townhouse",
-        "Villa",
-        "Twinhouse",
-        "Apartment",
-        "Loft",
-        "Penthouse",
-        "Cabin"
+        "apartment"
       ],
       "downPayment": 5,
-      "installmentYears": 10,
-      "paymentPlan": "5% Down Payment, 10 Years Installments",
+      "installmentYears": 0,
+      "paymentPlan": "5% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2116",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 8400000,
+      "priceMin": 13000000,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -12970,13 +12956,13 @@
         "sourceCount": 1,
         "sources": [
           {
-            "name": "Nawy",
-            "url": "https://www.nawy.com/compound/929-solare",
-            "observedPrice": 8400000,
-            "sourceId": "nawy:929"
+            "name": "Property Finder",
+            "url": "https://www.propertyfinder.eg/en/new-projects/misr-italia/maison-solare",
+            "observedPrice": 13000000,
+            "sourceId": "property-finder:af9c89b4-8ee6-4e2b-8602-74b8b15bcc62"
           }
         ],
-        "updatedAt": "2026-12-16T02:51:20.911Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
@@ -13795,18 +13781,19 @@
       "status": "Available",
       "type": "residential",
       "unitTypes": [
-        "villa",
-        "apartment"
+        "townhouse",
+        "apartment",
+        "duplex"
       ],
-      "downPayment": 5,
+      "downPayment": 0,
       "installmentYears": 0,
-      "paymentPlan": "5% Down Payment",
+      "paymentPlan": "0% Down Payment",
       "catalogMeta": {
         "status": "observed",
         "sourceId": "nawy-inventory:2165",
         "observedAt": "2026-09-22T10:02:00.468Z"
       },
-      "priceMin": 15300000,
+      "priceMin": 19527130,
       "priceMeta": {
         "status": "verified",
         "kind": "starting-price",
@@ -13816,12 +13803,12 @@
         "sources": [
           {
             "name": "Property Finder",
-            "url": "https://www.propertyfinder.eg/en/new-projects/madaar-developments/azha-north-coast",
-            "observedPrice": 15300000,
-            "sourceId": "property-finder:af68447c-a30c-4fb7-983a-037b5cfef8f7"
+            "url": "https://www.propertyfinder.eg/en/new-projects/madaar/vela-azha-north-coast",
+            "observedPrice": 19527130,
+            "sourceId": "property-finder:99d74607-dae9-4aca-b859-5b7c4c31a9d0"
           }
         ],
-        "updatedAt": "2026-12-28T02:51:07.560Z"
+        "updatedAt": "2027-01-02T02:51:03.000Z"
       }
     },
     {
